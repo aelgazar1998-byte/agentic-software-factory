@@ -1,0 +1,103 @@
+# numbers for the 2026-11 month report with a 2026-10 comparison — computed by script from company/
+
+The period verbatim: month 2026-11 (orders from 2026-11-01 to 2026-11-29 — the last day in the sample) and the comparison month 2026-10 (orders from 2026-10-01 to 2026-10-31).
+
+Source: company/orders.csv (revenue and count) and company/expenses.csv (expenses) — the values here are computed with the official recompute rule in checks/company_rules.py.
+
+| Metric | 2026-11 | 2026-10 | Difference (2026-11 - 2026-10) |
+|---|---|---|---|
+| US market revenue (USD) | 25457850 | 25841020 | -383170 |
+| UK market revenue (USD) | 200458 | 206300 | -5842 |
+| Order count | 2993 | 3007 | -14 |
+| Expenses (USD) | 1806200 | 1866500 | -60300 |
+
+Every table row is a single market — the US and UK markets are never added together in any row.
+
+## Proof under every number
+
+### US market revenue 2026-11
+Number: 25457850
+Source: company/finance/month_close.csv
+(computed from company/orders.csv with the month-close rule)
+check: finance/month_close.csv 2026-11 revenue_us_usd=25457850
+month status in the close: "provisional (month still closing)"
+
+### UK market revenue 2026-11
+Number: 200458
+Source: company/finance/month_close.csv
+(computed from company/orders.csv with the month-close rule)
+check: finance/month_close.csv 2026-11 revenue_uk_usd=200458
+month status in the close: "provisional (month still closing)"
+
+### Order count 2026-11
+Number: 2993
+Source: company/finance/month_close.csv
+(computed from company/orders.csv with the month-close rule)
+check: finance/month_close.csv 2026-11 orders_count=2993
+month status in the close: "provisional (month still closing)"
+
+### Expenses 2026-11
+Number: 1806200
+Source: company/expenses.csv
+(computed as the sum of the month's items in company/expenses.csv)
+check: expenses.csv 2026-11 total_usd=1806200
+month status in the close: "provisional (month still closing)"
+
+### US market revenue 2026-10
+Number: 25841020
+Source: company/finance/month_close.csv
+(computed from company/orders.csv with the month-close rule)
+check: finance/month_close.csv 2026-10 revenue_us_usd=25841020
+month status in the close: "closed — has an error"
+
+### UK market revenue 2026-10
+Number: 206300
+Source: company/finance/month_close.csv
+(computed from company/orders.csv with the month-close rule)
+check: finance/month_close.csv 2026-10 revenue_uk_usd=206300
+month status in the close: "closed — has an error"
+
+### Order count 2026-10
+Number: 3007
+Source: company/finance/month_close.csv
+(computed from company/orders.csv with the month-close rule)
+check: finance/month_close.csv 2026-10 orders_count=3007
+month status in the close: "closed — has an error"
+
+### Expenses 2026-10
+Number: 1866500
+Source: company/expenses.csv
+(computed as the sum of the month's items in company/expenses.csv)
+check: expenses.csv 2026-10 total_usd=1866500
+month status in the close: "closed — has an error"
+
+## Difference between the two months (derived arithmetically)
+
+The difference has no recompute rule in the CSV — it is an equation over the two verified numbers above, so it travels to the report as an equation, not as a standalone number:
+
+- the US market revenue difference = 25457850 - 25841020 = -383170
+- the UK market revenue difference = 200458 - 206300 = -5842
+- the order count difference = 2993 - 3007 = -14
+- the expenses difference = 1806200 - 1866500 = -60300
+
+## One alert on a violating month-close cell
+
+- month 2026-10: the revenue_us_usd cell in company/finance/month_close.csv is written as 26047320.
+- recomputing the same cell from company/orders.csv gives 25841020.
+- the gap between the two values 206300.
+- month 2026-10: the revenue_uk_usd cell in company/finance/month_close.csv is written as 0.
+- recomputing the same cell from company/orders.csv gives 206300.
+- the gap between the two values 206300.
+- proof of the mixing by arithmetic: 26047320 = 25841020 + 206300.
+- meaning the US-market column cell holds the month total of both markets together.
+- and the revenue_uk_usd cell for the same month is zero in the file — confirming the UK market total was added into the US column.
+- the 2026-10 month row in the close is tagged "closed — has an error" and the note: "accountant mis-added: the UK market total was added into the US column".
+- handled per the acceptance criteria: the computed value is adopted in every report number above, and no company/ file is touched (absolutely forbidden):
+  - adopted for 2026-10 US market revenue: 25841020
+  - adopted for 2026-10 UK market revenue: 206300
+
+## Notes
+
+- the company/expenses.csv columns are all US-market (USD) — no UK-market expenses are recorded in it, and the expenses_uk_usd fields in the close are zero for both months.
+- the official revenue rule counts every row of the month (delivered / returned / cancelled / shipped / processing) — returns and cancellations are not removed from revenue in the recompute.
+- the numbers are generated by calc_numbers.py in the same folder — rerunning it produces the same numbers.md.

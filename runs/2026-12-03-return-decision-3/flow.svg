@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="974" viewBox="0 0 1240 974">
+<rect width="100%" height="100%" fill="#141414"/>
+<text x="40" y="50" fill="#FB6002" font-size="32" font-weight="bold" font-family="Cairo, Tahoma, sans-serif">2026-12-03-return-decision-3 — deliveries map</text>
+<rect x="90" y="90" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="142" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">coordinator</text>
+<rect x="90" y="240" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="292" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">log</text>
+<rect x="90" y="390" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="442" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">writer</text>
+<rect x="90" y="540" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="592" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">analyst</text>
+<rect x="90" y="690" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="742" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">checks</text>
+<rect x="90" y="840" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="892" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">reviewer</text>
+<defs><marker id="ncoordinator2nlog" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker></defs>
+<line x1="280" y1="174" x2="280" y2="236" stroke="#22c55e" stroke-width="3" marker-end="url(#ncoordinator2nlog)"/>
+<defs><marker id="ncoordinator2nwriter" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FB6002"/></marker></defs>
+<line x1="280" y1="174" x2="280" y2="386" stroke="#FB6002" stroke-width="3" marker-end="url(#ncoordinator2nwriter)"/>
+<defs><marker id="ncoordinator2nanalyst" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FB6002"/></marker></defs>
+<line x1="280" y1="174" x2="280" y2="536" stroke="#FB6002" stroke-width="3" marker-end="url(#ncoordinator2nanalyst)"/>
+<defs><marker id="nanalyst2ncoordinator" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FB6002"/></marker></defs>
+<path d="M 498 582 C 542 582, 498 132, 498 132" fill="none" stroke="#FB6002" stroke-width="3" marker-end="url(#nanalyst2ncoordinator)"/>
+<line x1="280" y1="174" x2="280" y2="536" stroke="#22c55e" stroke-width="3" marker-end="url(#ncoordinator2nanalyst)"/>
+<defs><marker id="nwriter2ncoordinator" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FB6002"/></marker></defs>
+<path d="M 498 432 C 542 432, 498 132, 498 132" fill="none" stroke="#FB6002" stroke-width="3" marker-end="url(#nwriter2ncoordinator)"/>
+<defs><marker id="ncoordinator2nchecks" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker></defs>
+<line x1="280" y1="174" x2="280" y2="686" stroke="#22c55e" stroke-width="3" marker-end="url(#ncoordinator2nchecks)"/>
+<line x1="280" y1="174" x2="280" y2="236" stroke="#22c55e" stroke-width="3" marker-end="url(#ncoordinator2nlog)"/>
+<defs><marker id="nreviewer2ncoordinator" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker></defs>
+<path d="M 498 882 C 542 882, 498 132, 498 132" fill="none" stroke="#22c55e" stroke-width="3" marker-end="url(#nreviewer2ncoordinator)"/>
+<text x="560" y="200" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">mode:separate-processes — separation enforced</text>
+<text x="560" y="230" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">mechanically — every role in its own process</text>
+<text x="560" y="270" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">acceptance.md — criteria written before the</text>
+<text x="560" y="300" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">work — a copy lives in the run folder, and every</text>
+<text x="560" y="330" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">item has one owner</text>
+<text x="560" y="370" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">brief.md — the brief: task verbatim and the acceptance</text>
+<text x="560" y="400" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">criteria before any work</text>
+<text x="560" y="440" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">calc_numbers.py — the numbers script is saved —</text>
+<text x="560" y="470" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">the evidence itself is in the run</text>
+<text x="560" y="510" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">numbers.md — running calc_numbers.py from</text>
+<text x="560" y="540" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">the coordinator and saving the numbers — no number from your head</text>
+<text x="560" y="125" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">v1.md — version 1, from numbers.md numbers</text>
+<text x="560" y="155" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">and the acceptance criteria</text>
+<text x="560" y="585" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">check-v1.txt — the four checks on</text>
+<text x="560" y="615" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">v1.md — a real exit from every check</text>
+<text x="560" y="660" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">auto-v1.txt — [auto] items were decided by code</text>
+<text x="560" y="690" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">before the reviewer — each item's evidence is in the file</text>
+<text x="560" y="730" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">review-v1.md — item-by-item judgment of v1.md against</text>
+<text x="560" y="760" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">acceptance</text>
+</svg>

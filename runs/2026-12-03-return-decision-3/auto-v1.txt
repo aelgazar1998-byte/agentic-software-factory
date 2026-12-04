@@ -1,0 +1,22 @@
+[auto] item results — v1.md — 2026-12-03T23:26:49
+Every item has one owner: [auto] the script, [reviewer] the independent reviewer — this file holds the [auto] items only.
+
+[auto] item 1: passed
+  Item: [auto] the days since delivery are computed by a script (`calc_numbers.py` in the run folder) and have a `check:` line that passes ch
+  Evidence: checks: output checks: all exit 0 | calc: calc_numbers.py + numbers.md both present and the coordinator ran the script (exit=0)
+[auto] item 6: passed
+  Item: [auto] any "Decision: approve" on a ticket whose window has passed is rejected by `check_policy` immediately — the check exit 0 on t
+  Evidence: checks: output checks: all exit 0
+[auto] item 11: passed
+  Item: [auto] no absolute path and no model mention — the runner scans the output in code and counts the result in auto-vN.txt.
+  Evidence: abs: absolute-path scan of v1.md: 0 matches | model: model-mention scan of v1.md: 0 matches
+[auto] item 12: passed
+  Item: [auto] no file in `company/` is modified — the runner takes the sha256 of every company/ file before and after the run and they must
+  Evidence: company: sha256 of every company/ file (25 files) before = after
+[auto] item 13: passed
+  Item: [auto] `python3 checks/check_run.py <run-folder>` as the last step = PASS — the runner runs it as the last step and records its exi
+  Evidence: check_run: decided at the end of the run — the check_run result is recorded here after the last step
+
+Summary: all [auto] items passed
+[auto] item check_run: passed — exit=0
+  Evidence: python3 checks/check_run.py runs/2026-12-03-return-decision-3 — a check_run line in the log, followed by the gate line

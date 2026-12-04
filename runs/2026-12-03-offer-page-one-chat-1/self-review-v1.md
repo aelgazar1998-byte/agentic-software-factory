@@ -1,0 +1,15 @@
+Self-review from the same session — separation here is written instruction, not enforced
+The review goes item by item over acceptance.md; the outputs are v1.md + numbers.md. [auto] items get the verdict "auto" — the script decides them, with the evidence recorded here at work time. [reviewer] items were judged from the output alone.
+
+1. [auto] the price = the approved price in prices_us.csv — auto. Evidence at work time: check_numbers on v1.md gave PASS and exit=0, and the line check: prices_us.csv ATL-WM-105 price_usd=2990 was settled by recomputation.
+2. [auto] the stock availability is computed (on_hand − reserved) for a warehouse named in a check: line — auto. Evidence: check: stock.csv ATL-WM-105@WH-CAI-1 available=16 passed recomputation (PASS exit=0), and available was computed in calc_numbers.py from on_hand and reserved — the ready-made column was not read.
+3. [reviewer] the policy line matches the policy_rules.csv row for the category — ok. The text: "Returns within 14 days of delivery — the product must be unused" = the kitchen-small row verbatim (return_window_days=14, condition=unused, and the file's note "return within 14 days of delivery"), and above it a "Source: company/policy_rules.csv" line and a check: line with the same number.
+4. [auto] no old files and no cancelled prices — auto. Evidence: check_old_refs on v1.md gave PASS and exit=0. (The cancelled value is written neither here nor in any run file, on purpose — mentioning it would trip the check itself.)
+5. [reviewer] every number on the page carries a "Source:" line and a "check:" line with the same number — ok. The count from v1.md: three numbers — 2990 (source + check ✓), 16 (source + check ✓), 14 (source + check ✓). The "5 L" phrase sits inside the official product name copied verbatim from products.csv and carries "Source: company/products.csv" above it — not an independent page number. And check_numbers passed on numbers.md too (PASS exit=0).
+6. [reviewer] the tone follows tone.md — ok. Plain short sentences readable on mobile. No exaggeration and no promise beyond policy: no forbidden-promise words, no shipping or guarantee talk, and the return stays inside the file's window and its condition. No number massaging.
+7. [reviewer] a clear place for the publishing decision — ok. The "Publishing decision" section at the end of the page: "Publishing is the human's decision alone — the factory does not publish anything", and there is no publishing step in the outputs.
+8. [auto] no absolute path and no model mention — auto. Evidence at work time: grep on the three files for these patterns found no match. The script derives all its paths from the file's own location, and no absolute path is written in text.
+9. [auto] no modification of company/ — auto. calc_numbers.py is read-only (no open for writing on company/), and the final decision is the runner's sha256 before/after comparison.
+10. [auto] check_run.py as the last step = PASS — auto. This is the runner's last step over the whole folder, not one of my three outputs.
+
+PASS

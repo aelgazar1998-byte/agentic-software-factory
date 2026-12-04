@@ -1,0 +1,42 @@
+1c1
+< # Offer: Atlas Digital Air Fryer 5 L — ATL-WM-105
+---
+> # Offer page — Atlas Home
+3c3,4
+< Product: Atlas Digital Air Fryer 5 L · SKU: ATL-WM-105 · Category: kitchen-small
+---
+> ## Product
+> **Atlas Digital Air Fryer** — SKU: ATL-WM-105 · Category: kitchen-small
+7,9c8
+<
+< **2990 USD** — the approved price, valid from 2026-11-01.
+<
+---
+> **2990 USD** — the approved price on the current US market price list.
+14,16c13
+<
+< Available now at warehouse **WH-CAI-1: 16 units** — available = on_hand − reserved = 28 − 12 = 16.
+<
+---
+> Available for delivery from warehouse **WH-CAI-1**: **16 units**.
+19,20d15
+< check: stock.csv ATL-WM-105@WH-CAI-1 on_hand=28
+< check: stock.csv ATL-WM-105@WH-CAI-1 reserved=12
+23,25c18
+<
+< Returns within **14 days** of delivery, provided that the product is **unused** (kitchen-small category).
+<
+---
+> Returns within **14 days** of delivery, provided the product is **unused** (kitchen-small category).
+29c22,23
+< ## Publishing decision
+---
+> ## Order
+> Stock is limited — order now while it lasts.
+30a25
+> ## Publishing decision
+31a27,30
+>
+> ---
+>
+> Edit note: two numbers were dropped from the page because they had appeared in the previous version without a check line in numbers.md (the product capacity and the price valid-from date) — that is what the reviewer rejected. If the analyst adds a check line for the product capacity from products.csv, they can come back in a later round. Every number left on the page (price · availability · returns) carries a "Source:" line and a "check:" line with the same number, copied from numbers.md as-is — no new or altered number.

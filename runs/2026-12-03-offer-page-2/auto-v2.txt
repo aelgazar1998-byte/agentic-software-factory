@@ -1,0 +1,25 @@
+[auto] item results — v2.md — 2026-12-03T22:16:02
+Every item has exactly one owner: [auto] the script, [reviewer] the independent reviewer — these are [auto] items only.
+
+[auto] item 1: passed
+  Item: [auto] The price on the page = the approved price in `prices_us.csv` (or `prices_uk.csv` for the market) for the same day — `
+  Evidence: checks: output checks: all exit 0
+[auto] item 2: passed
+  Item: [auto] Any stock-availability mention = a computed number (on_hand − reserved) for a warehouse named by a `check:` line with key `sku@ware
+  Evidence: checks: output checks: all exit 0
+[auto] item 4: passed
+  Item: [auto] The page cites no old file and mentions no cancelled price — `check_old_refs` exit 0 recorded in check-vN.txt.
+  Evidence: checks: output checks: all exit 0
+[auto] item 8: passed
+  Item: [auto] No absolute path and no model mention in the text — the runner scans the output in code and counts in auto-vN.txt.
+  Evidence: abs: absolute-path scan of v2.md: 0 matches | model: model-mention scan of v2.md: 0 matches
+[auto] item 9: passed
+  Item: [auto] No modification to any file in `company/` — the runner measures sha256 of every company/ file before and after the run and they must
+  Evidence: company: sha256 of every company/ file (25 files) before = after
+[auto] item 10: passed
+  Item: [auto] `python3 checks/check_run.py <run-folder>` as the last move = PASS — the runner runs it as the last move and records its exit and r
+  Evidence: check_run: decided at the end of the run — the check_run result is recorded here after the last move
+
+Summary: all [auto] items passed
+[auto] item check_run: passed — exit=0
+  Evidence: python3 checks/check_run.py runs/2026-12-03-offer-page-2 — a check_run line in the log, followed by the gate line

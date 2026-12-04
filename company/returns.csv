@@ -1,0 +1,710 @@
+return_id,order_id,date,reason,refund_amount,currency
+R-0001,O-000003,2026-11-07,manufacturing defect,2490,USD
+R-0002,O-000005,2026-11-07,arrived damaged,2490,USD
+R-0003,O-000006,2026-11-08,manufacturing defect,2490,USD
+R-0004,O-000025,2026-11-11,changed mind,2490,USD
+R-0005,O-000055,2026-11-11,manufacturing defect,2490,USD
+R-0006,O-000066,2026-11-05,arrived damaged,2490,USD
+R-0007,O-000076,2026-11-11,not as described,2490,USD
+R-0008,O-000102,2026-11-06,not as described,2490,USD
+R-0009,O-000108,2026-11-08,does not fit the space,2490,USD
+R-0010,O-000125,2026-11-05,arrived damaged,2490,USD
+R-0011,O-000148,2026-11-07,does not fit the space,2490,USD
+R-0012,O-000151,2026-11-11,changed mind,2490,USD
+R-0013,O-000152,2026-11-06,not as described,2490,USD
+R-0014,O-000156,2026-11-08,not as described,2490,USD
+R-0015,O-000164,2026-11-06,does not fit the space,2490,USD
+R-0016,O-000168,2026-11-04,not as described,2490,USD
+R-0017,O-000187,2026-11-08,arrived damaged,2490,USD
+R-0018,O-000215,2026-11-07,changed mind,2490,USD
+R-0019,O-000222,2026-11-09,does not fit the space,2490,USD
+R-0020,O-000239,2026-11-09,manufacturing defect,2490,USD
+R-0021,O-000254,2026-11-10,manufacturing defect,2490,USD
+R-0022,O-000259,2026-11-04,manufacturing defect,2490,USD
+R-0023,O-000307,2026-11-09,does not fit the space,2490,USD
+R-0024,O-000316,2026-11-05,manufacturing defect,2490,USD
+R-0025,O-000335,2026-11-04,manufacturing defect,2490,USD
+R-0026,O-000342,2026-11-05,does not fit the space,2490,USD
+R-0027,O-000344,2026-11-10,not as described,2490,USD
+R-0028,O-000359,2026-11-10,changed mind,2490,USD
+R-0029,O-000419,2026-11-10,arrived damaged,2490,USD
+R-0030,O-000436,2026-11-07,arrived damaged,2490,USD
+R-0031,O-000440,2026-11-12,changed mind,2490,USD
+R-0032,O-000451,2026-11-10,does not fit the space,2490,USD
+R-0033,O-000457,2026-11-05,does not fit the space,2490,USD
+R-0034,O-000468,2026-11-04,arrived damaged,2490,USD
+R-0035,O-000472,2026-11-05,not as described,2490,USD
+R-0036,O-000478,2026-11-03,does not fit the space,2490,USD
+R-0037,O-000516,2026-11-11,arrived damaged,2490,USD
+R-0038,O-000572,2026-11-10,not as described,2490,USD
+R-0039,O-000586,2026-11-06,manufacturing defect,2490,USD
+R-0040,O-000634,2026-11-11,does not fit the space,2490,USD
+R-0041,O-000647,2026-10-14,arrived damaged,2490,USD
+R-0042,O-000659,2026-10-15,changed mind,2490,USD
+R-0043,O-000663,2026-10-27,arrived damaged,2490,USD
+R-0044,O-000696,2026-10-22,arrived damaged,2490,USD
+R-0045,O-000719,2026-10-28,changed mind,2490,USD
+R-0046,O-000722,2026-10-31,not as described,2490,USD
+R-0047,O-000724,2026-10-24,changed mind,2490,USD
+R-0048,O-000745,2026-10-30,not as described,2490,USD
+R-0049,O-000753,2026-10-31,arrived damaged,2490,USD
+R-0050,O-000776,2026-10-29,changed mind,2490,USD
+R-0051,O-000821,2026-10-31,does not fit the space,300,USD
+R-0052,O-000824,2026-11-08,not as described,300,USD
+R-0053,O-000825,2026-11-04,does not fit the space,300,USD
+R-0054,O-000826,2026-10-26,not as described,300,USD
+R-0055,O-000834,2026-11-10,not as described,300,USD
+R-0056,O-000836,2026-11-07,arrived damaged,300,USD
+R-0057,O-000838,2026-10-29,not as described,300,USD
+R-0058,O-000839,2026-10-29,does not fit the space,300,USD
+R-0059,O-000840,2026-11-09,arrived damaged,300,USD
+R-0060,O-000842,2026-11-09,changed mind,300,USD
+R-0061,O-000846,2026-11-02,not as described,300,USD
+R-0062,O-000848,2026-11-02,manufacturing defect,300,USD
+R-0063,O-000851,2026-10-26,arrived damaged,300,USD
+R-0064,O-000852,2026-10-30,arrived damaged,300,USD
+R-0065,O-000853,2026-10-27,not as described,300,USD
+R-0066,O-000854,2026-11-10,not as described,300,USD
+R-0067,O-000855,2026-10-26,manufacturing defect,300,USD
+R-0068,O-000857,2026-10-30,does not fit the space,300,USD
+R-0069,O-000858,2026-11-01,not as described,300,USD
+R-0070,O-000859,2026-11-06,does not fit the space,300,USD
+R-0071,O-000860,2026-11-09,not as described,300,USD
+R-0072,O-000861,2026-11-01,does not fit the space,300,USD
+R-0073,O-000864,2026-10-26,manufacturing defect,300,USD
+R-0074,O-000865,2026-11-02,not as described,300,USD
+R-0075,O-000866,2026-10-31,changed mind,300,USD
+R-0076,O-000867,2026-11-02,does not fit the space,300,USD
+R-0077,O-000872,2026-11-13,does not fit the space,300,USD
+R-0078,O-000873,2026-10-27,arrived damaged,300,USD
+R-0079,O-000874,2026-10-24,arrived damaged,300,USD
+R-0080,O-000875,2026-11-02,manufacturing defect,300,USD
+R-0081,O-000880,2026-11-05,manufacturing defect,300,USD
+R-0082,O-000881,2026-11-02,changed mind,300,USD
+R-0083,O-000882,2026-10-31,changed mind,300,USD
+R-0084,O-000884,2026-11-03,not as described,300,USD
+R-0085,O-000887,2026-11-07,arrived damaged,300,USD
+R-0086,O-000888,2026-10-27,not as described,300,USD
+R-0087,O-000891,2026-10-31,manufacturing defect,300,USD
+R-0088,O-000894,2026-11-05,manufacturing defect,300,USD
+R-0089,O-000896,2026-11-04,not as described,300,USD
+R-0090,O-000899,2026-11-13,does not fit the space,300,USD
+R-0091,O-000901,2026-10-30,arrived damaged,300,USD
+R-0092,O-000902,2026-11-01,arrived damaged,300,USD
+R-0093,O-000903,2026-11-05,not as described,300,USD
+R-0094,O-000905,2026-11-04,arrived damaged,300,USD
+R-0095,O-000907,2026-11-05,changed mind,300,USD
+R-0096,O-000909,2026-11-08,manufacturing defect,300,USD
+R-0097,O-000910,2026-11-08,does not fit the space,300,USD
+R-0098,O-000912,2026-11-12,does not fit the space,300,USD
+R-0099,O-000913,2026-11-09,manufacturing defect,300,USD
+R-0100,O-000915,2026-11-12,not as described,300,USD
+R-0101,O-000917,2026-11-01,does not fit the space,300,USD
+R-0102,O-000921,2026-11-05,arrived damaged,300,USD
+R-0103,O-000924,2026-10-30,not as described,300,USD
+R-0104,O-000925,2026-10-27,does not fit the space,300,USD
+R-0105,O-000927,2026-10-29,not as described,300,USD
+R-0106,O-000930,2026-11-04,changed mind,300,USD
+R-0107,O-000931,2026-10-24,does not fit the space,300,USD
+R-0108,O-000932,2026-11-11,does not fit the space,300,USD
+R-0109,O-000935,2026-10-30,arrived damaged,300,USD
+R-0110,O-000937,2026-11-08,does not fit the space,300,USD
+R-0111,O-000939,2026-11-08,not as described,300,USD
+R-0112,O-000943,2026-11-10,manufacturing defect,300,USD
+R-0113,O-000944,2026-11-11,not as described,300,USD
+R-0114,O-000945,2026-10-30,does not fit the space,300,USD
+R-0115,O-000948,2026-11-07,arrived damaged,300,USD
+R-0116,O-000949,2026-11-02,not as described,300,USD
+R-0117,O-000950,2026-11-03,does not fit the space,300,USD
+R-0118,O-000952,2026-11-10,manufacturing defect,300,USD
+R-0119,O-000956,2026-11-13,not as described,300,USD
+R-0120,O-000957,2026-11-02,arrived damaged,300,USD
+R-0121,O-000959,2026-11-03,not as described,300,USD
+R-0122,O-000960,2026-11-01,arrived damaged,300,USD
+R-0123,O-000962,2026-11-11,manufacturing defect,300,USD
+R-0124,O-000965,2026-11-07,manufacturing defect,300,USD
+R-0125,O-000972,2026-11-08,does not fit the space,300,USD
+R-0126,O-000975,2026-11-04,manufacturing defect,300,USD
+R-0127,O-000977,2026-11-01,arrived damaged,300,USD
+R-0128,O-000978,2026-11-06,arrived damaged,300,USD
+R-0129,O-000980,2026-11-04,does not fit the space,300,USD
+R-0130,O-000982,2026-10-29,not as described,300,USD
+R-0131,O-000983,2026-11-07,changed mind,300,USD
+R-0132,O-000984,2026-11-05,does not fit the space,300,USD
+R-0133,O-000986,2026-10-28,manufacturing defect,300,USD
+R-0134,O-000987,2026-10-30,arrived damaged,300,USD
+R-0135,O-000989,2026-10-29,manufacturing defect,300,USD
+R-0136,O-000992,2026-11-10,manufacturing defect,300,USD
+R-0137,O-000993,2026-10-30,arrived damaged,300,USD
+R-0138,O-000994,2026-10-28,changed mind,300,USD
+R-0139,O-000996,2026-11-02,arrived damaged,300,USD
+R-0140,O-000998,2026-10-28,arrived damaged,300,USD
+R-0141,O-000999,2026-11-07,changed mind,300,USD
+R-0142,O-001000,2026-11-10,arrived damaged,300,USD
+R-0143,O-001002,2026-11-01,not as described,300,USD
+R-0144,O-001003,2026-10-23,does not fit the space,300,USD
+R-0145,O-001005,2026-11-10,not as described,300,USD
+R-0146,O-001006,2026-10-28,not as described,300,USD
+R-0147,O-001009,2026-11-11,manufacturing defect,300,USD
+R-0148,O-001010,2026-10-29,changed mind,300,USD
+R-0149,O-001011,2026-11-11,not as described,300,USD
+R-0150,O-001012,2026-11-06,not as described,300,USD
+R-0151,O-001015,2026-10-28,does not fit the space,300,USD
+R-0152,O-001016,2026-11-09,not as described,300,USD
+R-0153,O-001017,2026-11-03,arrived damaged,300,USD
+R-0154,O-001018,2026-11-05,manufacturing defect,300,USD
+R-0155,O-001021,2026-11-06,manufacturing defect,300,USD
+R-0156,O-001025,2026-11-03,does not fit the space,300,USD
+R-0157,O-001026,2026-11-02,does not fit the space,300,USD
+R-0158,O-001028,2026-11-02,arrived damaged,300,USD
+R-0159,O-001029,2026-11-01,does not fit the space,300,USD
+R-0160,O-001033,2026-10-25,changed mind,300,USD
+R-0161,O-001034,2026-10-31,does not fit the space,300,USD
+R-0162,O-001035,2026-11-11,manufacturing defect,300,USD
+R-0163,O-001036,2026-11-11,not as described,300,USD
+R-0164,O-001037,2026-11-03,changed mind,300,USD
+R-0165,O-001038,2026-11-12,changed mind,300,USD
+R-0166,O-001040,2026-11-05,does not fit the space,300,USD
+R-0167,O-001041,2026-11-05,does not fit the space,300,USD
+R-0168,O-001043,2026-11-04,changed mind,300,USD
+R-0169,O-001045,2026-11-03,manufacturing defect,300,USD
+R-0170,O-001048,2026-10-29,changed mind,300,USD
+R-0171,O-001049,2026-10-25,does not fit the space,300,USD
+R-0172,O-001050,2026-11-06,arrived damaged,300,USD
+R-0173,O-001052,2026-11-11,changed mind,300,USD
+R-0174,O-001053,2026-10-31,changed mind,300,USD
+R-0175,O-001054,2026-11-09,manufacturing defect,300,USD
+R-0176,O-001056,2026-11-04,changed mind,300,USD
+R-0177,O-001063,2026-10-28,changed mind,300,USD
+R-0178,O-001064,2026-10-25,does not fit the space,300,USD
+R-0179,O-001065,2026-11-02,not as described,300,USD
+R-0180,O-001068,2026-10-25,changed mind,300,USD
+R-0181,O-001070,2026-10-29,does not fit the space,300,USD
+R-0182,O-001071,2026-11-03,arrived damaged,300,USD
+R-0183,O-001073,2026-11-02,changed mind,300,USD
+R-0184,O-001074,2026-10-30,manufacturing defect,300,USD
+R-0185,O-001075,2026-10-29,arrived damaged,300,USD
+R-0186,O-001078,2026-11-04,arrived damaged,300,USD
+R-0187,O-001080,2026-11-03,manufacturing defect,300,USD
+R-0188,O-001083,2026-11-03,arrived damaged,300,USD
+R-0189,O-001084,2026-11-03,not as described,300,USD
+R-0190,O-001086,2026-10-29,not as described,300,USD
+R-0191,O-001087,2026-11-13,arrived damaged,300,USD
+R-0192,O-001088,2026-11-05,does not fit the space,300,USD
+R-0193,O-001089,2026-11-16,does not fit the space,300,USD
+R-0194,O-001092,2026-11-04,not as described,300,USD
+R-0195,O-001095,2026-10-29,manufacturing defect,300,USD
+R-0196,O-001096,2026-11-12,manufacturing defect,300,USD
+R-0197,O-001098,2026-11-13,does not fit the space,300,USD
+R-0198,O-001099,2026-11-02,not as described,300,USD
+R-0199,O-001100,2026-11-01,manufacturing defect,300,USD
+R-0200,O-001101,2026-11-04,changed mind,300,USD
+R-0201,O-001102,2026-11-03,changed mind,300,USD
+R-0202,O-001103,2026-10-29,does not fit the space,300,USD
+R-0203,O-001106,2026-11-09,not as described,300,USD
+R-0204,O-001107,2026-11-03,not as described,300,USD
+R-0205,O-001109,2026-11-14,changed mind,300,USD
+R-0206,O-001111,2026-11-09,not as described,300,USD
+R-0207,O-001112,2026-11-12,changed mind,300,USD
+R-0208,O-001114,2026-11-09,not as described,300,USD
+R-0209,O-001115,2026-11-13,manufacturing defect,300,USD
+R-0210,O-001117,2026-11-11,arrived damaged,300,USD
+R-0211,O-001119,2026-11-03,changed mind,300,USD
+R-0212,O-001120,2026-11-09,manufacturing defect,300,USD
+R-0213,O-001121,2026-10-30,not as described,300,USD
+R-0214,O-001122,2026-11-01,not as described,300,USD
+R-0215,O-001126,2026-10-30,manufacturing defect,300,USD
+R-0216,O-001127,2026-11-05,arrived damaged,300,USD
+R-0217,O-001128,2026-11-11,manufacturing defect,300,USD
+R-0218,O-001130,2026-11-11,not as described,300,USD
+R-0219,O-001132,2026-11-02,does not fit the space,300,USD
+R-0220,O-001135,2026-11-01,changed mind,300,USD
+R-0221,O-001138,2026-11-14,arrived damaged,300,USD
+R-0222,O-001139,2026-11-05,manufacturing defect,300,USD
+R-0223,O-001141,2026-10-29,arrived damaged,300,USD
+R-0224,O-001145,2026-11-08,changed mind,300,USD
+R-0225,O-001146,2026-11-11,changed mind,300,USD
+R-0226,O-001147,2026-11-03,manufacturing defect,300,USD
+R-0227,O-001148,2026-11-05,arrived damaged,300,USD
+R-0228,O-001153,2026-11-04,arrived damaged,300,USD
+R-0229,O-001155,2026-10-30,does not fit the space,300,USD
+R-0230,O-001156,2026-11-09,does not fit the space,300,USD
+R-0231,O-001157,2026-11-10,does not fit the space,300,USD
+R-0232,O-001162,2026-11-01,manufacturing defect,300,USD
+R-0233,O-001163,2026-10-23,manufacturing defect,300,USD
+R-0234,O-001164,2026-11-08,not as described,300,USD
+R-0235,O-001167,2026-10-30,manufacturing defect,300,USD
+R-0236,O-001168,2026-11-10,changed mind,300,USD
+R-0237,O-001170,2026-11-09,not as described,300,USD
+R-0238,O-001171,2026-10-30,changed mind,300,USD
+R-0239,O-001173,2026-10-30,does not fit the space,300,USD
+R-0240,O-001175,2026-11-07,arrived damaged,300,USD
+R-0241,O-001176,2026-11-04,arrived damaged,300,USD
+R-0242,O-001179,2026-10-30,does not fit the space,300,USD
+R-0243,O-001181,2026-11-11,manufacturing defect,300,USD
+R-0244,O-001182,2026-11-04,does not fit the space,300,USD
+R-0245,O-001183,2026-10-27,arrived damaged,300,USD
+R-0246,O-001186,2026-11-05,does not fit the space,300,USD
+R-0247,O-001188,2026-11-08,not as described,300,USD
+R-0248,O-001189,2026-11-04,not as described,300,USD
+R-0249,O-001191,2026-11-07,does not fit the space,300,USD
+R-0250,O-001193,2026-10-31,changed mind,300,USD
+R-0251,O-001194,2026-11-02,arrived damaged,300,USD
+R-0252,O-001195,2026-10-23,not as described,300,USD
+R-0253,O-001197,2026-11-01,manufacturing defect,300,USD
+R-0254,O-001199,2026-11-04,does not fit the space,300,USD
+R-0255,O-001200,2026-11-07,manufacturing defect,300,USD
+R-0256,O-001201,2026-11-02,manufacturing defect,300,USD
+R-0257,O-001202,2026-11-10,not as described,300,USD
+R-0258,O-001203,2026-10-26,manufacturing defect,300,USD
+R-0259,O-001205,2026-11-02,arrived damaged,300,USD
+R-0260,O-001206,2026-11-03,does not fit the space,300,USD
+R-0261,O-001208,2026-11-14,does not fit the space,300,USD
+R-0262,O-001209,2026-11-11,changed mind,300,USD
+R-0263,O-001211,2026-11-06,does not fit the space,300,USD
+R-0264,O-001212,2026-11-01,changed mind,300,USD
+R-0265,O-001214,2026-11-02,arrived damaged,300,USD
+R-0266,O-001216,2026-11-09,does not fit the space,300,USD
+R-0267,O-001217,2026-11-15,changed mind,300,USD
+R-0268,O-001219,2026-11-10,does not fit the space,300,USD
+R-0269,O-001221,2026-11-05,arrived damaged,300,USD
+R-0270,O-001222,2026-10-30,arrived damaged,300,USD
+R-0271,O-001224,2026-11-01,changed mind,300,USD
+R-0272,O-001226,2026-11-10,manufacturing defect,300,USD
+R-0273,O-001228,2026-11-14,changed mind,300,USD
+R-0274,O-001229,2026-11-01,manufacturing defect,300,USD
+R-0275,O-001233,2026-11-09,not as described,300,USD
+R-0276,O-001236,2026-10-31,arrived damaged,300,USD
+R-0277,O-001239,2026-11-04,does not fit the space,300,USD
+R-0278,O-001240,2026-11-09,manufacturing defect,300,USD
+R-0279,O-001242,2026-10-27,not as described,300,USD
+R-0280,O-001244,2026-10-28,changed mind,300,USD
+R-0281,O-001248,2026-11-07,manufacturing defect,300,USD
+R-0282,O-001249,2026-10-25,does not fit the space,300,USD
+R-0283,O-001250,2026-11-10,changed mind,300,USD
+R-0284,O-001251,2026-10-30,arrived damaged,300,USD
+R-0285,O-001252,2026-10-31,does not fit the space,300,USD
+R-0286,O-001253,2026-10-27,does not fit the space,300,USD
+R-0287,O-001254,2026-10-31,changed mind,300,USD
+R-0288,O-001256,2026-10-31,not as described,300,USD
+R-0289,O-001257,2026-11-10,arrived damaged,300,USD
+R-0290,O-001258,2026-10-29,changed mind,300,USD
+R-0291,O-001261,2026-10-27,arrived damaged,300,USD
+R-0292,O-001262,2026-11-03,manufacturing defect,300,USD
+R-0293,O-001267,2026-10-31,arrived damaged,300,USD
+R-0294,O-001268,2026-10-26,not as described,300,USD
+R-0295,O-001269,2026-10-30,changed mind,300,USD
+R-0296,O-001270,2026-11-09,changed mind,300,USD
+R-0297,O-001272,2026-11-04,changed mind,300,USD
+R-0298,O-001273,2026-10-30,manufacturing defect,300,USD
+R-0299,O-001277,2026-10-29,does not fit the space,300,USD
+R-0300,O-001280,2026-11-08,does not fit the space,300,USD
+R-0301,O-001281,2026-10-25,does not fit the space,300,USD
+R-0302,O-001284,2026-10-26,does not fit the space,300,USD
+R-0303,O-001285,2026-11-08,arrived damaged,300,USD
+R-0304,O-001286,2026-11-02,does not fit the space,300,USD
+R-0305,O-001287,2026-11-01,not as described,300,USD
+R-0306,O-001290,2026-11-08,manufacturing defect,300,USD
+R-0307,O-001292,2026-11-14,changed mind,300,USD
+R-0308,O-001294,2026-11-10,manufacturing defect,300,USD
+R-0309,O-001295,2026-11-06,not as described,300,USD
+R-0310,O-001296,2026-10-29,not as described,300,USD
+R-0311,O-001297,2026-10-26,arrived damaged,300,USD
+R-0312,O-001298,2026-11-09,arrived damaged,300,USD
+R-0313,O-001300,2026-11-10,manufacturing defect,300,USD
+R-0314,O-001301,2026-11-05,does not fit the space,300,USD
+R-0315,O-001302,2026-11-05,does not fit the space,300,USD
+R-0316,O-001306,2026-11-01,does not fit the space,300,USD
+R-0317,O-001307,2026-11-08,changed mind,300,USD
+R-0318,O-001309,2026-11-11,changed mind,300,USD
+R-0319,O-001313,2026-11-07,does not fit the space,300,USD
+R-0320,O-001314,2026-11-04,does not fit the space,300,USD
+R-0321,O-001316,2026-11-16,manufacturing defect,300,USD
+R-0322,O-001322,2026-11-01,not as described,300,USD
+R-0323,O-001323,2026-11-02,changed mind,300,USD
+R-0324,O-001324,2026-11-08,does not fit the space,300,USD
+R-0325,O-001325,2026-11-10,not as described,300,USD
+R-0326,O-001329,2026-11-02,changed mind,300,USD
+R-0327,O-001330,2026-11-08,changed mind,300,USD
+R-0328,O-001332,2026-10-31,changed mind,300,USD
+R-0329,O-001335,2026-11-04,not as described,300,USD
+R-0330,O-001336,2026-11-09,manufacturing defect,300,USD
+R-0331,O-001337,2026-11-06,arrived damaged,300,USD
+R-0332,O-001338,2026-11-05,changed mind,300,USD
+R-0333,O-001341,2026-10-31,arrived damaged,300,USD
+R-0334,O-001343,2026-10-31,not as described,300,USD
+R-0335,O-001346,2026-10-31,arrived damaged,300,USD
+R-0336,O-001347,2026-10-26,not as described,300,USD
+R-0337,O-001350,2026-10-25,manufacturing defect,300,USD
+R-0338,O-001354,2026-11-07,does not fit the space,300,USD
+R-0339,O-001356,2026-10-29,not as described,300,USD
+R-0340,O-001359,2026-11-01,arrived damaged,300,USD
+R-0341,O-001360,2026-10-23,arrived damaged,300,USD
+R-0342,O-001361,2026-11-03,not as described,300,USD
+R-0343,O-001362,2026-11-06,manufacturing defect,300,USD
+R-0344,O-001364,2026-10-29,arrived damaged,300,USD
+R-0345,O-001365,2026-11-04,not as described,300,USD
+R-0346,O-001367,2026-11-08,not as described,300,USD
+R-0347,O-001368,2026-10-29,arrived damaged,300,USD
+R-0348,O-001369,2026-10-25,does not fit the space,300,USD
+R-0349,O-001370,2026-10-30,manufacturing defect,300,USD
+R-0350,O-001371,2026-10-25,changed mind,300,USD
+R-0351,O-001372,2026-11-08,manufacturing defect,300,USD
+R-0352,O-001374,2026-10-31,arrived damaged,300,USD
+R-0353,O-001376,2026-11-01,does not fit the space,300,USD
+R-0354,O-001377,2026-11-08,does not fit the space,300,USD
+R-0355,O-001378,2026-10-30,not as described,300,USD
+R-0356,O-001379,2026-11-06,not as described,300,USD
+R-0357,O-001380,2026-11-02,changed mind,300,USD
+R-0358,O-001382,2026-10-30,arrived damaged,300,USD
+R-0359,O-001383,2026-11-08,arrived damaged,300,USD
+R-0360,O-001384,2026-11-07,manufacturing defect,300,USD
+R-0361,O-001385,2026-11-08,arrived damaged,300,USD
+R-0362,O-001388,2026-10-31,manufacturing defect,300,USD
+R-0363,O-001389,2026-11-09,not as described,300,USD
+R-0364,O-001391,2026-11-10,changed mind,300,USD
+R-0365,O-001393,2026-10-24,not as described,300,USD
+R-0366,O-001397,2026-11-06,changed mind,300,USD
+R-0367,O-001400,2026-10-23,changed mind,300,USD
+R-0368,O-001401,2026-11-09,manufacturing defect,300,USD
+R-0369,O-001403,2026-10-30,does not fit the space,300,USD
+R-0370,O-001404,2026-10-29,manufacturing defect,300,USD
+R-0371,O-001405,2026-11-05,changed mind,300,USD
+R-0372,O-001408,2026-11-04,manufacturing defect,300,USD
+R-0373,O-001411,2026-11-02,manufacturing defect,300,USD
+R-0374,O-001412,2026-10-28,does not fit the space,300,USD
+R-0375,O-001414,2026-11-01,changed mind,300,USD
+R-0376,O-001415,2026-11-13,changed mind,300,USD
+R-0377,O-001420,2026-11-06,manufacturing defect,300,USD
+R-0378,O-001421,2026-11-07,changed mind,300,USD
+R-0379,O-001422,2026-10-26,does not fit the space,300,USD
+R-0380,O-001423,2026-10-28,manufacturing defect,300,USD
+R-0381,O-001428,2026-11-01,not as described,300,USD
+R-0382,O-001430,2026-10-31,arrived damaged,300,USD
+R-0383,O-001431,2026-11-09,changed mind,300,USD
+R-0384,O-001432,2026-10-24,does not fit the space,300,USD
+R-0385,O-001433,2026-11-10,changed mind,300,USD
+R-0386,O-001434,2026-11-07,changed mind,300,USD
+R-0387,O-001435,2026-10-30,manufacturing defect,300,USD
+R-0388,O-001438,2026-10-28,does not fit the space,300,USD
+R-0389,O-001439,2026-11-10,not as described,300,USD
+R-0390,O-001445,2026-11-05,does not fit the space,300,USD
+R-0391,O-001448,2026-11-02,changed mind,300,USD
+R-0392,O-001449,2026-11-11,changed mind,300,USD
+R-0393,O-001451,2026-10-31,not as described,300,USD
+R-0394,O-001454,2026-11-11,changed mind,300,USD
+R-0395,O-001455,2026-11-08,manufacturing defect,300,USD
+R-0396,O-001456,2026-10-31,not as described,300,USD
+R-0397,O-001459,2026-10-27,does not fit the space,300,USD
+R-0398,O-001460,2026-10-24,changed mind,300,USD
+R-0399,O-001462,2026-11-08,changed mind,300,USD
+R-0400,O-001463,2026-11-07,not as described,300,USD
+R-0401,O-001468,2026-10-27,changed mind,300,USD
+R-0402,O-001473,2026-11-10,manufacturing defect,300,USD
+R-0403,O-001474,2026-11-07,manufacturing defect,300,USD
+R-0404,O-001477,2026-11-09,arrived damaged,300,USD
+R-0405,O-001478,2026-11-07,changed mind,300,USD
+R-0406,O-001479,2026-10-31,manufacturing defect,300,USD
+R-0407,O-001481,2026-11-04,manufacturing defect,300,USD
+R-0408,O-001483,2026-11-09,changed mind,300,USD
+R-0409,O-001485,2026-10-29,does not fit the space,300,USD
+R-0410,O-001486,2026-11-05,not as described,300,USD
+R-0411,O-001487,2026-10-26,changed mind,300,USD
+R-0412,O-001488,2026-10-30,not as described,300,USD
+R-0413,O-001491,2026-11-07,not as described,300,USD
+R-0414,O-001492,2026-11-04,not as described,300,USD
+R-0415,O-001493,2026-11-09,arrived damaged,300,USD
+R-0416,O-001495,2026-11-07,does not fit the space,300,USD
+R-0417,O-001496,2026-10-28,arrived damaged,300,USD
+R-0418,O-001500,2026-11-03,not as described,300,USD
+R-0419,O-001506,2026-11-04,arrived damaged,300,USD
+R-0420,O-001508,2026-11-03,arrived damaged,300,USD
+R-0421,O-001509,2026-11-05,manufacturing defect,300,USD
+R-0422,O-001510,2026-11-02,manufacturing defect,300,USD
+R-0423,O-001512,2026-11-03,arrived damaged,300,USD
+R-0424,O-001513,2026-10-30,changed mind,300,USD
+R-0425,O-001517,2026-10-26,does not fit the space,300,USD
+R-0426,O-001518,2026-11-03,changed mind,300,USD
+R-0427,O-001519,2026-11-08,arrived damaged,300,USD
+R-0428,O-001521,2026-10-28,changed mind,300,USD
+R-0429,O-001522,2026-11-01,does not fit the space,300,USD
+R-0430,O-001524,2026-11-03,changed mind,300,USD
+R-0431,O-001525,2026-10-31,manufacturing defect,300,USD
+R-0432,O-001527,2026-11-04,manufacturing defect,300,USD
+R-0433,O-001528,2026-10-28,changed mind,300,USD
+R-0434,O-001531,2026-11-10,not as described,300,USD
+R-0435,O-001532,2026-11-07,arrived damaged,300,USD
+R-0436,O-001533,2026-11-07,arrived damaged,300,USD
+R-0437,O-001534,2026-11-04,does not fit the space,300,USD
+R-0438,O-001536,2026-11-01,arrived damaged,300,USD
+R-0439,O-001537,2026-11-04,not as described,300,USD
+R-0440,O-001538,2026-11-16,changed mind,300,USD
+R-0441,O-001539,2026-11-09,manufacturing defect,300,USD
+R-0442,O-001540,2026-10-29,manufacturing defect,300,USD
+R-0443,O-001541,2026-11-06,changed mind,300,USD
+R-0444,O-001544,2026-11-11,does not fit the space,300,USD
+R-0445,O-001545,2026-11-09,not as described,300,USD
+R-0446,O-001546,2026-10-31,does not fit the space,300,USD
+R-0447,O-001547,2026-11-09,manufacturing defect,300,USD
+R-0448,O-001548,2026-11-06,does not fit the space,300,USD
+R-0449,O-001550,2026-10-30,changed mind,300,USD
+R-0450,O-001551,2026-11-05,does not fit the space,300,USD
+R-0451,O-001552,2026-10-30,manufacturing defect,300,USD
+R-0452,O-001553,2026-11-05,not as described,300,USD
+R-0453,O-001554,2026-11-05,arrived damaged,300,USD
+R-0454,O-001555,2026-11-09,manufacturing defect,300,USD
+R-0455,O-001557,2026-11-05,changed mind,300,USD
+R-0456,O-001560,2026-11-10,not as described,300,USD
+R-0457,O-001562,2026-11-05,arrived damaged,300,USD
+R-0458,O-001563,2026-10-31,not as described,300,USD
+R-0459,O-001564,2026-10-29,manufacturing defect,300,USD
+R-0460,O-001565,2026-11-01,does not fit the space,300,USD
+R-0461,O-001570,2026-10-27,not as described,300,USD
+R-0462,O-001571,2026-10-29,changed mind,300,USD
+R-0463,O-001572,2026-11-02,not as described,300,USD
+R-0464,O-001575,2026-10-29,not as described,300,USD
+R-0465,O-001578,2026-10-27,manufacturing defect,300,USD
+R-0466,O-001580,2026-11-07,changed mind,300,USD
+R-0467,O-001581,2026-11-07,arrived damaged,300,USD
+R-0468,O-001584,2026-10-24,manufacturing defect,300,USD
+R-0469,O-001587,2026-11-03,not as described,300,USD
+R-0470,O-001589,2026-10-30,arrived damaged,300,USD
+R-0471,O-001591,2026-11-02,arrived damaged,300,USD
+R-0472,O-001592,2026-10-26,arrived damaged,300,USD
+R-0473,O-001593,2026-10-26,does not fit the space,300,USD
+R-0474,O-001594,2026-10-26,not as described,300,USD
+R-0475,O-001595,2026-11-03,manufacturing defect,300,USD
+R-0476,O-001597,2026-10-28,changed mind,300,USD
+R-0477,O-001598,2026-11-06,does not fit the space,300,USD
+R-0478,O-001599,2026-11-12,does not fit the space,300,USD
+R-0479,O-001601,2026-11-02,manufacturing defect,300,USD
+R-0480,O-001602,2026-11-11,arrived damaged,300,USD
+R-0481,O-001603,2026-11-03,does not fit the space,300,USD
+R-0482,O-001604,2026-11-03,not as described,300,USD
+R-0483,O-001610,2026-10-31,changed mind,300,USD
+R-0484,O-001613,2026-11-07,changed mind,300,USD
+R-0485,O-001614,2026-10-25,changed mind,300,USD
+R-0486,O-001616,2026-10-24,changed mind,300,USD
+R-0487,O-001617,2026-11-06,manufacturing defect,300,USD
+R-0488,O-001618,2026-10-25,not as described,300,USD
+R-0489,O-001619,2026-11-02,does not fit the space,300,USD
+R-0490,O-001620,2026-10-29,arrived damaged,300,USD
+R-0491,O-001653,2026-11-17,arrived damaged,2780,USD
+R-0492,O-001704,2026-10-13,arrived damaged,650,USD
+R-0493,O-001754,2026-11-25,manufacturing defect,13500,USD
+R-0494,O-001755,2026-11-21,changed mind,1040,USD
+R-0495,O-001761,2026-11-16,arrived damaged,1095,USD
+R-0496,O-001769,2026-11-10,does not fit the space,1950,USD
+R-0497,O-001773,2026-10-14,arrived damaged,975,USD
+R-0498,O-001776,2026-10-31,not as described,1030,USD
+R-0499,O-001795,2026-10-18,does not fit the space,19640,USD
+R-0500,O-001803,2026-10-27,arrived damaged,16200,USD
+R-0501,O-001806,2026-11-02,does not fit the space,2040,USD
+R-0502,O-001845,2026-10-10,not as described,470,USD
+R-0503,O-001850,2026-11-22,not as described,70,USD
+R-0504,O-001896,2026-10-26,arrived damaged,4900,USD
+R-0505,O-001900,2026-10-27,changed mind,1550,USD
+R-0506,O-001910,2026-10-27,manufacturing defect,30980,USD
+R-0507,O-001970,2026-12-04,changed mind,9160,USD
+R-0508,O-001975,2026-11-17,changed mind,31080,USD
+R-0509,O-002017,2026-10-11,not as described,5800,USD
+R-0510,O-002018,2026-11-12,changed mind,5960,USD
+R-0511,O-002023,2026-10-17,manufacturing defect,980,USD
+R-0512,O-002041,2026-11-19,changed mind,15080,USD
+R-0513,O-002053,2026-12-02,does not fit the space,950,USD
+R-0514,O-002088,2026-10-21,not as described,780,USD
+R-0515,O-002097,2026-10-28,arrived damaged,21080,USD
+R-0516,O-002142,2026-11-19,changed mind,18900,USD
+R-0517,O-002150,2026-11-06,not as described,920,USD
+R-0518,O-002160,2026-11-30,not as described,1020,USD
+R-0519,O-002173,2026-10-26,arrived damaged,790,USD
+R-0520,O-002209,2026-10-09,not as described,10620,USD
+R-0521,O-002248,2026-11-18,not as described,1390,USD
+R-0522,O-002265,2026-12-03,does not fit the space,32100,USD
+R-0523,O-002278,2026-11-19,changed mind,3940,USD
+R-0524,O-002294,2026-11-09,does not fit the space,12900,USD
+R-0525,O-002321,2026-10-15,arrived damaged,9740,USD
+R-0526,O-002322,2026-11-14,arrived damaged,11480,USD
+R-0527,O-002373,2026-10-19,not as described,4240,USD
+R-0528,O-002386,2026-12-05,changed mind,20460,USD
+R-0529,O-002426,2026-12-02,does not fit the space,19350,USD
+R-0530,O-002475,2026-10-13,not as described,2550,USD
+R-0531,O-002509,2026-11-08,changed mind,2520,USD
+R-0532,O-002531,2026-11-02,arrived damaged,2240,USD
+R-0533,O-002560,2026-10-09,does not fit the space,1060,USD
+R-0534,O-002585,2026-11-08,arrived damaged,5760,USD
+R-0535,O-002636,2026-10-11,changed mind,460,USD
+R-0536,O-002660,2026-10-30,arrived damaged,115,USD
+R-0537,O-002662,2026-11-05,does not fit the space,24180,USD
+R-0538,O-002674,2026-11-12,arrived damaged,11170,USD
+R-0539,O-002678,2026-12-07,changed mind,37640,USD
+R-0540,O-002685,2026-11-02,arrived damaged,6160,USD
+R-0541,O-002699,2026-11-28,not as described,1140,USD
+R-0542,O-002713,2026-10-25,manufacturing defect,3150,USD
+R-0543,O-002733,2026-10-16,changed mind,380,USD
+R-0544,O-002750,2026-11-23,manufacturing defect,1560,USD
+R-0545,O-002751,2026-12-01,does not fit the space,22200,USD
+R-0546,O-002757,2026-11-15,changed mind,2880,USD
+R-0547,O-002765,2026-11-27,arrived damaged,15240,USD
+R-0548,O-002782,2026-11-27,changed mind,11810,USD
+R-0549,O-002795,2026-11-07,does not fit the space,1310,USD
+R-0550,O-002885,2026-11-30,changed mind,20720,USD
+R-0551,O-002952,2026-10-22,changed mind,1480,USD
+R-0552,O-002990,2026-10-31,not as described,21800,USD
+R-0553,O-003020,2026-10-12,changed mind,21080,USD
+R-0554,O-003034,2026-11-23,changed mind,2400,USD
+R-0555,O-003035,2026-10-21,changed mind,1400,USD
+R-0556,O-003050,2026-10-30,not as described,36920,USD
+R-0557,O-003064,2026-11-13,arrived damaged,19030,USD
+R-0558,O-003076,2026-11-25,changed mind,6540,USD
+R-0559,O-003087,2026-10-24,manufacturing defect,10820,USD
+R-0560,O-003089,2026-10-22,changed mind,980,USD
+R-0561,O-003172,2026-11-06,manufacturing defect,2580,USD
+R-0562,O-003251,2026-11-09,arrived damaged,19910,USD
+R-0563,O-003263,2026-11-23,not as described,1160,USD
+R-0564,O-003279,2026-11-05,manufacturing defect,680,USD
+R-0565,O-003322,2026-10-31,arrived damaged,51160,USD
+R-0566,O-003328,2026-11-23,changed mind,23080,USD
+R-0567,O-003340,2026-11-02,manufacturing defect,180,USD
+R-0568,O-003351,2026-11-17,arrived damaged,8860,USD
+R-0569,O-003353,2026-11-23,manufacturing defect,1900,USD
+R-0570,O-003397,2026-10-31,not as described,19640,USD
+R-0571,O-003398,2026-11-20,not as described,45220,USD
+R-0572,O-003399,2026-10-19,changed mind,2440,USD
+R-0573,O-003426,2026-11-12,does not fit the space,1080,USD
+R-0574,O-003439,2026-10-29,not as described,10820,USD
+R-0575,O-003449,2026-11-22,not as described,31760,USD
+R-0576,O-003468,2026-11-27,arrived damaged,15960,USD
+R-0577,O-003472,2026-11-19,not as described,4730,USD
+R-0578,O-003476,2026-11-09,does not fit the space,13500,USD
+R-0579,O-003545,2026-10-23,not as described,280,USD
+R-0580,O-003551,2026-11-26,arrived damaged,6000,USD
+R-0581,O-003553,2026-11-24,arrived damaged,15880,USD
+R-0582,O-003560,2026-11-04,does not fit the space,11550,USD
+R-0583,O-003567,2026-11-12,does not fit the space,16940,USD
+R-0584,O-003683,2026-12-03,does not fit the space,2520,USD
+R-0585,O-003693,2026-10-10,arrived damaged,14780,USD
+R-0586,O-003699,2026-11-07,manufacturing defect,1180,USD
+R-0587,O-003724,2026-10-19,manufacturing defect,280,USD
+R-0588,O-003731,2026-11-12,arrived damaged,6940,USD
+R-0589,O-003755,2026-11-26,does not fit the space,2240,USD
+R-0590,O-003772,2026-10-22,does not fit the space,8720,USD
+R-0591,O-003782,2026-12-05,does not fit the space,14660,USD
+R-0592,O-003794,2026-11-24,does not fit the space,800,USD
+R-0593,O-003800,2026-10-21,arrived damaged,2250,USD
+R-0594,O-003836,2026-10-22,not as described,1900,USD
+R-0595,O-003850,2026-11-30,manufacturing defect,10050,USD
+R-0596,O-003877,2026-10-27,changed mind,1900,USD
+R-0597,O-003882,2026-10-24,manufacturing defect,1870,USD
+R-0598,O-003885,2026-10-09,not as described,9100,USD
+R-0599,O-003894,2026-12-05,arrived damaged,685,USD
+R-0600,O-003897,2026-11-26,does not fit the space,1500,USD
+R-0601,O-003925,2026-11-28,manufacturing defect,9100,USD
+R-0602,O-003932,2026-11-07,changed mind,2420,USD
+R-0603,O-003963,2026-11-17,does not fit the space,12490,USD
+R-0604,O-004013,2026-11-18,manufacturing defect,10360,USD
+R-0605,O-004027,2026-10-15,changed mind,115,USD
+R-0606,O-004053,2026-10-31,not as described,21280,USD
+R-0607,O-004084,2026-10-13,arrived damaged,570,USD
+R-0608,O-004089,2026-11-13,changed mind,13350,USD
+R-0609,O-004106,2026-11-26,not as described,2180,USD
+R-0610,O-004150,2026-10-23,changed mind,2580,USD
+R-0611,O-004199,2026-10-09,changed mind,310,USD
+R-0612,O-004257,2026-10-27,does not fit the space,10200,USD
+R-0613,O-004327,2026-11-08,manufacturing defect,17960,USD
+R-0614,O-004363,2026-11-21,manufacturing defect,16840,USD
+R-0615,O-004412,2026-12-01,manufacturing defect,620,USD
+R-0616,O-004439,2026-11-12,manufacturing defect,14550,USD
+R-0617,O-004440,2026-12-01,not as described,34200,USD
+R-0618,O-004444,2026-12-01,not as described,8180,USD
+R-0619,O-004469,2026-11-14,changed mind,18900,USD
+R-0620,O-004491,2026-10-20,not as described,14780,USD
+R-0621,O-004495,2026-12-04,manufacturing defect,3790,USD
+R-0622,O-004501,2026-10-09,does not fit the space,820,USD
+R-0623,O-004565,2026-11-21,does not fit the space,7840,USD
+R-0624,O-004572,2026-11-22,changed mind,34780,USD
+R-0625,O-004620,2026-12-01,does not fit the space,1090,USD
+R-0626,O-004637,2026-11-15,not as described,5200,USD
+R-0627,O-004646,2026-11-11,manufacturing defect,35840,USD
+R-0628,O-004651,2026-10-30,not as described,17100,USD
+R-0629,O-004656,2026-11-12,does not fit the space,16320,USD
+R-0630,O-004667,2026-12-05,not as described,11280,USD
+R-0631,O-004706,2026-11-05,changed mind,460,USD
+R-0632,O-004713,2026-11-06,not as described,1095,USD
+R-0633,O-004714,2026-11-01,changed mind,95,USD
+R-0634,O-004716,2026-11-05,manufacturing defect,27900,USD
+R-0635,O-004717,2026-10-31,not as described,11700,USD
+R-0636,O-004726,2026-11-25,not as described,2380,USD
+R-0637,O-004727,2026-10-25,changed mind,21000,USD
+R-0638,O-004773,2026-11-02,not as described,14780,USD
+R-0639,O-004799,2026-10-20,not as described,19030,USD
+R-0640,O-004845,2026-10-21,not as described,6570,USD
+R-0641,O-004854,2026-10-27,does not fit the space,24160,USD
+R-0642,O-004866,2026-10-28,manufacturing defect,10020,USD
+R-0643,O-004890,2026-11-14,does not fit the space,1090,USD
+R-0644,O-004911,2026-12-03,not as described,67360,USD
+R-0645,O-004924,2026-11-19,does not fit the space,1480,USD
+R-0646,O-004931,2026-11-04,changed mind,19800,USD
+R-0647,O-004945,2026-10-12,does not fit the space,1760,USD
+R-0648,O-004976,2026-11-11,not as described,9100,USD
+R-0649,O-005012,2026-11-06,arrived damaged,36920,USD
+R-0650,O-005030,2026-10-10,not as described,560,USD
+R-0651,O-005105,2026-10-16,not as described,16780,USD
+R-0652,O-005169,2026-11-30,not as described,21800,USD
+R-0653,O-005197,2026-11-14,arrived damaged,9880,USD
+R-0654,O-005222,2026-11-06,manufacturing defect,27740,USD
+R-0655,O-005224,2026-10-15,manufacturing defect,6570,USD
+R-0656,O-005236,2026-11-23,does not fit the space,4840,USD
+R-0657,O-005238,2026-11-20,does not fit the space,33680,USD
+R-0658,O-005239,2026-10-29,changed mind,38060,USD
+R-0659,O-005245,2026-11-12,changed mind,750,USD
+R-0660,O-005280,2026-10-26,arrived damaged,39000,USD
+R-0661,O-005297,2026-10-22,changed mind,31920,USD
+R-0662,O-005313,2026-12-01,manufacturing defect,980,USD
+R-0663,O-005315,2026-11-10,arrived damaged,10360,USD
+R-0664,O-005327,2026-11-10,changed mind,12620,USD
+R-0665,O-005364,2026-11-26,arrived damaged,1950,USD
+R-0666,O-005377,2026-10-16,manufacturing defect,33950,USD
+R-0667,O-005380,2026-11-09,does not fit the space,31520,USD
+R-0668,O-005388,2026-11-30,does not fit the space,6110,USD
+R-0669,O-005405,2026-11-12,not as described,11330,USD
+R-0670,O-005419,2026-12-04,not as described,8300,USD
+R-0671,O-005429,2026-11-01,does not fit the space,7580,USD
+R-0672,O-005431,2026-11-10,manufacturing defect,1340,USD
+R-0673,O-005439,2026-12-07,changed mind,6730,USD
+R-0674,O-005451,2026-11-19,not as described,5960,USD
+R-0675,O-005455,2026-10-13,manufacturing defect,6120,USD
+R-0676,O-005456,2026-10-28,manufacturing defect,3560,USD
+R-0677,O-005467,2026-11-28,arrived damaged,1125,USD
+R-0678,O-005483,2026-10-26,does not fit the space,1220,USD
+R-0679,O-005491,2026-11-20,not as described,1000,USD
+R-0680,O-005527,2026-11-09,changed mind,740,USD
+R-0681,O-005557,2026-11-23,changed mind,2680,USD
+R-0682,O-005562,2026-11-15,manufacturing defect,3150,USD
+R-0683,O-005603,2026-11-05,does not fit the space,12060,USD
+R-0684,O-005606,2026-10-25,does not fit the space,1890,USD
+R-0685,O-005621,2026-11-01,not as described,8980,USD
+R-0686,O-005622,2026-11-09,manufacturing defect,23400,USD
+R-0687,O-005632,2026-10-26,does not fit the space,3300,USD
+R-0688,O-005654,2026-11-23,does not fit the space,8160,USD
+R-0689,O-005656,2026-11-01,arrived damaged,20040,USD
+R-0690,O-005673,2026-12-05,manufacturing defect,17100,USD
+R-0691,O-005674,2026-10-27,changed mind,1010,USD
+R-0692,O-005692,2026-10-11,arrived damaged,2300,USD
+R-0693,O-005703,2026-11-03,does not fit the space,2320,USD
+R-0694,O-005730,2026-11-21,manufacturing defect,2320,USD
+R-0695,O-005740,2026-10-26,arrived damaged,29320,USD
+R-0696,O-005748,2026-10-16,not as described,14620,USD
+R-0697,O-005756,2026-10-10,does not fit the space,680,USD
+R-0698,O-005759,2026-11-27,arrived damaged,3790,USD
+R-0699,O-005779,2026-10-15,does not fit the space,1880,USD
+R-0700,O-005792,2026-11-06,not as described,9190,USD
+R-0701,O-005862,2026-12-01,manufacturing defect,13360,USD
+R-0702,O-005895,2026-10-19,manufacturing defect,900,USD
+R-0703,O-005897,2026-11-22,arrived damaged,950,USD
+R-0704,O-005904,2026-10-10,not as described,10710,USD
+R-0705,O-005957,2026-11-15,not as described,5100,USD
+R-0706,O-005972,2026-10-28,does not fit the space,1340,USD
+R-0707,O-005973,2026-11-06,does not fit the space,3760,USD
+R-0708,O-005984,2026-11-09,not as described,470,USD
+R-0709,O-005998,2026-11-30,manufacturing defect,14500,USD

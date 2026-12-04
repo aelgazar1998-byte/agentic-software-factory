@@ -1,0 +1,7 @@
+{"who": "coordinator", "to": "log", "what": "mode:inline-personas", "why": "separation here is written instruction, not enforced", "result": "passed", "seconds": 0}
+{"who": "coordinator", "to": "analyst", "what": "brief.md", "why": "the brief and the acceptance criteria before any work", "result": "sent", "seconds": 0.0}
+{"who": "analyst", "to": "coordinator", "what": "numbers.md", "why": "numbers from a calc_numbers.py script saved in the run", "result": "sent", "seconds": 0.0}
+{"who": "writer", "to": "coordinator", "what": "v1.md", "why": "first version from the numbers.md numbers only", "result": "sent", "seconds": 0.0}
+{"who": "coordinator", "to": "checks", "what": "check-v1.txt", "why": "the four checks on the final version", "result": "passed", "seconds": 0.1}
+{"who": "reviewer", "to": "coordinator", "what": "review-v1.md", "why": "item-by-item judgment of the final version", "result": "passed", "seconds": 0.0}
+{"who": "coordinator", "to": "human", "what": "gate.md", "why": "output ready — the final decision belongs to the human", "result": "waiting", "seconds": 0}

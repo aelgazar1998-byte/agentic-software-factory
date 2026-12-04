@@ -1,0 +1,11 @@
+campaign_id,name,channel,start_date,end_date,spend_usd,orders,revenue_attributed_usd,status
+C-101,Summer Sale — Refrigerators,meta,2026-08-01,2026-08-20,92000,210,268000,ended
+C-104,Back to School — Kitchen Small,google,2026-09-01,2026-09-14,46500,540,152000,ended
+C-110,Whites — Washing Machines,meta,2026-09-20,2026-10-05,78000,300,262000,ended
+C-112,Pre-Summer Cool — Air Conditioners,google,2026-10-01,2026-10-18,88000,96,512000,ended
+C-115,Coupon TVs,tiktok,2026-10-08,2026-10-22,39500,240,128000,ended
+C-117,Kitchen Dash — Kettle 300,meta,2026-10-20,2026-11-05,60000,800,240000,ended — needs review
+C-118,Early Black Friday,meta,2026-11-01,2026-11-29,121000,420,486000,running
+C-119,Personal Care — 15% Coupon,tiktok,2026-11-05,2026-11-25,28000,610,96000,running
+C-120,UK — Free Shipping,google,2026-11-10,2026-11-29,54000,130,288000,running
+C-121,October Retargeting,meta,2026-11-12,2026-11-26,18500,340,74000,running

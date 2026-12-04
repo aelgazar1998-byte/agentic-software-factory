@@ -1,0 +1,1 @@
+- 2026-12-03 — tools/plant.py planted: no-source (output: v1.md)

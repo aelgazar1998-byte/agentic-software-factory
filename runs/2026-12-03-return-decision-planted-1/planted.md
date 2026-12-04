@@ -1,0 +1,1 @@
+- 2026-12-03 — tools/plant.py script planted: accept-illegal (output: v1.md)

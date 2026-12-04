@@ -1,0 +1,28 @@
+flowchart TD
+  %% 2026-12-03-partner-first-message-1 — deliveries map
+  ncoordinator["coordinator"]
+  nlog["log"]
+  nwriter["writer"]
+  nanalyst["analyst"]
+  nchecks["checks"]
+  nreviewer["reviewer"]
+  ncoordinator -->|"mode:separate-processes — separation enforced mechanically — every role in its own process"| nlog
+  ncoordinator -->|"acceptance.md — criteria written before the work — a copy stays in the run folder, every item has one owner"| nwriter
+  ncoordinator -->|"brief.md — the brief with the task verbatim and the acceptance criteria before any work"| nanalyst
+  nanalyst -->|"calc_numbers.py — the numbers script is saved — the evidence itself lives in the run"| ncoordinator
+  ncoordinator -->|"numbers.md — calc_numbers.py run by the coordinator and the numbers saved — zero numbers from the head"| nanalyst
+  nwriter -->|"v1.md — version 1, from numbers.md numbers and the acceptance criteria"| ncoordinator
+  ncoordinator -->|"check-v1.txt — the four checks on v1.md — a real exit from each check"| nchecks
+  ncoordinator -->|"auto-v1.txt — [auto] items decided by code before the reviewer — each item's evidence is in the file"| nlog
+  nreviewer -->|"review-v1.md — item-by-item judgment of v1.md against acceptance"| ncoordinator
+  classDef role fill:#1f1f1f,stroke:#FB6002,stroke-width:2px,color:#ffffff,font-size:18px;
+  class ncoordinator,nlog,nwriter,nanalyst,nchecks,nreviewer role
+  linkStyle 0 stroke:#22c55e,stroke-width:3px
+  linkStyle 1 stroke:#FB6002,stroke-width:3px
+  linkStyle 2 stroke:#FB6002,stroke-width:3px
+  linkStyle 3 stroke:#FB6002,stroke-width:3px
+  linkStyle 4 stroke:#22c55e,stroke-width:3px
+  linkStyle 5 stroke:#FB6002,stroke-width:3px
+  linkStyle 6 stroke:#22c55e,stroke-width:3px
+  linkStyle 7 stroke:#22c55e,stroke-width:3px
+  linkStyle 8 stroke:#22c55e,stroke-width:3px

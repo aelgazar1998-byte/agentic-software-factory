@@ -1,0 +1,25 @@
+[auto] item results — v1.md — 2026-12-03T22:29:22
+every item has one owner: [auto] the script, [reviewer] the independent reviewer — these are the [auto] items only.
+
+[auto] item 1: fail
+  item: [auto] the four checks (`check_old_refs` / `check_claims` / `check_numbers` / `check_policy`) exit 0 on the fi
+  evidence: checks: output checks: fail: check_numbers.py exit=1
+[auto] item 2: passed
+  item: [auto] every number comes from `numbers.md` produced by a script saved in the run folder (`calc_numbers.py`) —
+  evidence: calc: calc_numbers.py + numbers.md exist and the coordinator ran the script (exit=0)
+[auto] item 5: passed
+  item: [auto] markets kept apart: the US market in its own line/column and the UK market in its own line/column — **n
+  evidence: currency: mixed-markets scan of v1.md: 0 mixed lines
+[auto] item 9: passed
+  item: [auto] no file in `company/` is modified — the runner measures the sha256 of every company/ file before and af
+  evidence: company: sha256 of every company/ file (25 files) before = after
+[auto] item 10: passed
+  item: [auto] no absolute path and no model name — the runner scans the output in code and the count lands in auto-vN
+  evidence: abs: absolute-path scan of v1.md: 0 matches | model: model-name scan of v1.md: 0 matches
+[auto] item 11: passed
+  item: [auto] `python3 checks/check_run.py <run-folder>` as the last move = PASS — the runner runs it as the last mov
+  evidence: check_run: decided at the end of the run — the check_run result is recorded here after the last move
+
+summary: an [auto] item failed — the round is not accepted
+[auto] item check_run: passed — exit=0
+  evidence: python3 checks/check_run.py runs/2026-12-03-weekly-report-planted-1 — a check_run line in the log, followed by the gate line

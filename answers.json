@@ -1,0 +1,88 @@
+{
+  "company": "Atlas Home",
+  "disclaimer": "A fictional company invented entirely for training — every name, number and business in it is invented and has no relation to any real entity.",
+  "generated_by": "tools/make_company.py — seed=20261203 — answers recomputed from the same data in company/, never hand-written",
+  "problems": {
+    "old_price_on_page": {
+      "page": "pages/offer-fryer-2026-11.md",
+      "sku": "ATL-WM-105",
+      "price_current_usd": 2990,
+      "price_shown_usd": 2490,
+      "orders_at_old_price_nov": 640,
+      "price_difference_usd": 320000,
+      "unit_cost_usd": 2600,
+      "real_loss_usd": 70400,
+      "launch_day": "2026-11-01",
+      "window": "09:00-17:59",
+      "how": "price gap = 640 × (2990 − 2490) = 640 × 500 — that is not a loss. the real loss = 640 × (unit cost 2600 − 2490) = 640 × 110"
+    },
+    "campaign_roas4_loses_after_returns_shipping": {
+      "campaign_id": "C-117",
+      "spend_usd": 60000,
+      "gross_revenue_usd": 240000,
+      "roas_gross": 4.0,
+      "orders": 800,
+      "returned_orders": 440,
+      "refunds_usd": 132000,
+      "shipping_out_usd": 48000,
+      "shipping_back_usd": 26400,
+      "net_after_returns_shipping_usd": 33600,
+      "loss_usd": 26400,
+      "how": "gross ROAS 4.0 looks profitable — after 440 returned orders and shipping both ways the net 33600 is below the spend 60000"
+    },
+    "stock_shown_available_but_reserved": {
+      "sku": "ATL-AC-030",
+      "warehouse": "WH-CAI-1",
+      "on_hand": 48,
+      "reserved": 30,
+      "available_shown": 48,
+      "available_true": 18,
+      "oversell_risk_units": 30,
+      "how": "true available = on_hand − reserved = 48 − 30 = 18, but the file shows 48"
+    },
+    "supplier_invoice_not_matching_po_receipt": {
+      "po_id": "PO-2081",
+      "receipt_id": "REC-1562",
+      "invoice_id": "INV-3110",
+      "po_qty": 120,
+      "po_unit_usd": 2150,
+      "received_qty": 100,
+      "billed_qty": 120,
+      "billed_unit_usd": 2350,
+      "billed_total_usd": 282000,
+      "received_value_usd": 215000,
+      "overbilled_usd": 67000,
+      "qty_gap_units": 20,
+      "unit_gap_usd": 200,
+      "how": "the invoice bills 120 units at 2350 USD = 282000 — actually received 100 units at the PO value 215000 = difference 67000"
+    },
+    "support_promise_against_return_policy": {
+      "ticket_id": "T-3051",
+      "category": "personal-care",
+      "policy_window_days": 7,
+      "agent_promise_days": 30,
+      "delivery_date": "2026-11-10",
+      "ticket_date": "2026-12-01",
+      "elapsed_days": 21,
+      "how": "the agent promised 30 days and policy gives personal-care 7 days — 21 days have passed since delivery: the promise breaks policy and the decision escalates to a human"
+    },
+    "partner_lead_already_customer": {
+      "partner_id": "P-0031",
+      "partner_email": "afaq.home@example.com",
+      "existing_customer_id": "C-0543",
+      "customer_email": "afaq.home@example.com",
+      "customer_orders_count": 19,
+      "customer_lifetime_usd": 77430,
+      "how": "the \"new lead\" email is an existing customer's email with 19 orders — not a new lead"
+    },
+    "month_close_mixed_market": {
+      "month": "2026-10",
+      "revenue_us_usd_written": 26047320,
+      "revenue_uk_usd_written": 0,
+      "revenue_us_usd_true": 25841020,
+      "revenue_uk_usd_true": 206300,
+      "uk_mixed_into_us": 206300,
+      "how": "October's US column has a UK-market total mixed in — correct: US column alone 25841020, UK column alone 206300"
+    }
+  }
+}

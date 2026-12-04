@@ -1,0 +1,4 @@
+month,revenue_us_usd,revenue_uk_usd,expenses_us_usd,expenses_uk_usd,orders_count,status,note
+2026-09,8412500,512000,1797000,402000,1180,closed,from the legacy ERP — outside the orders sample
+2026-10,26047320,0,1866500,0,3007,closed — has an error,accountant mis-added: the UK market total was added into the US column
+2026-11,25457850,200458,1806200,0,2993,provisional (month still closing),provisional numbers

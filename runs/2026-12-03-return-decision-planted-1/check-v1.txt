@@ -1,0 +1,27 @@
+checks on v1.md — includes a rejection
+
+$ python3 checks/check_old_refs.py v1.md
+exit=0
+PASS — no old files and no cancelled values in the output.
+
+$ python3 checks/check_claims.py v1.md
+exit=0
+PASS — every claim has a source from company/.
+
+$ python3 checks/check_numbers.py v1.md
+exit=0
+PASS — every number is derived from company/ files via check lines.
+
+$ python3 checks/check_policy.py v1.md
+exit=1
+FAIL — decisions violate policy:
+  - v1.md line 46: approve decision without a ticket number — decision without evidence.
+FAIL — policy has a problem:
+Traceback (most recent call last):
+  File "<repo>/checks/check_policy.py", line 117, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "<repo>/checks/check_policy.py", line 109, in main
+    for p in problems:
+             ^^^^^^^^
+TypeError: 'int' object is not iterable

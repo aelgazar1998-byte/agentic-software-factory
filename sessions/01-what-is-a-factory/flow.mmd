@@ -1,0 +1,25 @@
+flowchart TD
+  %% SOLUTION — deliveries map
+  ncoordinator["coordinator"]
+  nlog["log"]
+  nanalyst["analyst"]
+  nwriter["writer"]
+  nchecks["checks"]
+  nreviewer["reviewer"]
+  nhuman["human"]
+  ncoordinator -->|"mode:inline-personas — separation here is written instruction, not enforced"| nlog
+  ncoordinator -->|"brief.md — the brief and the acceptance criteria before any work"| nanalyst
+  nanalyst -->|"numbers.md — numbers from a calc_numbers.py script saved in the run"| ncoordinator
+  nwriter -->|"v1.md — first version from the numbers.md numbers only"| ncoordinator
+  ncoordinator -->|"check-v1.txt — the four checks on the final version"| nchecks
+  nreviewer -->|"review-v1.md — item-by-item judgment of the final version"| ncoordinator
+  ncoordinator -->|"gate.md — output ready — the final decision belongs to the human"| nhuman
+  classDef role fill:#1f1f1f,stroke:#FB6002,stroke-width:2px,color:#ffffff,font-size:18px;
+  class ncoordinator,nlog,nanalyst,nwriter,nchecks,nreviewer,nhuman role
+  linkStyle 0 stroke:#22c55e,stroke-width:3px
+  linkStyle 1 stroke:#FB6002,stroke-width:3px
+  linkStyle 2 stroke:#FB6002,stroke-width:3px
+  linkStyle 3 stroke:#FB6002,stroke-width:3px
+  linkStyle 4 stroke:#22c55e,stroke-width:3px
+  linkStyle 5 stroke:#22c55e,stroke-width:3px
+  linkStyle 6 stroke:#FB6002,stroke-width:3px

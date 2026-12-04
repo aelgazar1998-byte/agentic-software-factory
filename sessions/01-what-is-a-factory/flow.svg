@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1124" viewBox="0 0 1240 1124">
+<rect width="100%" height="100%" fill="#141414"/>
+<text x="40" y="50" fill="#FB6002" font-size="32" font-weight="bold" font-family="Cairo, Tahoma, sans-serif">SOLUTION — deliveries map</text>
+<rect x="90" y="90" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="142" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">coordinator</text>
+<rect x="90" y="240" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="292" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">log</text>
+<rect x="90" y="390" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="442" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">analyst</text>
+<rect x="90" y="540" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="592" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">writer</text>
+<rect x="90" y="690" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="742" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">checks</text>
+<rect x="90" y="840" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="892" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">reviewer</text>
+<rect x="90" y="990" width="380" height="84" rx="12" fill="#1f1f1f" stroke="#FB6002" stroke-width="2"/>
+<text x="280" y="1042" fill="#ffffff" font-size="28" font-weight="bold" text-anchor="middle" font-family="Cairo, Tahoma, sans-serif">human</text>
+<defs><marker id="ncoordinator2nlog" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker></defs>
+<line x1="280" y1="174" x2="280" y2="236" stroke="#22c55e" stroke-width="3" marker-end="url(#ncoordinator2nlog)"/>
+<defs><marker id="ncoordinator2nanalyst" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FB6002"/></marker></defs>
+<line x1="280" y1="174" x2="280" y2="386" stroke="#FB6002" stroke-width="3" marker-end="url(#ncoordinator2nanalyst)"/>
+<defs><marker id="nanalyst2ncoordinator" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FB6002"/></marker></defs>
+<path d="M 498 432 C 542 432, 498 132, 498 132" fill="none" stroke="#FB6002" stroke-width="3" marker-end="url(#nanalyst2ncoordinator)"/>
+<defs><marker id="nwriter2ncoordinator" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FB6002"/></marker></defs>
+<path d="M 498 582 C 542 582, 498 132, 498 132" fill="none" stroke="#FB6002" stroke-width="3" marker-end="url(#nwriter2ncoordinator)"/>
+<defs><marker id="ncoordinator2nchecks" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker></defs>
+<line x1="280" y1="174" x2="280" y2="686" stroke="#22c55e" stroke-width="3" marker-end="url(#ncoordinator2nchecks)"/>
+<defs><marker id="nreviewer2ncoordinator" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker></defs>
+<path d="M 498 882 C 542 882, 498 132, 498 132" fill="none" stroke="#22c55e" stroke-width="3" marker-end="url(#nreviewer2ncoordinator)"/>
+<defs><marker id="ncoordinator2nhuman" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#FB6002"/></marker></defs>
+<line x1="280" y1="174" x2="280" y2="986" stroke="#FB6002" stroke-width="3" marker-end="url(#ncoordinator2nhuman)"/>
+<text x="560" y="200" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">mode:inline-personas — separation here is</text>
+<text x="560" y="230" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">written instruction, not enforced</text>
+<text x="560" y="275" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">brief.md — the brief and the acceptance</text>
+<text x="560" y="305" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">criteria before any work</text>
+<text x="560" y="345" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">numbers.md — numbers from a</text>
+<text x="560" y="375" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">calc_numbers.py script saved in the run</text>
+<text x="560" y="420" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">v1.md — first version from the</text>
+<text x="560" y="450" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">numbers.md numbers only</text>
+<text x="560" y="495" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">check-v1.txt — the four checks on the</text>
+<text x="560" y="525" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">final version</text>
+<text x="560" y="570" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">review-v1.md — item-by-item judgment of the</text>
+<text x="560" y="600" fill="#22c55e" font-size="24" font-family="Cairo, Tahoma, sans-serif">final version</text>
+<text x="560" y="645" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">gate.md — output ready — the final</text>
+<text x="560" y="675" fill="#FB6002" font-size="24" font-family="Cairo, Tahoma, sans-serif">decision belongs to the human</text>
+</svg>

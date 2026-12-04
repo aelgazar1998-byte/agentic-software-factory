@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "company_door": {
+      "command": "python3",
+      "args": ["mcp/company_door.py"]
+    }
+  }
+}

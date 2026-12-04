@@ -1,0 +1,13 @@
+supplier_id,name,country,category,lead_time_days
+S-001,Wadi Supplies,CN,refrigerators,13
+S-002,Wadi Supplies,CN,tvs,30
+S-003,Delta Appliance Works,EG,tvs,19
+S-004,Varo Manufacturing,CN,kitchen-small,10
+S-005,Oryx Holding,TR,cooking-ovens,41
+S-006,Delta Appliance Works,TR,tvs,23
+S-007,Borg El Gharbia,TR,kitchen-small,37
+S-008,Orient Industrial Group,EG,refrigerators,16
+S-009,Nova Trading,EG,washers,25
+S-010,Orient Industrial Group,EG,personal-care,25
+S-011,Nova Trading,CN,washers,20
+S-012,Varo Manufacturing,EG,personal-care,16

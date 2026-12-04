@@ -1,0 +1,19 @@
+checks on v1.md — rejected
+
+$ python3 checks/check_old_refs.py v1.md
+exit=0
+PASS — no old files and no cancelled values in the output.
+
+$ python3 checks/check_claims.py v1.md
+exit=0
+PASS — every claim has a source from company/.
+
+$ python3 checks/check_numbers.py v1.md
+exit=1
+FAIL — the numbers have a problem:
+  - check: finance/month_close.csv 2026-10 orders_count=8007 — recompute gave 3007. The number is not derived from the file.
+
+$ python3 checks/check_policy.py v1.md
+exit=0
+PASS — all decisions follow policy (0 decision lines).
+PASS — policy is clean.

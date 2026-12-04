@@ -1,0 +1,1 @@
+Report for month 2026-11, with 2026-10 beside it for comparison: US market and UK market revenue separated, order count, expenses, and the difference — from company/orders.csv and company/expenses.csv against company/finance/month_close.csv.

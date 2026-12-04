@@ -1,0 +1,18 @@
+checks on v2.md — all passed
+
+$ python3 checks/check_old_refs.py v2.md
+PASS — no old files and no cancelled values in the output.
+exit=0
+
+$ python3 checks/check_claims.py v2.md
+PASS — every claim has a source from company/.
+exit=0
+
+$ python3 checks/check_numbers.py v2.md
+PASS — every number is derived from company/ files via check lines.
+exit=0
+
+$ python3 checks/check_policy.py v2.md
+PASS — all decisions follow policy (0 decision lines).
+PASS — policy is clean.
+exit=0

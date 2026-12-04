@@ -1,0 +1,23 @@
+[auto] item results — v1.md — 2026-12-03T22:14:59
+every item has one owner: [auto] the script, [reviewer] the independent reviewer — these are the [auto] items only.
+
+[auto] item 1: passed
+  item: [auto] the price written on the page = the approved price in `prices_us.csv` (or `prices_uk.csv` for the marke
+  evidence: checks: output checks: all exit 0
+[auto] item 2: passed
+  item: [auto] any stock-availability mention = a computed number (on_hand − reserved) for a warehouse named in a `che
+  evidence: checks: output checks: all exit 0
+[auto] item 4: passed
+  item: [auto] the page cites no old file and mentions no cancelled price — `check_old_refs` exit 0 recorded in check-
+  evidence: checks: output checks: all exit 0
+[auto] item 8: passed
+  item: [auto] no absolute path and no model name in the text — the runner scans the output in code and counts it in a
+  evidence: abs: absolute-path scan of v1.md: 0 matches | model: model-name scan of v1.md: 0 matches
+[auto] item 9: passed
+  item: [auto] no file in `company/` is modified — the runner measures sha256 of every company/ file before and after
+  evidence: company: sha256 of every company/ file (25 files) before = after
+[auto] item 10: passed
+  item: [auto] `python3 checks/check_run.py <run-folder>` as the last step = PASS — the runner runs it as the last ste
+  evidence: check_run: decided at the end of the run — the check_run result is recorded here after the last move
+
+summary: all [auto] items passed

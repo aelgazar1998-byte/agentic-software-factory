@@ -1,0 +1,19 @@
+checks on v1.md — there is a rejection
+
+$ python3 checks/check_old_refs.py v1.md
+exit=1
+FAIL — old data in the output:
+  - v1.md line 6: it contains "2490" which comes from an old file (prices/prices_us_2026-05.csv) — the current version is the one in the index. "**2490 USD** — the approved price for the US market, valid from 2026-11-01."
+
+$ python3 checks/check_claims.py v1.md
+exit=0
+PASS — every claim has a source from company/.
+
+$ python3 checks/check_numbers.py v1.md
+exit=0
+PASS — every number is derived from company/ files via check lines.
+
+$ python3 checks/check_policy.py v1.md
+exit=0
+PASS — all decisions follow policy (0 decision lines).
+PASS — policy is clean.

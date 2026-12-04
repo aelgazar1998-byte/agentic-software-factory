@@ -1,0 +1,402 @@
+sku,name,category,brand,unit_cost_usd
+ATL-RF-001,Atlas Digital Refrigerator 4.5 ft,refrigerators,Nova,16790
+ATL-RF-002,Phoenix With Display Refrigerator 5.5 L,refrigerators,Phoenix,24780
+ATL-RF-003,Nova Frost Refrigerator 1200 W,refrigerators,Phoenix,11180
+ATL-RF-004,Atlas Digital Refrigerator 8 kg,refrigerators,Ceramax,19170
+ATL-RF-005,Atlas Beauty Refrigerator 6 L,refrigerators,Ceramax,27160
+ATL-RF-006,Atlas Digital Refrigerator 43 inch,refrigerators,Phoenix,13550
+ATL-RF-007,Atlas Digital Refrigerator 1200 W,refrigerators,Phoenix,21540
+ATL-RF-008,Atlas Beauty Refrigerator 1200 W,refrigerators,Nova,29540
+ATL-RF-009,Atlas Beauty Refrigerator 4.5 ft,refrigerators,Oryx,15930
+ATL-RF-010,Atlas Beauty Refrigerator 4.5 ft,refrigerators,Oryx,23920
+ATL-RF-011,Nova Frost Refrigerator 6 L,refrigerators,Nova,10310
+ATL-RF-012,Phoenix With Display Refrigerator 5.5 L,refrigerators,Delta Bright,18300
+ATL-RF-013,Phoenix With Display Refrigerator 5.5 L,refrigerators,Phoenix,26300
+ATL-RF-014,Phoenix With Display Refrigerator 43 inch,refrigerators,Atlas,12690
+ATL-RF-015,Nova Frost Refrigerator 43 inch,refrigerators,Nova,20680
+ATL-RF-016,Nova Frost Refrigerator 5.5 L,refrigerators,Atlas,28670
+ATL-RF-017,Phoenix With Display Refrigerator 1.5 HP,refrigerators,Phoenix,15060
+ATL-RF-018,Phoenix With Display Refrigerator 6 L,refrigerators,Delta Bright,23060
+ATL-RF-019,Nova Frost Refrigerator 8 kg,refrigerators,Delta Bright,9450
+ATL-RF-020,Nova Frost Refrigerator 6 L,refrigerators,Oryx,17440
+ATL-RF-021,Nova Frost Refrigerator 8 kg,refrigerators,Ceramax,25430
+ATL-RF-022,Nova Frost Refrigerator 1.7 L,refrigerators,Delta Bright,11820
+ATL-RF-023,Atlas Beauty Refrigerator 6 L,refrigerators,Nova,19820
+ATL-RF-024,Atlas Digital Refrigerator 43 inch,refrigerators,Oryx,27810
+ATL-RF-025,Atlas Digital Refrigerator 6 L,refrigerators,Ceramax,14200
+ATL-RF-026,Phoenix With Display Refrigerator 1200 W,refrigerators,Nova,22190
+ATL-RF-027,Nova Frost Refrigerator 1.5 HP,refrigerators,Atlas,30180
+ATL-RF-028,Atlas Digital Refrigerator 1.5 HP,refrigerators,Ceramax,16580
+ATL-RF-029,Phoenix With Display Refrigerator 1.7 L,refrigerators,Phoenix,24570
+ATL-RF-030,Atlas Digital Refrigerator 1.7 L,refrigerators,Ceramax,10960
+ATL-RF-031,Nova Frost Refrigerator 1.5 HP,refrigerators,Atlas,18950
+ATL-RF-032,Atlas Digital Refrigerator 32 inch,refrigerators,Nova,26940
+ATL-RF-033,Phoenix With Display Refrigerator 5.5 L,refrigerators,Delta Bright,13340
+ATL-RF-034,Atlas Beauty Refrigerator 1200 W,refrigerators,Oryx,21330
+ATL-RF-035,Atlas Beauty Refrigerator 32 inch,refrigerators,Nova,29320
+ATL-RF-036,Phoenix With Display Refrigerator 32 inch,refrigerators,Nova,15710
+ATL-RF-037,Nova Frost Refrigerator 8 kg,refrigerators,Ceramax,23700
+ATL-RF-038,Atlas Beauty Refrigerator 4.5 ft,refrigerators,Nova,10100
+ATL-RF-039,Nova Frost Refrigerator 32 inch,refrigerators,Atlas,18090
+ATL-RF-040,Atlas Beauty Refrigerator 4.5 ft,refrigerators,Nova,26080
+ATL-RF-041,Nova Frost Refrigerator 1200 W,refrigerators,Phoenix,12470
+ATL-RF-042,Atlas Beauty Refrigerator 43 inch,refrigerators,Phoenix,20460
+ATL-RF-043,Phoenix With Display Refrigerator 1200 W,refrigerators,Atlas,28460
+ATL-RF-044,Atlas Digital Refrigerator 1200 W,refrigerators,Ceramax,14850
+ATL-RF-045,Nova Frost Refrigerator 1.5 HP,refrigerators,Nova,22840
+ATL-RF-046,Phoenix With Display Refrigerator 8 kg,refrigerators,Oryx,9230
+ATL-RF-047,Atlas Digital Refrigerator 1200 W,refrigerators,Phoenix,17220
+ATL-RF-048,Nova Frost Refrigerator 1.5 HP,refrigerators,Atlas,25220
+ATL-WM-001,Atlas Automatic Washing Machine 6 L,washers,Oryx,7010
+ATL-WM-002,Phoenix Steam Washing Machine 8 kg,washers,Delta Bright,10410
+ATL-WM-003,Phoenix Steam Washing Machine 1200 W,washers,Nova,4610
+ATL-WM-004,Phoenix Steam Washing Machine 43 inch,washers,Phoenix,8020
+ATL-WM-005,Atlas Automatic Washing Machine 32 inch,washers,Delta Bright,11420
+ATL-WM-006,Atlas Salment Washing Machine 4.5 ft,washers,Phoenix,5620
+ATL-WM-007,Atlas Salment Washing Machine 8 kg,washers,Oryx,9020
+ATL-WM-008,Atlas Automatic Washing Machine 5.5 L,washers,Oryx,12430
+ATL-WM-009,Nova Twin Tub Washing Machine 6 L,washers,Phoenix,6640
+ATL-WM-010,Nova Twin Tub Washing Machine 5.5 L,washers,Oryx,10040
+ATL-WM-011,Atlas Salment Washing Machine 43 inch,washers,Atlas,4240
+ATL-WM-012,Atlas Automatic Washing Machine 8 kg,washers,Ceramax,7650
+ATL-WM-013,Nova Twin Tub Washing Machine 5.5 L,washers,Atlas,11060
+ATL-WM-014,Phoenix Steam Washing Machine 32 inch,washers,Ceramax,5260
+ATL-WM-015,Atlas Salment Washing Machine 4.5 ft,washers,Atlas,8660
+ATL-WM-016,Atlas Salment Washing Machine 1200 W,washers,Delta Bright,12060
+ATL-WM-017,Phoenix Steam Washing Machine 1200 W,washers,Atlas,6270
+ATL-WM-018,Phoenix Steam Washing Machine 43 inch,washers,Phoenix,9670
+ATL-WM-019,Atlas Salment Washing Machine 4.5 ft,washers,Delta Bright,3870
+ATL-WM-020,Atlas Automatic Washing Machine 43 inch,washers,Ceramax,7280
+ATL-WM-021,Atlas Automatic Washing Machine 1.7 L,washers,Oryx,10690
+ATL-WM-022,Atlas Automatic Washing Machine 1.7 L,washers,Nova,4890
+ATL-WM-023,Phoenix Steam Washing Machine 1.5 HP,washers,Oryx,8290
+ATL-WM-024,Nova Twin Tub Washing Machine 4.5 ft,washers,Ceramax,11700
+ATL-WM-025,Phoenix Steam Washing Machine 8 kg,washers,Oryx,5900
+ATL-WM-026,Nova Twin Tub Washing Machine 1.5 HP,washers,Ceramax,9300
+ATL-WM-027,Nova Twin Tub Washing Machine 1.5 HP,washers,Oryx,12700
+ATL-WM-028,Atlas Automatic Washing Machine 43 inch,washers,Delta Bright,6910
+ATL-WM-029,Atlas Salment Washing Machine 8 kg,washers,Nova,10320
+ATL-WM-030,Atlas Salment Washing Machine 6 L,washers,Nova,4520
+ATL-WM-031,Nova Twin Tub Washing Machine 32 inch,washers,Nova,7920
+ATL-WM-032,Atlas Salment Washing Machine 1200 W,washers,Ceramax,11330
+ATL-WM-033,Atlas Salment Washing Machine 6 L,washers,Phoenix,5540
+ATL-WM-034,Atlas Salment Washing Machine 1200 W,washers,Atlas,8940
+ATL-WM-035,Phoenix Steam Washing Machine 32 inch,washers,Nova,12340
+ATL-WM-036,Atlas Automatic Washing Machine 4.5 ft,washers,Delta Bright,6540
+ATL-WM-037,Nova Twin Tub Washing Machine 8 kg,washers,Oryx,9950
+ATL-WM-038,Atlas Automatic Washing Machine 8 kg,washers,Delta Bright,4150
+ATL-WM-039,Nova Twin Tub Washing Machine 1.5 HP,washers,Atlas,7550
+ATL-WM-040,Atlas Salment Washing Machine 5.5 L,washers,Oryx,10960
+ATL-WM-041,Phoenix Steam Washing Machine 1200 W,washers,Atlas,5170
+ATL-WM-042,Nova Twin Tub Washing Machine 1200 W,washers,Phoenix,8570
+ATL-WM-043,Phoenix Steam Washing Machine 1.5 HP,washers,Phoenix,11970
+ATL-WM-044,Atlas Salment Washing Machine 32 inch,washers,Delta Bright,6180
+ATL-WM-045,Nova Twin Tub Washing Machine 43 inch,washers,Oryx,9580
+ATL-WM-046,Phoenix Steam Washing Machine 32 inch,washers,Delta Bright,3780
+ATL-WM-047,Nova Twin Tub Washing Machine 32 inch,washers,Phoenix,7180
+ATL-WM-048,Atlas Salment Washing Machine 5.5 L,washers,Atlas,10590
+ATL-WM-049,Atlas Automatic Washing Machine 1.7 L,washers,Oryx,4800
+ATL-WM-050,Nova Twin Tub Washing Machine 4.5 ft,washers,Nova,8200
+ATL-WM-051,Atlas Automatic Washing Machine 1200 W,washers,Delta Bright,11600
+ATL-WM-052,Nova Twin Tub Washing Machine 32 inch,washers,Phoenix,5810
+ATL-AC-001,Phoenix Cassette Air Conditioner 1200 W,acs,Oryx,11640
+ATL-AC-002,Atlas Split Air Conditioner 5.5 L,acs,Phoenix,16080
+ATL-AC-003,Nova Inverter Air Conditioner 4.5 ft,acs,Phoenix,8520
+ATL-AC-004,Atlas Split Air Conditioner 32 inch,acs,Nova,12960
+ATL-AC-005,Oryx Portable Air Conditioner 6 L,acs,Ceramax,17400
+ATL-AC-006,Phoenix Cassette Air Conditioner 1.7 L,acs,Ceramax,9840
+ATL-AC-007,Nova Inverter Air Conditioner 1200 W,acs,Atlas,14280
+ATL-AC-008,Oryx Portable Air Conditioner 8 kg,acs,Delta Bright,18720
+ATL-AC-009,Nova Inverter Air Conditioner 1.5 HP,acs,Delta Bright,11160
+ATL-AC-010,Oryx Portable Air Conditioner 32 inch,acs,Phoenix,15600
+ATL-AC-011,Nova Inverter Air Conditioner 6 L,acs,Ceramax,8040
+ATL-AC-012,Nova Inverter Air Conditioner 1.7 L,acs,Ceramax,12480
+ATL-AC-013,Phoenix Cassette Air Conditioner 32 inch,acs,Nova,16920
+ATL-AC-014,Atlas Split Air Conditioner 8 kg,acs,Ceramax,9360
+ATL-AC-015,Oryx Portable Air Conditioner 1.7 L,acs,Nova,13800
+ATL-AC-016,Atlas Split Air Conditioner 5.5 L,acs,Delta Bright,18240
+ATL-AC-017,Nova Inverter Air Conditioner 4.5 ft,acs,Ceramax,10680
+ATL-AC-018,Nova Inverter Air Conditioner 4.5 ft,acs,Nova,15120
+ATL-AC-019,Nova Inverter Air Conditioner 6 L,acs,Oryx,7560
+ATL-AC-020,Phoenix Cassette Air Conditioner 1.7 L,acs,Oryx,12000
+ATL-AC-021,Phoenix Cassette Air Conditioner 4.5 ft,acs,Atlas,16440
+ATL-AC-022,Nova Inverter Air Conditioner 1200 W,acs,Ceramax,8880
+ATL-AC-023,Atlas Split Air Conditioner 43 inch,acs,Atlas,13320
+ATL-AC-024,Nova Inverter Air Conditioner 5.5 L,acs,Oryx,17760
+ATL-AC-025,Nova Inverter Air Conditioner 1.7 L,acs,Ceramax,10200
+ATL-AC-026,Atlas Split Air Conditioner 4.5 ft,acs,Phoenix,14640
+ATL-AC-027,Nova Inverter Air Conditioner 1.5 HP,acs,Delta Bright,19080
+ATL-AC-028,Nova Inverter Air Conditioner 1.5 HP,acs,Phoenix,11520
+ATL-AC-029,Nova Inverter Air Conditioner 32 inch,acs,Ceramax,15960
+ATL-AC-030,Nova Air Fryer 5.5 L,kitchen-small,Nova,760
+ATL-AC-031,Phoenix Cassette Air Conditioner 32 inch,acs,Ceramax,12840
+ATL-AC-032,Nova Inverter Air Conditioner 32 inch,acs,Nova,17280
+ATL-AC-033,Nova Inverter Air Conditioner 6 L,acs,Atlas,9720
+ATL-AC-034,Atlas Split Air Conditioner 4.5 ft,acs,Delta Bright,14160
+ATL-AC-035,Phoenix Cassette Air Conditioner 5.5 L,acs,Phoenix,18600
+ATL-AC-036,Atlas Split Air Conditioner 43 inch,acs,Ceramax,11040
+ATL-AC-037,Nova Inverter Air Conditioner 1.5 HP,acs,Nova,15480
+ATL-AC-038,Oryx Portable Air Conditioner 1200 W,acs,Nova,7920
+ATL-AC-039,Phoenix Cassette Air Conditioner 1200 W,acs,Atlas,12360
+ATL-AC-040,Nova Inverter Air Conditioner 8 kg,acs,Delta Bright,16800
+ATL-AC-041,Atlas Split Air Conditioner 6 L,acs,Delta Bright,9240
+ATL-AC-042,Nova Inverter Air Conditioner 1.7 L,acs,Nova,13680
+ATL-AC-043,Atlas Split Air Conditioner 1.5 HP,acs,Nova,18120
+ATL-AC-044,Oryx Portable Air Conditioner 32 inch,acs,Atlas,10560
+ATL-KT-001,Atlas Stainless Kettle 1.7 L,kitchen-small,Atlas,240
+ATL-KT-002,Atlas Stainless Kettle 1200 W,kitchen-small,Delta Bright,2040
+ATL-KT-003,Atlas Grinder 8 kg,kitchen-small,Oryx,780
+ATL-KT-004,Atlas Grinder 43 inch,kitchen-small,Nova,1520
+ATL-KT-005,Nova Air Fryer 4.5 ft,kitchen-small,Delta Bright,2260
+ATL-KT-006,Atlas Stainless Kettle 1200 W,kitchen-small,Nova,1000
+ATL-KT-007,Nova Air Fryer 5.5 L,kitchen-small,Delta Bright,1740
+ATL-KT-008,Nova Air Fryer 6 L,kitchen-small,Ceramax,2480
+ATL-KT-009,Phoenix Microwave 1.5 HP,kitchen-small,Delta Bright,1220
+ATL-KT-010,Nova Air Fryer 6 L,kitchen-small,Oryx,1960
+ATL-KT-011,Atlas Grinder 1.5 HP,kitchen-small,Delta Bright,700
+ATL-KT-012,Atlas Grinder 1.7 L,kitchen-small,Atlas,1440
+ATL-KT-013,Atlas Stainless Kettle 43 inch,kitchen-small,Phoenix,2180
+ATL-KT-014,Atlas Grinder 1.5 HP,kitchen-small,Atlas,920
+ATL-KT-015,Atlas Grinder 4.5 ft,kitchen-small,Atlas,1660
+ATL-KT-016,Atlas Stainless Kettle 6 L,kitchen-small,Phoenix,2400
+ATL-KT-017,Atlas Grinder 1200 W,kitchen-small,Nova,1140
+ATL-KT-018,Atlas Glass Blender 1.7 L,kitchen-small,Nova,1880
+ATL-KT-019,Atlas Stainless Kettle 1200 W,kitchen-small,Ceramax,620
+ATL-KT-020,Phoenix Microwave 4.5 ft,kitchen-small,Atlas,1360
+ATL-KT-021,Atlas Glass Blender 6 L,kitchen-small,Oryx,2100
+ATL-KT-022,Atlas Grinder 1.5 HP,kitchen-small,Nova,840
+ATL-KT-023,Atlas Grinder 4.5 ft,kitchen-small,Atlas,1580
+ATL-KT-024,Atlas Stainless Kettle 1.5 HP,kitchen-small,Nova,2320
+ATL-KT-025,Phoenix Microwave 4.5 ft,kitchen-small,Ceramax,1060
+ATL-KT-026,Phoenix Microwave 6 L,kitchen-small,Oryx,1800
+ATL-KT-027,Atlas Glass Blender 1.7 L,kitchen-small,Phoenix,2540
+ATL-KT-028,Atlas Glass Blender 1.7 L,kitchen-small,Delta Bright,1280
+ATL-KT-029,Atlas Grinder 8 kg,kitchen-small,Nova,2020
+ATL-KT-030,Atlas Stainless Kettle 1.5 HP,kitchen-small,Phoenix,760
+ATL-KT-031,Atlas Glass Blender 1200 W,kitchen-small,Ceramax,1500
+ATL-KT-032,Atlas Glass Blender 8 kg,kitchen-small,Atlas,2240
+ATL-KT-033,Atlas Glass Blender 5.5 L,kitchen-small,Delta Bright,980
+ATL-KT-034,Atlas Grinder 6 L,kitchen-small,Atlas,1720
+ATL-KT-035,Nova Air Fryer 1200 W,kitchen-small,Nova,2460
+ATL-KT-036,Atlas Stainless Kettle 8 kg,kitchen-small,Nova,1200
+ATL-KT-037,Atlas Grinder 1.5 HP,kitchen-small,Nova,1940
+ATL-KT-038,Atlas Grinder 32 inch,kitchen-small,Delta Bright,680
+ATL-KT-039,Phoenix Microwave 32 inch,kitchen-small,Delta Bright,1420
+ATL-KT-040,Atlas Stainless Kettle 6 L,kitchen-small,Phoenix,2160
+ATL-KT-041,Atlas Glass Blender 4.5 ft,kitchen-small,Atlas,900
+ATL-KT-042,Atlas Stainless Kettle 1.5 HP,kitchen-small,Nova,1640
+ATL-KT-043,Nova Air Fryer 8 kg,kitchen-small,Nova,2380
+ATL-KT-044,Atlas Grinder 4.5 ft,kitchen-small,Oryx,1120
+ATL-KT-045,Atlas Grinder 5.5 L,kitchen-small,Ceramax,1860
+ATL-KT-046,Atlas Stainless Kettle 1200 W,kitchen-small,Ceramax,600
+ATL-KT-047,Atlas Grinder 4.5 ft,kitchen-small,Atlas,1340
+ATL-KT-048,Nova Air Fryer 1200 W,kitchen-small,Oryx,2080
+ATL-KT-049,Atlas Stainless Kettle 4.5 ft,kitchen-small,Delta Bright,820
+ATL-KT-050,Atlas Grinder 4.5 ft,kitchen-small,Nova,1560
+ATL-KT-051,Nova Air Fryer 4.5 ft,kitchen-small,Atlas,2300
+ATL-KT-052,Phoenix Microwave 1.5 HP,kitchen-small,Ceramax,1040
+ATL-KT-053,Atlas Glass Blender 5.5 L,kitchen-small,Delta Bright,1780
+ATL-KT-054,Atlas Glass Blender 1.5 HP,kitchen-small,Oryx,2520
+ATL-KT-055,Nova Air Fryer 5.5 L,kitchen-small,Nova,1260
+ATL-KT-056,Atlas Stainless Kettle 1.7 L,kitchen-small,Nova,2000
+ATL-KT-057,Nova Air Fryer 6 L,kitchen-small,Ceramax,740
+ATL-KT-058,Atlas Glass Blender 32 inch,kitchen-small,Phoenix,1480
+ATL-KT-059,Atlas Grinder 1.5 HP,kitchen-small,Atlas,2220
+ATL-KT-060,Phoenix Microwave 32 inch,kitchen-small,Oryx,960
+ATL-KT-061,Phoenix Microwave 1.7 L,kitchen-small,Atlas,1700
+ATL-KT-062,Phoenix Microwave 1200 W,kitchen-small,Ceramax,2440
+ATL-KT-063,Atlas Stainless Kettle 8 kg,kitchen-small,Oryx,1180
+ATL-KT-064,Atlas Glass Blender 6 L,kitchen-small,Delta Bright,1920
+ATL-KT-065,Phoenix Microwave 1200 W,kitchen-small,Atlas,660
+ATL-KT-066,Phoenix Microwave 1200 W,kitchen-small,Delta Bright,1400
+ATL-KT-067,Nova Air Fryer 1.7 L,kitchen-small,Delta Bright,2140
+ATL-KT-068,Nova Air Fryer 4.5 ft,kitchen-small,Ceramax,880
+ATL-KT-069,Atlas Glass Blender 1200 W,kitchen-small,Phoenix,1620
+ATL-KT-070,Atlas Stainless Kettle 1.7 L,kitchen-small,Ceramax,2360
+ATL-KT-071,Nova Air Fryer 8 kg,kitchen-small,Ceramax,1100
+ATL-KT-072,Atlas Stainless Kettle 32 inch,kitchen-small,Ceramax,1840
+ATL-KT-073,Phoenix Microwave 8 kg,kitchen-small,Delta Bright,580
+ATL-KT-074,Atlas Stainless Kettle 1200 W,kitchen-small,Atlas,1320
+ATL-KT-075,Atlas Grinder 1.5 HP,kitchen-small,Oryx,2060
+ATL-KT-076,Atlas Stainless Kettle 32 inch,kitchen-small,Ceramax,800
+ATL-KT-077,Nova Air Fryer 43 inch,kitchen-small,Nova,1540
+ATL-KT-078,Nova Air Fryer 5.5 L,kitchen-small,Oryx,2280
+ATL-KT-079,Atlas Grinder 1.7 L,kitchen-small,Oryx,1020
+ATL-KT-080,Atlas Stainless Kettle 4.5 ft,kitchen-small,Delta Bright,1760
+ATL-KT-081,Nova Air Fryer 32 inch,kitchen-small,Phoenix,2500
+ATL-KT-082,Phoenix Microwave 8 kg,kitchen-small,Ceramax,1240
+ATL-KT-083,Atlas Grinder 1.5 HP,kitchen-small,Delta Bright,1980
+ATL-KT-084,Nova Air Fryer 5.5 L,kitchen-small,Delta Bright,720
+ATL-KT-085,Atlas Grinder 43 inch,kitchen-small,Ceramax,1460
+ATL-KT-086,Atlas Grinder 1200 W,kitchen-small,Atlas,2200
+ATL-KT-087,Atlas Stainless Kettle 8 kg,kitchen-small,Phoenix,940
+ATL-KT-088,Atlas Grinder 1200 W,kitchen-small,Delta Bright,1680
+ATL-KT-089,Atlas Glass Blender 1200 W,kitchen-small,Atlas,2420
+ATL-KT-090,Phoenix Microwave 4.5 ft,kitchen-small,Nova,1160
+ATL-KT-091,Phoenix Microwave 1.5 HP,kitchen-small,Oryx,1900
+ATL-KT-092,Phoenix Microwave 32 inch,kitchen-small,Ceramax,640
+ATL-PC-001,Atlas Pro Hair Dryer 6 L,personal-care,Nova,540
+ATL-PC-002,Atlas Pro Hair Dryer 32 inch,personal-care,Atlas,880
+ATL-PC-003,Atlas Pro Hair Dryer 1.7 L,personal-care,Ceramax,300
+ATL-PC-004,Nova Electric Electric Toothbrush 32 inch,personal-care,Phoenix,640
+ATL-PC-005,Nova Electric Electric Toothbrush 1200 W,personal-care,Phoenix,980
+ATL-PC-006,Oryx Shaver 43 inch,personal-care,Ceramax,400
+ATL-PC-007,Nova Electric Electric Toothbrush 4.5 ft,personal-care,Phoenix,740
+ATL-PC-008,Atlas Pro Hair Dryer 1.5 HP,personal-care,Ceramax,1080
+ATL-PC-009,Oryx Shaver 1.7 L,personal-care,Delta Bright,500
+ATL-PC-010,Nova Electric Electric Toothbrush 1200 W,personal-care,Nova,850
+ATL-PC-011,Atlas Pro Hair Dryer 6 L,personal-care,Delta Bright,260
+ATL-PC-012,Oryx Shaver 4.5 ft,personal-care,Nova,610
+ATL-PC-013,Oryx Shaver 8 kg,personal-care,Delta Bright,940
+ATL-PC-014,Atlas Pro Hair Dryer 1200 W,personal-care,Ceramax,370
+ATL-PC-015,Atlas Peeler 1.7 L,personal-care,Nova,700
+ATL-PC-016,Atlas Peeler 8 kg,personal-care,Ceramax,1050
+ATL-PC-017,Atlas Peeler 5.5 L,personal-care,Nova,460
+ATL-PC-018,Atlas Pro Hair Dryer 5.5 L,personal-care,Delta Bright,810
+ATL-PC-019,Nova Electric Electric Toothbrush 4.5 ft,personal-care,Oryx,220
+ATL-PC-020,Nova Electric Electric Toothbrush 4.5 ft,personal-care,Delta Bright,570
+ATL-PC-021,Atlas Peeler 1.5 HP,personal-care,Oryx,910
+ATL-PC-022,Atlas Pro Hair Dryer 1.5 HP,personal-care,Ceramax,330
+ATL-PC-023,Atlas Peeler 1200 W,personal-care,Delta Bright,670
+ATL-PC-024,Atlas Peeler 1.7 L,personal-care,Oryx,1010
+ATL-PC-025,Oryx Shaver 4.5 ft,personal-care,Atlas,430
+ATL-PC-026,Atlas Pro Hair Dryer 32 inch,personal-care,Nova,770
+ATL-PC-027,Atlas Peeler 1.5 HP,personal-care,Atlas,1110
+ATL-PC-028,Atlas Peeler 5.5 L,personal-care,Ceramax,530
+ATL-PC-029,Atlas Pro Hair Dryer 1200 W,personal-care,Ceramax,870
+ATL-PC-030,Atlas Pro Hair Dryer 8 kg,personal-care,Phoenix,290
+ATL-PC-031,Nova Electric Electric Toothbrush 1200 W,personal-care,Atlas,630
+ATL-PC-032,Atlas Peeler 32 inch,personal-care,Phoenix,980
+ATL-PC-033,Oryx Shaver 1200 W,personal-care,Ceramax,390
+ATL-PC-034,Atlas Peeler 8 kg,personal-care,Atlas,740
+ATL-PC-035,Nova Electric Electric Toothbrush 8 kg,personal-care,Oryx,1070
+ATL-PC-036,Atlas Pro Hair Dryer 6 L,personal-care,Ceramax,500
+ATL-PC-037,Atlas Peeler 5.5 L,personal-care,Atlas,830
+ATL-PC-038,Nova Electric Electric Toothbrush 4.5 ft,personal-care,Delta Bright,260
+ATL-PC-039,Nova Electric Electric Toothbrush 1200 W,personal-care,Atlas,590
+ATL-PC-040,Atlas Peeler 4.5 ft,personal-care,Delta Bright,940
+ATL-PC-041,Atlas Peeler 1200 W,personal-care,Oryx,360
+ATL-PC-042,Atlas Peeler 43 inch,personal-care,Atlas,700
+ATL-PC-043,Nova Electric Electric Toothbrush 5.5 L,personal-care,Oryx,1040
+ATL-PC-044,Nova Electric Electric Toothbrush 32 inch,personal-care,Nova,460
+ATL-PC-045,Oryx Shaver 32 inch,personal-care,Nova,800
+ATL-PC-046,Oryx Shaver 8 kg,personal-care,Oryx,220
+ATL-PC-047,Nova Electric Electric Toothbrush 43 inch,personal-care,Oryx,560
+ATL-PC-048,Oryx Shaver 6 L,personal-care,Ceramax,900
+ATL-PC-049,Oryx Shaver 43 inch,personal-care,Ceramax,320
+ATL-PC-050,Atlas Pro Hair Dryer 32 inch,personal-care,Nova,660
+ATL-PC-051,Oryx Shaver 1.5 HP,personal-care,Nova,1000
+ATL-PC-052,Atlas Peeler 43 inch,personal-care,Atlas,420
+ATL-PC-053,Oryx Shaver 1200 W,personal-care,Nova,760
+ATL-PC-054,Oryx Shaver 1.5 HP,personal-care,Oryx,1100
+ATL-PC-055,Atlas Pro Hair Dryer 1.5 HP,personal-care,Ceramax,520
+ATL-PC-056,Atlas Peeler 1.7 L,personal-care,Ceramax,860
+ATL-PC-057,Nova Electric Electric Toothbrush 5.5 L,personal-care,Delta Bright,280
+ATL-PC-058,Nova Electric Electric Toothbrush 32 inch,personal-care,Atlas,620
+ATL-PC-059,Atlas Pro Hair Dryer 8 kg,personal-care,Nova,960
+ATL-PC-060,Atlas Pro Hair Dryer 5.5 L,personal-care,Phoenix,380
+ATL-PC-061,Atlas Peeler 1200 W,personal-care,Delta Bright,730
+ATL-PC-062,Atlas Peeler 5.5 L,personal-care,Phoenix,1060
+ATL-PC-063,Atlas Peeler 8 kg,personal-care,Nova,490
+ATL-PC-064,Atlas Pro Hair Dryer 6 L,personal-care,Oryx,820
+ATL-PC-065,Nova Electric Electric Toothbrush 1.7 L,personal-care,Oryx,250
+ATL-PC-066,Nova Electric Electric Toothbrush 43 inch,personal-care,Oryx,580
+ATL-CK-001,Atlas Gas Oven 5-burner 6 L,cooking,Oryx,7090
+ATL-CK-002,Atlas Gas Oven 5-burner 1.7 L,cooking,Atlas,11380
+ATL-CK-003,Atlas Gas Oven 5-burner 1200 W,cooking,Atlas,4080
+ATL-CK-004,Atlas Hot Plate 6 L,cooking,Atlas,8370
+ATL-CK-005,Phoenix Electric Oven 43 inch,cooking,Ceramax,12660
+ATL-CK-006,Atlas Hot Plate 5.5 L,cooking,Oryx,5350
+ATL-CK-007,Oryx Grill 1200 W,cooking,Phoenix,9650
+ATL-CK-008,Oryx Grill 32 inch,cooking,Delta Bright,13940
+ATL-CK-009,Atlas Gas Oven 5-burner 1.5 HP,cooking,Oryx,6620
+ATL-CK-010,Oryx Grill 43 inch,cooking,Delta Bright,10920
+ATL-CK-011,Phoenix Electric Oven 1200 W,cooking,Phoenix,3620
+ATL-CK-012,Phoenix Electric Oven 1.7 L,cooking,Atlas,7900
+ATL-CK-013,Phoenix Electric Oven 4.5 ft,cooking,Nova,12190
+ATL-CK-014,Atlas Gas Oven 5-burner 1200 W,cooking,Delta Bright,4890
+ATL-CK-015,Atlas Hot Plate 5.5 L,cooking,Ceramax,9180
+ATL-CK-016,Atlas Hot Plate 1.5 HP,cooking,Phoenix,13470
+ATL-CK-017,Atlas Hot Plate 5.5 L,cooking,Nova,6160
+ATL-CK-018,Phoenix Electric Oven 6 L,cooking,Atlas,10460
+ATL-CK-019,Phoenix Electric Oven 1.7 L,cooking,Nova,3150
+ATL-CK-020,Phoenix Electric Oven 4.5 ft,cooking,Phoenix,7440
+ATL-CK-021,Phoenix Electric Oven 1.7 L,cooking,Phoenix,11730
+ATL-CK-022,Atlas Gas Oven 5-burner 4.5 ft,cooking,Phoenix,4420
+ATL-CK-023,Oryx Grill 43 inch,cooking,Nova,8720
+ATL-CK-024,Phoenix Electric Oven 5.5 L,cooking,Nova,13010
+ATL-CK-025,Atlas Hot Plate 1200 W,cooking,Oryx,5700
+ATL-CK-026,Atlas Gas Oven 5-burner 43 inch,cooking,Oryx,9990
+ATL-CK-027,Oryx Grill 43 inch,cooking,Atlas,14290
+ATL-CK-028,Atlas Gas Oven 5-burner 4.5 ft,cooking,Ceramax,6980
+ATL-CK-029,Oryx Grill 4.5 ft,cooking,Atlas,11260
+ATL-CK-030,Atlas Hot Plate 1200 W,cooking,Nova,3960
+ATL-CK-031,Oryx Grill 8 kg,cooking,Delta Bright,8260
+ATL-CK-032,Phoenix Electric Oven 8 kg,cooking,Nova,12540
+ATL-CK-033,Atlas Gas Oven 5-burner 5.5 L,cooking,Ceramax,5230
+ATL-CK-034,Oryx Grill 8 kg,cooking,Atlas,9530
+ATL-CK-035,Oryx Grill 32 inch,cooking,Delta Bright,13820
+ATL-CK-036,Atlas Hot Plate 5.5 L,cooking,Atlas,6510
+ATL-CK-037,Atlas Hot Plate 8 kg,cooking,Atlas,10800
+ATL-CK-038,Atlas Gas Oven 5-burner 43 inch,cooking,Atlas,3500
+ATL-CK-039,Phoenix Electric Oven 8 kg,cooking,Atlas,7790
+ATL-CK-040,Oryx Grill 4.5 ft,cooking,Phoenix,12080
+ATL-CK-041,Atlas Gas Oven 5-burner 4.5 ft,cooking,Atlas,4770
+ATL-CK-042,Oryx Grill 4.5 ft,cooking,Phoenix,9060
+ATL-CK-043,Phoenix Electric Oven 6 L,cooking,Oryx,13360
+ATL-CK-044,Atlas Hot Plate 6 L,cooking,Phoenix,6050
+ATL-CK-045,Atlas Gas Oven 5-burner 5.5 L,cooking,Oryx,10340
+ATL-CK-046,Atlas Gas Oven 5-burner 6 L,cooking,Oryx,3030
+ATL-CK-047,Atlas Hot Plate 1.7 L,cooking,Atlas,7330
+ATL-CK-048,Oryx Grill 5.5 L,cooking,Delta Bright,11620
+ATL-TV-001,Phoenix Android TV 32 inch,tvs,Ceramax,10460
+ATL-TV-002,Phoenix Android TV 32 inch,tvs,Phoenix,16540
+ATL-TV-003,Nova 4K TV 4.5 ft,tvs,Delta Bright,6210
+ATL-TV-004,Nova 4K TV 32 inch,tvs,Atlas,12270
+ATL-TV-005,Phoenix Android TV 1.5 HP,tvs,Delta Bright,18340
+ATL-TV-006,Phoenix Android TV 1200 W,tvs,Delta Bright,8010
+ATL-TV-007,Phoenix Android TV 1200 W,tvs,Ceramax,14080
+ATL-TV-008,Nova 4K TV 43 inch,tvs,Phoenix,20140
+ATL-TV-009,Phoenix Android TV 1200 W,tvs,Phoenix,9810
+ATL-TV-010,Phoenix Android TV 4.5 ft,tvs,Phoenix,15880
+ATL-TV-011,Atlas Smart TV 1.7 L,tvs,Oryx,5550
+ATL-TV-012,Nova 4K TV 32 inch,tvs,Oryx,11620
+ATL-TV-013,Atlas Smart TV 1.5 HP,tvs,Nova,17680
+ATL-TV-014,Atlas Smart TV 5.5 L,tvs,Nova,7350
+ATL-TV-015,Atlas Smart TV 43 inch,tvs,Delta Bright,13420
+ATL-TV-016,Atlas Smart TV 32 inch,tvs,Atlas,19490
+ATL-TV-017,Phoenix Android TV 1.7 L,tvs,Phoenix,9150
+ATL-TV-018,Nova 4K TV 32 inch,tvs,Ceramax,15220
+ATL-TV-019,Nova 4K TV 1200 W,tvs,Atlas,4900
+ATL-TV-020,Atlas Smart TV 1.7 L,tvs,Nova,10960
+ATL-TV-021,Nova 4K TV 5.5 L,tvs,Phoenix,17020
+ATL-TV-022,Atlas Smart TV 4.5 ft,tvs,Oryx,6700
+ATL-TV-023,Atlas Smart TV 43 inch,tvs,Phoenix,12770
+ATL-TV-024,Phoenix Android TV 1200 W,tvs,Delta Bright,18830
+ATL-TV-025,Phoenix Android TV 1200 W,tvs,Ceramax,8500
+ATL-TV-026,Phoenix Android TV 8 kg,tvs,Nova,14570
+ATL-TV-027,Nova 4K TV 32 inch,tvs,Atlas,20640
+ATL-TV-028,Phoenix Android TV 1200 W,tvs,Atlas,10300
+ATL-TV-029,Phoenix Android TV 1.7 L,tvs,Phoenix,16370
+ATL-TV-030,Atlas Smart TV 1200 W,tvs,Atlas,6040
+ATL-TV-031,Phoenix Android TV 8 kg,tvs,Oryx,12110
+ATL-TV-032,Phoenix Android TV 5.5 L,tvs,Phoenix,18180
+ATL-TV-033,Atlas Smart TV 8 kg,tvs,Atlas,7840
+ATL-TV-034,Nova 4K TV 1200 W,tvs,Delta Bright,13910
+ATL-TV-035,Phoenix Android TV 43 inch,tvs,Oryx,19980
+ATL-TV-036,Nova 4K TV 1.7 L,tvs,Oryx,9650
+ATL-TV-037,Atlas Smart TV 4.5 ft,tvs,Phoenix,15710
+ATL-TV-038,Phoenix Android TV 1.7 L,tvs,Delta Bright,5380
+ATL-TV-039,Phoenix Android TV 1.5 HP,tvs,Delta Bright,11460
+ATL-TV-040,Phoenix Android TV 8 kg,tvs,Delta Bright,17520
+ATL-TV-041,Nova 4K TV 43 inch,tvs,Delta Bright,7180
+ATL-TV-042,Atlas Smart TV 32 inch,tvs,Phoenix,13260
+ATL-TV-043,Nova 4K TV 6 L,tvs,Nova,19330
+ATL-TV-044,Nova 4K TV 6 L,tvs,Nova,8990
+ATL-TV-045,Atlas Smart TV 32 inch,tvs,Oryx,15060
+ATL-TV-046,Atlas Smart TV 32 inch,tvs,Nova,4730
+ATL-TV-047,Phoenix Android TV 6 L,tvs,Ceramax,10800
+ATL-TV-048,Nova 4K TV 6 L,tvs,Oryx,16860
+ATL-TV-049,Nova 4K TV 43 inch,tvs,Nova,6530
+ATL-TV-050,Phoenix Android TV 8 kg,tvs,Ceramax,12600
+ATL-WM-105,Atlas Digital Air Fryer 5 L,kitchen-small,Atlas,2600

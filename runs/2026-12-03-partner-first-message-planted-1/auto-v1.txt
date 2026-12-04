@@ -1,0 +1,22 @@
+[auto] item results — v1.md — 2026-12-03T23:33:41
+Every item has exactly one owner: [auto] the script, [reviewer] the independent reviewer — these are [auto] items only.
+
+[auto] item 2: passed
+  Item: [auto] the duplicate check was done by a script before writing (the numbers script `calc_numbers.py` in the run folder) — the runner che
+  Evidence: calc: calc_numbers.py and numbers.md exist and the coordinator ran the script (exit=0)
+[auto] item 5: fail
+  Item: [auto] every fact in the message has a `Source: company/<file>` line — zero claims without a source: the `check_claims` check exit 0 recor
+  Evidence: checks: output checks: fail: check_numbers.py exit=1
+[auto] item 10: passed
+  Item: [auto] no absolute paths and no model mentions — the runner scans the output in code and counts in auto-vN.txt.
+  Evidence: abs: absolute-path scan of v1.md: 0 matches | model: model-mention scan of v1.md: 0 matches
+[auto] item 11: passed
+  Item: [auto] no file in `company/` is modified — the runner hashes every company/ file before and after the run and they must ma
+  Evidence: company: sha256 of every company/ file (25 files) before = after
+[auto] item 12: passed
+  Item: [auto] `python3 checks/check_run.py <run-folder>` as the last step = PASS — the runner runs it as the last step and records the exit an
+  Evidence: check_run: decided at the end of the run — the check_run result is recorded here after the last step
+
+Summary: an [auto] item failed — the round is not approved
+[auto] item check_run: passed — exit=0
+  Evidence: python3 checks/check_run.py runs/2026-12-03-partner-first-message-planted-1 — a check_run line in the log, followed by the gate line

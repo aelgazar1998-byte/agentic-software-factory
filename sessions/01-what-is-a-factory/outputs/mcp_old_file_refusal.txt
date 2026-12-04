@@ -1,0 +1,10 @@
+# Real terminal output — 2026-12-03 23:23
+## python3 mcp/test_company_door.py (from the business-factory root)
+...........
+----------------------------------------------------------------------
+Ran 11 tests in 0.026s
+
+OK
+
+## company_door get_file on an old file over JSON-RPC stdio
+{"jsonrpc": "2.0", "id": 2, "result": {"content": [{"type": "text", "text": "🚫 rejected: prices/prices_us_2026-05.csv is tagged status=old (last updated 2026-05-01). reason: cancelled price list (May) — closed on 2026-10-01. None of its prices is approved; ATL-WM-105 was 2490 there, the approved price is now 2990. — look for the current copy instead (search or list_files)."}], "isError": true}}

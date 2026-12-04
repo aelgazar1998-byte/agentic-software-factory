@@ -1,0 +1,45 @@
+flowchart TD
+  %% 2026-12-03-offer-page-1 — deliveries map
+  ncoordinator["coordinator"]
+  nlog["log"]
+  nwriter["writer"]
+  nanalyst["analyst"]
+  nchecks["checks"]
+  nreviewer["reviewer"]
+  nhuman["human"]
+  ncoordinator -->|"mode:separate-processes — separation enforced mechanically — every role in its own process"| nlog
+  ncoordinator -->|"acceptance.md — criteria written before the work — a copy lives in the run folder, every item has one owner"| nwriter
+  ncoordinator -->|"brief.md — the brief and acceptance criteria before any work"| nanalyst
+  nanalyst -->|"calc_numbers.py → numbers.md — line numbers derived from company/ with check lines — no number from your head"| nlog
+  nanalyst -->|"calc_numbers.py — the numbers script is saved — the evidence itself is in the run"| ncoordinator
+  nanalyst -->|"calc_numbers.py → numbers.md — line numbers derived from company/ with check lines — no number from your head"| nlog
+  ncoordinator -->|"numbers.md — running calc_numbers.py from the coordinator and saving the numbers — zero from the head"| nanalyst
+  nwriter -->|"v1.md — version 1, from numbers.md numbers and the acceptance criteria"| ncoordinator
+  ncoordinator -->|"check-v1.txt — the four checks on v1.md — a real exit from every check"| nchecks
+  ncoordinator -->|"auto-v1.txt — [auto] items were decided by code before the reviewer — each item's evidence is in the file"| nlog
+  nreviewer -->|"review-v1.md — item-by-item judgment of v1.md against acceptance"| ncoordinator
+  ncoordinator -->|"analyst-skip — the numbers check passed in the previous round — round 2 starts directly from the writer with the same numbers.md (the analyst runs once per run)"| nlog
+  nwriter -->|"v2.md — version 2, from numbers.md numbers and the acceptance criteria"| ncoordinator
+  ncoordinator -->|"check-v2.txt — the four checks on v2.md — a real exit from every check"| nchecks
+  ncoordinator -->|"auto-v2.txt — [auto] items were decided by code before the reviewer — each item's evidence is in the file"| nlog
+  nreviewer -->|"review-v2.md — item-by-item judgment of v2.md against acceptance"| ncoordinator
+  ncoordinator -->|"gate.md — human gate — the final decision is not the factory's"| nhuman
+  classDef role fill:#1f1f1f,stroke:#FB6002,stroke-width:2px,color:#ffffff,font-size:18px;
+  class ncoordinator,nlog,nwriter,nanalyst,nchecks,nreviewer,nhuman role
+  linkStyle 0 stroke:#22c55e,stroke-width:3px
+  linkStyle 1 stroke:#FB6002,stroke-width:3px
+  linkStyle 2 stroke:#FB6002,stroke-width:3px
+  linkStyle 3 stroke:#22c55e,stroke-width:3px
+  linkStyle 4 stroke:#FB6002,stroke-width:3px
+  linkStyle 5 stroke:#22c55e,stroke-width:3px
+  linkStyle 6 stroke:#22c55e,stroke-width:3px
+  linkStyle 7 stroke:#FB6002,stroke-width:3px
+  linkStyle 8 stroke:#22c55e,stroke-width:3px
+  linkStyle 9 stroke:#22c55e,stroke-width:3px
+  linkStyle 10 stroke:#ef4444,stroke-width:3px
+  linkStyle 11 stroke:#22c55e,stroke-width:3px
+  linkStyle 12 stroke:#FB6002,stroke-width:3px
+  linkStyle 13 stroke:#22c55e,stroke-width:3px
+  linkStyle 14 stroke:#22c55e,stroke-width:3px
+  linkStyle 15 stroke:#22c55e,stroke-width:3px
+  linkStyle 16 stroke:#FB6002,stroke-width:3px

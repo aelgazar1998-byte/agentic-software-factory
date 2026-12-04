@@ -1,0 +1,1 @@
+- 2026-12-03 — tools/plant.py planted: old-price (output: v1.md)

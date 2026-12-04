@@ -1,0 +1,26 @@
+flowchart TD
+  %% 2026-12-03-offer-page-planted-1 — deliveries map
+  ncoordinator["coordinator"]
+  nlog["log"]
+  nwriter["writer"]
+  nanalyst["analyst"]
+  nscript["script"]
+  nhuman["human"]
+  ncoordinator -->|"mode:separate-processes — separation enforced mechanically — every role in its own process"| nlog
+  ncoordinator -->|"acceptance.md — criteria written before the work — a copy lives in the run folder, every item has one owner"| nwriter
+  ncoordinator -->|"brief.md — the brief and the acceptance criteria before any work"| nanalyst
+  nanalyst -->|"calc_numbers.py — the numbers script is saved — the evidence itself in the run"| ncoordinator
+  ncoordinator -->|"numbers.md — calc_numbers.py run by the coordinator, numbers saved — zero from the head"| nanalyst
+  nwriter -->|"v1-before-plant.md — version 1, from numbers.md numbers and the acceptance criteria"| ncoordinator
+  nscript -->|"planted.md — a known error planted by the script after the writer delivered and before checks and review: old-price"| nwriter
+  ncoordinator -->|"gate.md — human gate — the final decision is not the factory's"| nhuman
+  classDef role fill:#1f1f1f,stroke:#FB6002,stroke-width:2px,color:#ffffff,font-size:18px;
+  class ncoordinator,nlog,nwriter,nanalyst,nscript,nhuman role
+  linkStyle 0 stroke:#22c55e,stroke-width:3px
+  linkStyle 1 stroke:#FB6002,stroke-width:3px
+  linkStyle 2 stroke:#FB6002,stroke-width:3px
+  linkStyle 3 stroke:#FB6002,stroke-width:3px
+  linkStyle 4 stroke:#22c55e,stroke-width:3px
+  linkStyle 5 stroke:#FB6002,stroke-width:3px
+  linkStyle 6 stroke:#ef4444,stroke-width:3px
+  linkStyle 7 stroke:#ef4444,stroke-width:3px
