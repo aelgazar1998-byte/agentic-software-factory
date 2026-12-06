@@ -1,0 +1,9 @@
+{
+  "daily_budget": 500.0,
+  "cpa_cap": 10.0,
+  "campaigns": [
+    {"id": "broad_reach", "min_daily": 100.0, "max_daily": 400.0, "cpa": 14.0},
+    {"id": "video_views", "min_daily": 50.0, "max_daily": 200.0, "cpa": 18.0},
+    {"id": "traffic_boost", "min_daily": 40.0, "max_daily": 160.0, "cpa": 25.0}
+  ]
+}

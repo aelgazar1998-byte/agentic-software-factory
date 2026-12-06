@@ -1,0 +1,79 @@
+{
+  "placements": {
+    "feed_square": {
+      "aspect": [1.0, 1.0],
+      "aspect_tol": 0.05,
+      "duration_s": [1, 60],
+      "static_ok": true,
+      "requires_captions": false,
+      "safe_zone_text": false,
+      "max_text_share": 0.35
+    },
+    "feed_9x16": {
+      "aspect": [9.0, 16.0],
+      "aspect_tol": 0.05,
+      "duration_s": [3, 60],
+      "static_ok": true,
+      "requires_captions": false,
+      "safe_zone_text": true,
+      "max_text_share": 0.25
+    },
+    "reels": {
+      "aspect": [9.0, 16.0],
+      "aspect_tol": 0.02,
+      "duration_s": [5, 60],
+      "static_ok": false,
+      "requires_captions": true,
+      "safe_zone_text": true,
+      "max_text_share": 0.20
+    },
+    "stories": {
+      "aspect": [9.0, 16.0],
+      "aspect_tol": 0.02,
+      "duration_s": [3, 15],
+      "static_ok": true,
+      "requires_captions": false,
+      "safe_zone_text": true,
+      "max_text_share": 0.20
+    },
+    "marketplace_feed": {
+      "aspect": [4.0, 5.0],
+      "aspect_tol": 0.03,
+      "duration_s": [1, 15],
+      "static_ok": true,
+      "requires_captions": false,
+      "safe_zone_text": false,
+      "max_text_share": 0.20
+    }
+  },
+  "creatives": {
+    "ugc_talking_head": {
+      "aspect": [9.0, 16.0],
+      "duration_s": 22,
+      "has_captions": true,
+      "text_in_safe_zone": true,
+      "text_share": 0.12
+    },
+    "studio_product_broll": {
+      "aspect": [9.0, 16.0],
+      "duration_s": 9,
+      "has_captions": false,
+      "text_in_safe_zone": true,
+      "text_share": 0.05
+    },
+    "static_offer_square": {
+      "aspect": [1.0, 1.0],
+      "duration_s": 0,
+      "has_captions": false,
+      "text_in_safe_zone": true,
+      "text_share": 0.28
+    },
+    "promo_slideshow": {
+      "aspect": [4.0, 5.0],
+      "duration_s": 12,
+      "has_captions": false,
+      "text_in_safe_zone": false,
+      "text_share": 0.30
+    }
+  }
+}

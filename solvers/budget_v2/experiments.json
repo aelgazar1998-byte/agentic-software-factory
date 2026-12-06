@@ -1,0 +1,44 @@
+{
+  "_meta": {
+    "purpose": "Test results that shift a fitted curve before planning. allocate.py applies the adjustment scaled by confidence (mag*conf), so a weak test moves the curve less than a strong one - never the raw claim.",
+    "how_applied": "'a' lifts/cuts the asymptotic conversions of the curve; 'b' lifts/cuts the saturation speed (higher b = the ad set absorbs more spend before CPA degrades)."
+  },
+  "experiments": [
+    {
+      "id": "exp-01",
+      "adset": "a1",
+      "param": "a",
+      "direction": "lift",
+      "magnitude_pct": 0.12,
+      "confidence": 0.7,
+      "note": "New hook variant: 12% more conversions at the same spend over a 7-day A/B; confidence 0.7."
+    },
+    {
+      "id": "exp-02",
+      "adset": "b2",
+      "param": "b",
+      "direction": "lift",
+      "magnitude_pct": 0.2,
+      "confidence": 0.6,
+      "note": "Broadened audience: saturation sets in later (b up ~20%) in the test window; confidence 0.6."
+    },
+    {
+      "id": "exp-03",
+      "adset": "a3",
+      "param": "a",
+      "direction": "cut",
+      "magnitude_pct": 0.1,
+      "confidence": 0.5,
+      "note": "Offer rotated out: 10% lower conversion rate confirmed in the last test window; confidence 0.5."
+    },
+    {
+      "id": "exp-04",
+      "adset": "b1",
+      "param": "a",
+      "direction": "lift",
+      "magnitude_pct": 0.08,
+      "confidence": 0.4,
+      "note": "Seasonal demand lift measured on a short window; weak evidence, confidence 0.4."
+    }
+  ]
+}

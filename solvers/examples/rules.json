@@ -1,0 +1,88 @@
+{
+  "metrics": {
+    "roas": [
+      0.0,
+      6.0
+    ],
+    "spend": [
+      0.0,
+      500.0
+    ],
+    "cpp": [
+      0.0,
+      100.0
+    ],
+    "hours_live": [
+      0,
+      72
+    ],
+    "frequency": [
+      0.0,
+      10.0
+    ]
+  },
+  "types": {
+    "hours_live": "int"
+  },
+  "rules": [
+    {
+      "id": "R1_kill_low_roas_after_learning",
+      "action": "kill",
+      "when": [
+        [
+          "roas",
+          "<",
+          1.0
+        ],
+        [
+          "hours_live",
+          ">",
+          12
+        ]
+      ]
+    },
+    {
+      "id": "R2_scale_proven_winner",
+      "action": "scale",
+      "when": [
+        [
+          "roas",
+          ">",
+          2.0
+        ]
+      ]
+    },
+    {
+      "id": "R3_hold_mid_roas_in_learning",
+      "action": "hold",
+      "when": [
+        [
+          "roas",
+          ">=",
+          1.0
+        ],
+        [
+          "roas",
+          "<=",
+          2.0
+        ],
+        [
+          "hours_live",
+          ">=",
+          24
+        ]
+      ]
+    },
+    {
+      "id": "R4_scale_big_spend_push",
+      "action": "scale",
+      "when": [
+        [
+          "spend",
+          ">",
+          300.0
+        ]
+      ]
+    }
+  ]
+}

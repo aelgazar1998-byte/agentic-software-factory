@@ -1,0 +1,36 @@
+{
+  "daily_budget": 300.0,
+  "cpa_cap": 15.0,
+  "campaigns": [
+    {
+      "id": "cold_broad",
+      "min_daily": 150.0,
+      "max_daily": 450.0,
+      "cpa": 18.0
+    },
+    {
+      "id": "retargeting_7d",
+      "min_daily": 100.0,
+      "max_daily": 300.0,
+      "cpa": 12.0
+    },
+    {
+      "id": "lookalike_1pct",
+      "min_daily": 80.0,
+      "max_daily": 250.0,
+      "cpa": 22.0
+    },
+    {
+      "id": "advantage_plus_broad",
+      "min_daily": 50.0,
+      "max_daily": 200.0,
+      "cpa": 40.0
+    },
+    {
+      "id": "retention_repeat_buyers",
+      "min_daily": 30.0,
+      "max_daily": 120.0,
+      "cpa": 9.0
+    }
+  ]
+}

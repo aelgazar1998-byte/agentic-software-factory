@@ -1,0 +1,47 @@
+{
+  "_meta": {
+    "purpose": "Platform delivery rules the planner must respect. A value is only filled from official Meta documentation, and every value carries the verbatim quote from the source page. Anything not found in official docs stays null and is marked unverified. Never invent a number here.",
+    "checked": "2026-12-06",
+    "currency_note": "The widely circulated $1/$5/$40 minimum daily budget figures are NOT on Meta's official help pages (checked in a browser 2026-12-06); they were removed from this file and stay out until Meta publishes them."
+  },
+  "rules": [
+    {
+      "id": "learning_phase_exit_events",
+      "rule": "Optimization results an ad set needs in order to leave the learning phase, and why budget edits are throttled",
+      "value": 50,
+      "quote": "\"after about 50 results in the week after the ad set's last significant edit\" and \"avoid frequent budget changes\"",
+      "source_url_or_skill": "https://eventsmanager.facebook.com/help/112167992830700",
+      "note": "About 50 optimization results per ad set within roughly a week of its last significant edit; the same page advises avoiding frequent budget changes."
+    },
+    {
+      "id": "cost_per_result_goal_min_budget_multiple",
+      "rule": "With a cost per result goal bid strategy, minimum daily budget as a multiple of the cost per result goal",
+      "value": 5,
+      "quote": "\"If you use the cost per result goal bid strategy, your daily budget should be at least 5 times the amount of your cost per result goal.\"",
+      "source_url_or_skill": "https://www.facebook.com/business/help/203183363050448",
+      "note": "Applied by allocate.py as a floor when the team rulebook sets cost_per_result_goal."
+    },
+    {
+      "id": "lifetime_budget_lower_buffer_pct",
+      "rule": "Percent of the past 2 days' spend that must be added on top of spend-so-far when lowering a lifetime budget",
+      "value": 10,
+      "quote": "\"If you lower your lifetime budget, keep the new amount equal to or more than how much you've spent so far, plus 10% of the amount you've spent over the past 2 days.\"",
+      "source_url_or_skill": "https://www.facebook.com/business/help/203183363050448",
+      "note": "Applies to lifetime budgets; this planner plans daily budgets, so it is recorded for reference only."
+    },
+    {
+      "id": "max_budget_change_without_learning_reset",
+      "rule": "Largest budget edit that avoids restarting the learning phase",
+      "value": null,
+      "source_url_or_skill": "https://eventsmanager.facebook.com/help/112167992830700",
+      "note": "unverified: Meta lists significant edits (budget changes among them) that restart learning and says to avoid frequent budget changes, but publishes no official percentage threshold; the team rulebook caps daily increases instead."
+    },
+    {
+      "id": "cbo_per_adset_spend_limit",
+      "rule": "Fixed platform maximum spend per ad set inside a campaign-budget (CBO) campaign",
+      "value": null,
+      "source_url_or_skill": "https://www.facebook.com/business/help/203183363050448",
+      "note": "unverified: no platform-fixed maximum per ad set is documented; minimum spend limits inside CBO are advertiser-set, not platform-set."
+    }
+  ]
+}

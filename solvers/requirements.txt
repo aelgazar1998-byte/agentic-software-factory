@@ -1,0 +1,13 @@
+# Stable released versions only, checked with `pip index versions <pkg>`
+# (2026-12, CPython 3.14 / macOS arm64). Re-pin after any upgrade.
+z3-solver==5.5.0.0
+ortools==9.15.6755
+# python-sat has no stable (non-prerelease) release upstream - every PyPI
+# upload is a numbered dev build - so pin a floor and let pip resolve the
+# newest build (pre-release fallback is automatic when nothing stable fits).
+python-sat>=1.8
+pillow==13.0.0
+numpy==2.5.5
+scipy==1.18.1
+scikit-image==0.26.0
+pytest==9.2.0

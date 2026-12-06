@@ -1,0 +1,48 @@
+{
+  "_meta": {
+    "purpose": "Team delivery rules. These are team decisions, not platform facts - edit here and the planner picks the file up; no code change needed.",
+    "currency": "units"
+  },
+  "rules": [
+    {
+      "id": "min_hours_before_judging",
+      "value": 72,
+      "note": "Never kill or judge an ad set on less than 72h of data."
+    },
+    {
+      "id": "target_cpa",
+      "value": 12.0,
+      "note": "Blended CPA target the account is managed against."
+    },
+    {
+      "id": "kill_gate_cpa",
+      "value": 36.0,
+      "note": "Kill when trailing 7-day CPA >= 3x target_cpa AND the ad set has >= min_hours_before_judging of data."
+    },
+    {
+      "id": "cpa_cap",
+      "value": 16.0,
+      "note": "A plan may not fund spend beyond the point where the fitted predicted CPA exceeds this."
+    },
+    {
+      "id": "daily_ceiling",
+      "value": 8000.0,
+      "note": "Absolute total daily spend ceiling for the account; a budget above it is infeasible."
+    },
+    {
+      "id": "max_increase_pct",
+      "value": 0.3,
+      "note": "Raise any budget level by at most 30% per day. ABO: applied per ad set. CBO: applied on the campaign envelope (inside a campaign delivery shifts freely - that is the point of CBO). Team substitute for the unverified platform percentage."
+    },
+    {
+      "id": "min_daily_budget_abo",
+      "value": 10.0,
+      "note": "Team floor per funded ad set, used for BOTH ABO and CBO (no verified platform minimum exists; see platform_rules.json)."
+    },
+    {
+      "id": "cost_per_result_goal",
+      "value": null,
+      "note": "Set this when an ad set runs a cost-per-result-goal bid strategy. Platform rule (quoted in platform_rules.json): its daily budget must then be at least 5x this goal. null = no cost-per-result goal bid in the account."
+    }
+  ]
+}

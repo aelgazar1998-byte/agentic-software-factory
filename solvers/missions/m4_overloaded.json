@@ -1,0 +1,47 @@
+{
+  "days": [
+    "mon",
+    "tue",
+    "wed",
+    "thu",
+    "fri",
+    "sat",
+    "sun"
+  ],
+  "slots_per_day": 2,
+  "max_tests_per_day": 1,
+  "tests": [
+    {
+      "id": "hook_question",
+      "audience": "cold_broad"
+    },
+    {
+      "id": "hook_stat",
+      "audience": "cold_broad"
+    },
+    {
+      "id": "hook_problem_callout",
+      "audience": "lookalike_1pct"
+    },
+    {
+      "id": "ugc_unboxing",
+      "audience": "retargeting_7d"
+    },
+    {
+      "id": "offer_banner",
+      "audience": "retargeting_7d"
+    },
+    {
+      "id": "founder_story",
+      "audience": "retention_repeat_buyers"
+    },
+    {
+      "id": "bts_studio",
+      "audience": "cold_broad"
+    },
+    {
+      "id": "story_recut",
+      "audience": "lookalike_1pct"
+    }
+  ]
+}

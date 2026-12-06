@@ -1,0 +1,75 @@
+{
+  "canvas": {
+    "width": 1080,
+    "height": 1350
+  },
+  "layers": [
+    {
+      "name": "background",
+      "z": 0,
+      "box": [
+        0,
+        0,
+        1080,
+        1350
+      ],
+      "role": "background"
+    },
+    {
+      "name": "product_photo",
+      "z": 1,
+      "box": [
+        240,
+        420,
+        600,
+        560
+      ],
+      "role": "product"
+    },
+    {
+      "name": "garment_body",
+      "z": 2,
+      "box": [
+        260,
+        440,
+        560,
+        520
+      ],
+      "role": "garment_body"
+    },
+    {
+      "name": "collar",
+      "z": 3,
+      "box": [
+        370,
+        440,
+        120,
+        90
+      ],
+      "role": "collar"
+    },
+    {
+      "name": "headline",
+      "z": 4,
+      "box": [
+        120,
+        1060,
+        840,
+        120
+      ],
+      "role": "text",
+      "font_px": 44
+    },
+    {
+      "name": "logo",
+      "z": 5,
+      "box": [
+        880,
+        100,
+        130,
+        80
+      ],
+      "role": "logo"
+    }
+  ]
+}
