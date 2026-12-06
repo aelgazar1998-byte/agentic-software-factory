@@ -1,0 +1,29 @@
+{
+  "manifest": "gpmax.json",
+  "main_harness": "claude-code",
+  "tools": ["claude-code", "claude-code-glm", "codex", "local-ollama"],
+  "roles": {
+    "analyst": "claude -p --model haiku",
+    "writer": "claude -p --model sonnet",
+    "brief-check": "claude -p --model haiku",
+    "reviewer": "claude -p --model opus",
+    "tester": "claude -p --model sonnet"
+  },
+  "budget": {
+    "cap_usd_month": 50,
+    "notes": "example cap for the practice company — set your own number in the Grill step; the factory spends most of its tokens on writer rounds that fail checks"
+  },
+  "human_gates": [
+    "anything that leaves the company: publishing, sending, downloading",
+    "any spend over the monthly cap",
+    "swapping company/ for real business data"
+  ],
+  "env_present": {
+    "ANTHROPIC_AUTH_TOKEN": false,
+    "ANTHROPIC_BASE_URL": false,
+    "OPENROUTER_API_KEY": false
+  },
+  "data": {
+    "company": "the practice company shipped with the repo (fictional, for training) — swap company/ for your own data after the first run"
+  }
+}

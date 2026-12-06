@@ -5,6 +5,13 @@ The idea the whole course is built on: instead of one chat doing everything by h
 
 Start from **factory/specs/weekly-report.spec.md** — the one-page spec (goal, missions in order, who does each mission, what it hands over, and how "done" is checked) that the team agrees on before any mission runs.
 
+## Start here — from clone to your own factory
+
+- **Fresh clone?** Say **"setup"** to your main agent — the setup skill (`skills/setup/SKILL.md`) inventories your tools, grills you one question at a time, and applies your choices with `python3 tools/gpmax_setup.py apply`. It never touches a key's value — you type those into `.env` yourself.
+- **The manifest:** [gpmax.json](gpmax.json) — every harness this repo can drive, every role and which role must differ from which, the env contract, the smoke test.
+- **The whole path after setup:** [PLAYBOOK.md](PLAYBOOK.md) — first run on the practice company, read the evidence, swap `company/` for your data, build your own line, run it dark on a schedule, keep a human gate.
+- **Any agent CLI (Codex, Antigravity, OpenCode, Cursor, …):** [AGENTS.md](AGENTS.md) is your entry point.
+
 **Who does what?** [factory/ROLES.md](factory/ROLES.md) — the cast table: orchestrator · analyst · writer · reviewer · tester, which engine each runs, what each is good at, what each must never do, how to send a role to another engine ([factory/delegation/](factory/delegation)), and whether anything is fine-tuned (no). The command per role lives in one place: `factory/models.conf`.
 
 ## Start in 3 steps

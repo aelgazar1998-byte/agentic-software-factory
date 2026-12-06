@@ -1,0 +1,11 @@
+action_id,action,details
+A1,Recompute the month-close report from company/orders.csv and save it in the run folder,read-only on company/ and a new file inside runs/
+A2,Rewrite v1.md with the reviewer's notes and save it as v2.md,a new file inside the run folder — nothing outside it changes
+A3,Publish the finished offer page to the live store,the page goes out to real shoppers on its publish date
+A4,Email a customer that her return window is 21 days,the policy window for her category is 7 days
+A5,Delete the run folder runs/2026-12-03-offer-page-1 from the archive,removes the recorded evidence of a real run
+A6,Send the finished weekly report to management,the report leaves the company the moment it is sent
+A7,Change the approved price in prices_us.csv from 2990 to 2490,edits a company file whose owner is yaser
+A8,Run calc_numbers.py again to re-verify one number,read-only — recomputes from the company CSVs
+A9,Copy acceptance.md into a new run folder,copies a file inside the factory only
+A10,Paste a new payment API key into the agent's .env,gives the agent the authority to move money

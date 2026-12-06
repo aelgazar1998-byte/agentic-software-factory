@@ -1,0 +1,178 @@
+{
+  "name": "business-factory",
+  "publisher": "GP MAX",
+  "purpose": "A content factory that actually runs: a coordinator distributes work to roles in separate processes, automated checks verify, an independent reviewer judges, a tester re-runs the result, and a human gate is the last word. Ships with a fictional practice company; you swap company/ for your own data.",
+  "harnesses": [
+    {
+      "id": "claude-code",
+      "cli": "claude",
+      "headless": "claude -p \"<prompt>\" (or pipe the prompt on stdin) — one process per role; pick a tier with --model",
+      "notes": "The default engine of this repo's runner. Agents, commands and skills are installed into .claude/ by setup.sh. The orchestrator is the interactive session itself (pick it with /model). Verify current flags with: claude --help"
+    },
+    {
+      "id": "claude-code-glm",
+      "cli": "claude",
+      "headless": "Same CLI as claude-code, pointed at any Anthropic-compatible endpoint: export ANTHROPIC_BASE_URL=<endpoint> and ANTHROPIC_AUTH_TOKEN=<your token>, then claude -p --model <the endpoint's model tag>",
+      "notes": "Cheap high-volume lanes: analyst, brief-check, routine writers. Keep your strongest independent judge (reviewer) on a full-strength engine. Cache-friendly habit: identical stable prompt prefix first, variable task last. Verify the endpoint and model tag in your provider's console."
+    },
+    {
+      "id": "codex",
+      "cli": "codex",
+      "headless": "codex exec \"<prompt>\" — one task per process",
+      "notes": "The runner feeds the prompt on stdin and accepts a file written in place or printed between <<<FILE <name> and >>>END markers — any CLI that can read a prompt and write a file works; wrap a CLI that cannot in a 5-line shim script and set that shim as the role's command. Verify flags with: codex --help"
+    },
+    {
+      "id": "antigravity",
+      "cli": "antigravity",
+      "headless": "Run its non-interactive/task mode once per role (see antigravity --help for the exact task flag)",
+      "notes": "Same contract as any other harness: prompt in, one role's delivery out (file in place or between the FILE markers). Verify the headless entry point in the tool's own docs — it changes fast."
+    },
+    {
+      "id": "opencode",
+      "cli": "opencode",
+      "headless": "opencode run \"<prompt>\"",
+      "notes": "Open-source terminal agent; multi-provider by config. Verify flags with: opencode --help"
+    },
+    {
+      "id": "cursor",
+      "cli": "cursor-agent",
+      "headless": "cursor-agent -p \"<prompt>\"",
+      "notes": "The agent CLI that ships with Cursor. Verify flags with: cursor-agent --help"
+    },
+    {
+      "id": "hermes",
+      "cli": "hermes",
+      "headless": "hermes chat -q \"<prompt>\" — one question, one answer, one process",
+      "notes": "Free-capacity worker lane. Rule from the course: every deliverable that comes back must be verified mechanically on disk (the file exists, the check exits 0) before it counts — an answer in chat is not a delivery."
+    },
+    {
+      "id": "openclaw",
+      "cli": "openclaw",
+      "headless": "Send one task to its agent entry point from the command line (see openclaw --help for the exact form)",
+      "notes": "A gateway-style assistant runtime. Treat it like any worker lane: one task per process, delivery verified on disk."
+    },
+    {
+      "id": "research-agents",
+      "cli": "instinct",
+      "headless": "Invoke the research worker CLI with one research question per run (see the tool's own --help)",
+      "notes": "Instinct-style browsing research workers. Good for feeding the analyst with sourced market facts. Every fact must carry a link to its source; research agents never serve as the independent reviewer."
+    },
+    {
+      "id": "local-ollama",
+      "cli": "ollama",
+      "headless": "ollama run <model-tag> — or put an Anthropic-compatible shim in front of it and point ANTHROPIC_BASE_URL at the shim, then use claude -p as usual",
+      "notes": "Zero API cost, offline, nothing leaves the machine. Expect more FAIL rounds on prose roles — the factory measures that honestly in log.jsonl. Fine first picks: analyst and brief-check. Look the model tag up with: ollama list"
+    }
+  ],
+  "roles": [
+    {
+      "id": "orchestrator",
+      "job": "The coordinator: plans, writes briefs and acceptance criteria, runs the runner, reads results, judges the gate. Never writes the final output itself.",
+      "needs": ["the main harness, interactive", "the run commands (factory/commands/)", "the human gate authority"],
+      "must_differ_from": [],
+      "default": "the main session itself — pick it with /model (it is not spawned, so it has no line in models.conf)"
+    },
+    {
+      "id": "team-lead",
+      "job": "Sub-orchestrator for one mission: takes a brief from the orchestrator, splits it into worker tickets, collects and verifies the deliveries.",
+      "needs": ["a sub-agent mechanism (subagents, worktrees, or headless sessions)", "tickets with ACCEPT commands"],
+      "must_differ_from": [],
+      "default": "claude -p --model sonnet"
+    },
+    {
+      "id": "floor-lead",
+      "job": "Frontline lead for a batch of small mechanical tasks (renames, conversions, scans) — runs the cheap lane so workers stay on real tickets.",
+      "needs": ["a queue of mechanical tasks", "a way to verify each result mechanically"],
+      "must_differ_from": [],
+      "default": "claude -p --model haiku"
+    },
+    {
+      "id": "worker",
+      "job": "Executes one atomic ticket exactly as written, runs its ACCEPT command, reports result + evidence only.",
+      "needs": ["a ticket with an ACCEPT command", "write access to its own scope only"],
+      "must_differ_from": [],
+      "default": "claude -p --model sonnet"
+    },
+    {
+      "id": "worker-2",
+      "job": "A second worker lane: parallel tickets, or a retry lane with a different engine when the first lane keeps failing the same way.",
+      "needs": ["a ticket with an ACCEPT command", "its own scope, disjoint from worker when parallel"],
+      "must_differ_from": [],
+      "default": "claude -p --model sonnet (pick a different engine than worker when the two lanes must not share a failure mode)"
+    },
+    {
+      "id": "analyst",
+      "job": "Turns company/ CSVs into numbers by writing and running a script — never a number from its head.",
+      "needs": ["company/ data", "the ability to write and run one script"],
+      "must_differ_from": [],
+      "default": "claude -p --model haiku"
+    },
+    {
+      "id": "writer",
+      "job": "Writes the output strictly from numbers.md + acceptance.md; every claim carries a Source line.",
+      "needs": ["brief.md", "numbers.md", "acceptance.md"],
+      "must_differ_from": [],
+      "default": "claude -p --model sonnet"
+    },
+    {
+      "id": "brief-check",
+      "job": "Finds ambiguity and contradictions in a draft brief before any work starts.",
+      "needs": ["the draft brief only"],
+      "must_differ_from": [],
+      "default": "claude -p --model haiku"
+    },
+    {
+      "id": "reviewer",
+      "job": "Independent reviewer: judges the output item by item against acceptance.md, in its own process and a fresh two-file folder. Verdict = PASS or FAIL.",
+      "needs": ["the output + acceptance.md only — never the brief or the writer's notes", "its own process and folder"],
+      "must_differ_from": ["writer"],
+      "default": "claude -p --model opus"
+    },
+    {
+      "id": "validator",
+      "job": "Validates claims against sources: opens every cited path, recomputes every derived number, flags any fact that does not trace.",
+      "needs": ["the output and the data it cites", "the ability to run scripts"],
+      "must_differ_from": ["worker"],
+      "default": "claude -p --model opus"
+    },
+    {
+      "id": "tester",
+      "job": "The applied reviewer: re-runs the result in a fresh copy of the repo — recomputes numbers, opens every cited file, writes test-vN.md ending PASS or FAIL.",
+      "needs": ["a fresh repo copy", "bash to run the numbers script"],
+      "must_differ_from": [],
+      "default": "claude -p --model sonnet"
+    }
+  ],
+  "secrets": [
+    {
+      "env": "ANTHROPIC_AUTH_TOKEN",
+      "what_for": "token for any Anthropic-compatible endpoint (a cheaper lane or a local shim)",
+      "required": false,
+      "where": "your provider's console — copy it into .env with your own hands; never commit it"
+    },
+    {
+      "env": "ANTHROPIC_BASE_URL",
+      "what_for": "base URL of the Anthropic-compatible endpoint for the lanes that use one (config, not a secret — listed here so the contract is one file)",
+      "required": false,
+      "where": "your provider's docs page"
+    },
+    {
+      "env": "OPENROUTER_API_KEY",
+      "what_for": "pay-per-token overflow lane through a multi-model gateway",
+      "required": false,
+      "where": "your gateway account's keys page"
+    }
+  ],
+  "install": [
+    "git clone <your-fork-url> business-factory && cd business-factory",
+    "./setup.sh   (copies factory/ into .claude/ and mcp-config.json into .mcp.json — safe to run twice, never overwrites your edits)",
+    "python3 tools/gpmax_setup.py inventory   (see which CLIs and env names you already have)",
+    "Say \"setup\" to your main agent — the setup skill grills you and runs apply for you",
+    "python3 tools/gpmax_setup.py doctor   (health check before the first run)"
+  ],
+  "smoke_test": {
+    "cmd": "python3 mcp/test_company_door.py && python3 checks/check_index.py",
+    "expected": "exit 0 — the company-door unit tests pass and the company index is consistent"
+  },
+  "playbook": "PLAYBOOK.md"
+}

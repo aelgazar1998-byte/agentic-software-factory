@@ -1,0 +1,7 @@
+participant,total_tokens
+coordinator-chat,180000
+analyst,400000
+writer,560000
+reviewer,700000
+brief-check,240000
+tester,800000

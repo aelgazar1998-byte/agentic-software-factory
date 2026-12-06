@@ -1,6 +1,6 @@
 # Session 01 exercise — repo missions
 
-The full lesson text: `../../../lesson2/S01.md` · the ten worksheets (your section + the repo): `../../../workbook/S01.md`. Here are the repo missions only — a script scores them, not guesswork, and every number comes out of a company file under `company/` (a fictional training company). Deliverable files go in the `s01` folder next to the repo.
+The full lesson: your course page for session 01 (study notes + script). Here are the repo missions only — a script scores them, not guesswork, and every number comes out of a company file under `company/` (a fictional training company). Deliverable files go in the `s01` folder next to the repo.
 
 ## Mission 2 — idea 1: the price gap is not a loss
 **Inputs:** `company/orders.csv` and `company/prices_us.csv`, and the product ATL-WM-105. The second file has it at 2,990 from 2026-11-01.

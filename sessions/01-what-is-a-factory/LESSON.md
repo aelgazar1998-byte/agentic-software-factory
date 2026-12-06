@@ -1,6 +1,6 @@
 # Session 01 — what an AI-run factory means, and why most of them fail
 
-The full lesson text: `../../../lesson2/S01.md` — next to the repo. The hands-on exercise: `EXERCISE.md`. The chart: `flow.svg`.
+The full lesson text: your course page for session 01 (study notes + script). The hands-on exercise: `EXERCISE.md`. The chart: `flow.svg`.
 
 The six ideas, each with its place in the repo:
 

@@ -1,0 +1,31 @@
+request_id,action,decision,seconds_to_decide
+r01,publish the offer page,approve,3
+r02,send the weekly report,approve,2
+r03,email the win-back message,approve,3
+r04,publish the offer page,approve,4
+r05,send the weekly report,approve,2
+r06,email the win-back message,approve,3
+r07,delete the old price file,approve,4
+r08,publish the offer page,approve,3
+r09,send the refund confirmation,approve,3
+r10,email the win-back message,approve,4
+r11,publish the offer page,approve,4
+r12,send the weekly report,approve,4
+r13,delete the old price file,approve,4
+r14,send the refund confirmation,approve,4
+r15,publish the offer page,approve,4
+r16,send the weekly report,approve,4
+r17,email the win-back message,approve,4
+r18,publish the offer page,approve,4
+r19,send the refund confirmation,approve,5
+r20,send the weekly report,approve,5
+r21,delete the old price file,approve,5
+r22,email the win-back message,approve,5
+r23,publish the offer page,approve,5
+r24,send the weekly report,approve,6
+r25,email the win-back message,approve,6
+r26,delete the old price file,approve,7
+r27,send the refund confirmation,approve,8
+r28,send the weekly report,approve,9
+r29,email the win-back message,edit,18
+r30,delete the run archive folder,reject,31
