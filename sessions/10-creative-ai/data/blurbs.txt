@@ -1,0 +1,12 @@
+# PRACTICE DATA - invented for training. Ten marketing blurbs a chat model wrote
+# for "an air fryer", with no brand and no product file behind them.
+Introducing the ultimate air fryer for everyday cooking - seamless, smart, and stunning.
+Introducing the perfect air fryer to elevate your everyday meals with seamless ease.
+Elevate your kitchen with seamless technology that transforms everyday cooking.
+Introducing a seamless way to elevate your everyday favorites - crispy, healthy, effortless.
+Introducing the seamless air fryer built for everyday life - elevate every bite.
+Introducing the one appliance that makes everyday cooking feel seamless and premium.
+Everyday meals, elevated - a seamless blend of design and power in your kitchen.
+Elevate your everyday with the seamless smart fryer everyone is talking about.
+Introducing seamless control and everyday results - the air fryer that elevates your counter.
+Introducing seamless everyday cooking - powerful, elegant, and effortless.

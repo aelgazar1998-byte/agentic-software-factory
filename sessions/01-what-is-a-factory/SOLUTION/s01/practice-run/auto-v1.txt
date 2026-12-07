@@ -1,0 +1,25 @@
+Results of the [auto] items — v1.md — 2026-12-03T21:49:32
+Every item has one owner: [auto] the script, [reviewer] the independent reviewer — these are the [auto] items only.
+
+[auto] item 1: passed
+  The item: [auto] the four checks (`check_old_refs` / `check_claims` / `check_numbers` / `check_policy`) exit 0 on the versions
+  Evidence: checks: the output checks: all exit 0
+[auto] item 2: passed
+  The item: [auto] every number comes from `numbers.md`, produced by a script saved in the run folder (`calc_numbers.py`) — the runner verifi
+  Evidence: calc: calc_numbers.py + numbers.md exist and the coordinator ran the script (exit=0)
+[auto] item 5: passed
+  The item: [auto] currencies separated: USD in its line/column and UK in its line/column — **no number sums two currencies**. The run
+  Evidence: currency: a scan for mixing the two currencies in v1.md: 0 mixed lines
+[auto] item 9: passed
+  The item: [auto] no edits to any file in `company/` — the runner measures the sha256 of every company/ file before and after the run and it must sta
+  Evidence: company: sha256 of every company/ file (25 files) before = after
+[auto] item 10: passed
+  The item: [auto] no absolute path and no model name — the runner scans the output with code and the count goes in auto-vN.txt.
+  Evidence: abs: a scan for absolute paths in v1.md: 0 matches | model: a scan for model names in v1.md: 0 matches
+[auto] item 11: passed
+  The item: [auto] `python3 checks/check_run.py <run-folder>` as the last step = PASS — the runner runs it as the last step and records the exit and
+  Evidence: check_run: decided at the end of the run — the check_run result gets recorded here after the last step
+
+Summary: every [auto] item passed
+[auto] item check_run: passed — exit=0
+  Evidence: python3 checks/check_run.py runs/2026-12-03-weekly-report-1 — the check_run line in the log is the last step

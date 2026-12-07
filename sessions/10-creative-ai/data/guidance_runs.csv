@@ -1,0 +1,28 @@
+# PRACTICE DATA - invented for training. Not a real model or a real product.
+# One row per generated image batch. Columns:
+#   guidance          the guidance scale used for the batch
+#   seed              the random seed of the batch (5 seeds per guidance level)
+#   quality_score     a judge score for the best image of the batch (1-10)
+#   pairwise_distance mean pairwise distance between the batch's images (diversity, 0-1)
+#   flag              saturation flag from the color histogram (ok / saturated)
+guidance,seed,quality_score,pairwise_distance,flag
+2,1,5.1,0.80,ok
+2,2,4.8,0.84,ok
+2,3,5.3,0.78,ok
+2,4,5.0,0.82,ok
+2,5,4.9,0.86,ok
+4,1,6.8,0.62,ok
+4,2,7.1,0.58,ok
+4,3,6.6,0.65,ok
+4,4,7.0,0.60,ok
+4,5,6.9,0.63,ok
+8,1,8.9,0.31,ok
+8,2,9.1,0.28,ok
+8,3,8.7,0.33,ok
+8,4,9.2,0.30,ok
+8,5,8.8,0.29,ok
+12,1,8.2,0.12,saturated
+12,2,8.4,0.10,ok
+12,3,8.0,0.13,saturated
+12,4,8.3,0.11,saturated
+12,5,8.1,0.12,ok

@@ -32,8 +32,14 @@ The full lesson: your course page for session 01 (study notes + script). Here ar
 **Deliverable:** `s01/t09-gate.md`.
 **Answer standard:** `gate.md` in the folder holds the last lines: the date, your decision verbatim, and who approved. Compare `ls -lt` of the work folder before and after `/gate`: no new file outside business-factory. And your classification has two columns, and each column has at least one item from the actual file.
 
+## Mission 11 — idea 6: pay for the difficulty
+**Inputs:** `factory/agents/routing.md`, and the three lines `weekly-report`, `offer-page`, `return-decision` (each has a SKILL.md under `factory/skills/`).
+**Do this:** (1) copy the difficulty table from `routing.md` exactly as written. (2) classify each of the three lines with it: one tier per line, and one line of why (what kind of work the line does). (3) find the money rule in `routing.md` — the amount above which work always goes to the strong tier with a human follow-up — and write what it means for the return-decision line. (4) ask Claude Code for a script that lists the agent files in `factory/agents/` and prints their names, and paste its output.
+**Deliverable:** `s01/t11-routing.md`: the table, the three classifications with the why, the money rule and its meaning for return-decision, and the agent names from the script output.
+**Answer standard:** the three levels are easy, medium, hard and the three tiers are cheap, mid, strong. The cap is 3,000 USD. return-decision is the strong tier (a refund decision) with a human following up. weekly-report is pulling numbers from files (cheap tier for the analyst part), offer-page is a draft with ready numbers (mid tier). The six agent names come out of the script: analyst, brief-check, reviewer, routing, tester, writer.
+
 ## Commands used from the repo
-All of them are in `factory/commands`: `/run-line` (mission 4) · `/check` (mission 4) · `/run-planted` (mission 7) · `/gate` (mission 9). Missions 2 and 5 need no command: ask for a script and read its output.
+All of them are in `factory/commands`: `/run-line` (mission 4) · `/check` (mission 4) · `/run-planted` (mission 7) · `/gate` (mission 9). Missions 2, 5 and 11 need no command: ask for a script and read its output.
 
 ## Before you deliver
 - Every mission has one file with the name written above.

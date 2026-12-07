@@ -1,0 +1,11 @@
+# PRACTICE DATA - invented for training. Not a real vendor or a real deployment.
+# Engine latency of one voice-agent turn, in milliseconds. The network hop cost is
+# not in this table - it is a separate number given in the mission:
+#   75 ms per hop when the models sit in another data center (distributed),
+#   5 ms per hop when the models sit with the orchestrator (co-located),
+# and one full turn crosses exactly 3 hops.
+component,engine_ms
+stt,120
+turn_detection,30
+llm,200
+tts,135

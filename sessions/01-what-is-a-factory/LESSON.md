@@ -12,3 +12,7 @@ The six ideas, each with its place in the repo:
 6. **Pay for the difficulty** — a difficulty ranking, the cheapest executor that is enough, and the expensive work always goes to the strongest. In the repo: `factory/agents/routing.md`.
 
 The measured comparison (one-chat versus separate roles, all numbers from the logs): `../../RESULTS.md`.
+
+**The missions** (each proves one idea on real repo files, one deliverable file per mission in your `s01` folder): t02 the price gap · t04 the handoffs chain · t05 the true available · t07 the planted rejection · t09 the gate · t11 pay for the difficulty. Full steps: `EXERCISE.md`.
+
+**To start:** make your `s01` folder next to the repo, do the missions in `EXERCISE.md`, then score yourself: `python3 sessions/01-what-is-a-factory/check_s01.py <your s01 folder>` — it must print PASS on all six.
