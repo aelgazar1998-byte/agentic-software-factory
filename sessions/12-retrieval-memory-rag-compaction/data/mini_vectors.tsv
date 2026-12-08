@@ -1,0 +1,110 @@
+word	time	set	install	ret	del	warr	gas	clean	commerce
+hour	1	0	0	0	0	0	0	0	0
+hours	1	0	0	0	0	0	0	0	0
+clock	1	0	0	0	0	0	0	0	0
+timer	1	0	0	0	0	0	0	0	0
+dial	1	0	0	0	0	0	0	0	0
+minute	1	0	0	0	0	0	0	0	0
+minutes	1	0	0	0	0	0	0	0	0
+time	1	0	0	0	0	0	0	0	0
+change	0	1	0	0	0	0	0	0	0
+set	0	1	0	0	0	0	0	0	0
+setting	0	1	0	0	0	0	0	0	0
+adjust	0	1	0	0	0	0	0	0	0
+move	0	1	0	0	0	0	0	0	0
+turn	0	1	0	0	0	0	0	0	0
+press	0	1	0	0	0	0	0	0	0
+hold	0	1	0	0	0	0	0	0	0
+confirm	0	1	0	0	0	0	0	0	0
+switch	0	1	0	0	0	0	0	0	0
+reset	0	1	0	0	0	0	0	0	0
+edit	0	1	0	0	0	0	0	0	0
+machine	0	0	1	0	0	0	0	0	0
+oven	0	0	1	0	0	0	0	0	0
+hob	0	0	1	0	0	0	0	0	0
+kettle	0	0	1	0	0	0	0	0	0
+blender	0	0	1	0	0	0	0	0	0
+blenders	0	0	1	0	0	0	0	0	0
+fridge	0	0	1	0	0	0	0	0	0
+unit	0	0	1	0	0	0	0	0	0
+maker	0	0	1	0	0	0	0	0	0
+coffee	0	0	1	0	0	0	0	0	0
+motor	0	0	1	0	0	0	0	0	0
+jar	0	0	1	0	0	0	0	0	0
+door	0	0	1	0	0	0	0	0	0
+room	0	0	1	0	0	0	0	0	0
+appliance	0	0	1	0	0	0	0	0	0
+compressor	0	0	1	0	0	0	0	0	0
+install	0	0	0	1	0	0	0	0	0
+installing	0	0	0	1	0	0	0	0	0
+installation	0	0	0	1	0	0	0	0	0
+put	0	0	0	1	0	0	0	0	0
+place	0	0	0	1	0	0	0	0	0
+position	0	0	0	1	0	0	0	0	0
+connect	0	0	0	1	0	0	0	0	0
+setup	0	0	0	1	0	0	0	0	0
+return	0	0	0	0	1	0	0	0	0
+returns	0	0	0	0	1	0	0	0	0
+send	0	0	0	0	1	0	0	0	0
+refund	0	0	0	0	1	0	0	0	0
+back	0	0	0	0	1	0	0	0	0
+ship	0	0	0	0	0	1	0	0	0
+shipping	0	0	0	0	0	1	0	0	0
+delivery	0	0	0	0	0	1	0	0	0
+delivered	0	0	0	0	0	1	0	0	0
+deliver	0	0	0	0	0	1	0	0	0
+arrive	0	0	0	0	0	1	0	0	0
+parcel	0	0	0	0	0	1	0	0	0
+courier	0	0	0	0	0	1	0	0	0
+day	0	0	0	0	0	1	0	0	0
+days	0	0	0	0	0	1	0	0	0
+warranty	0	0	0	0	0	0	1	0	0
+guarantee	0	0	0	0	0	0	1	0	0
+registration	0	0	0	0	0	0	1	0	0
+register	0	0	0	0	0	0	1	0	0
+repair	0	0	0	0	0	0	1	0	0
+repairs	0	0	0	0	0	0	1	0	0
+serial	0	0	0	0	0	0	1	0	0
+covered	0	0	0	0	0	0	1	0	0
+gas	0	0	0	0	0	0	0	1	0
+smell	0	0	0	0	0	0	0	1	0
+leak	0	0	0	0	0	0	0	1	0
+flame	0	0	0	0	0	0	0	1	0
+valve	0	0	0	0	0	0	0	1	0
+safety	0	0	0	0	0	0	0	1	0
+licensed	0	0	0	0	0	0	0	1	0
+technician	0	0	0	0	0	0	0	1	0
+hose	0	0	0	0	0	0	0	1	0
+regulator	0	0	0	0	0	0	0	1	0
+ignition	0	0	0	0	0	0	0	1	0
+voltage	0	0	0	0	0	0	0	1	0
+dust	0	0	0	0	0	0	0	0	1	0
+white	0	0	0	0	0	0	0	0	1	0
+vinegar	0	0	0	0	0	0	0	0	1	0
+descale	0	0	0	0	0	0	0	0	1	0
+rinse	0	0	0	0	0	0	0	0	1	0
+clean	0	0	0	0	0	0	0	0	1	0
+water	0	0	0	0	0	0	0	0	1	0
+scale	0	0	0	0	0	0	0	0	1	0
+hard	0	0	0	0	0	0	0	0	1	0
+item	0	0	0	0	0	0	0	0	0	1
+order	0	0	0	0	0	0	0	0	0	1
+orders	0	0	0	0	0	0	0	0	0	1
+purchase	0	0	0	0	0	0	0	0	0	1
+price	0	0	0	0	0	0	0	0	0	1
+prices	0	0	0	0	0	0	0	0	0	1
+pay	0	0	0	0	0	0	0	0	0	1
+fee	0	0	0	0	0	0	0	0	0	1
+discount	0	0	0	0	0	0	0	0	0	1
+event	0	0	0	0	0	0	0	0	0	1
+retailer	0	0	0	0	0	0	0	0	0	1
+advert	0	0	0	0	0	0	0	0	0	1
+checkout	0	0	0	0	0	0	0	0	0	1
+account	0	0	0	0	0	0	0	0	0	1
+invoices	0	0	0	0	0	0	0	0	0	1
+invoice	0	0	0	0	0	0	0	0	0	1
+address	0	0	0	0	0	0	0	0	0	1
+support	0	0	0	0	0	0	0	0	0	1
+carton	0	0	0	0	0	0	0	0	0	1
+unused	0	0	0	0	0	0	0	0	0	1
+match	0	0	0	0	0	0	0	0	0	1
