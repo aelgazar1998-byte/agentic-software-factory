@@ -90,33 +90,31 @@ flowchart LR
 | Sessions | `sessions/` | Each session: a lesson + a drawing + an exercise on your business + a saved solution from a real run |
 | Glossary | `GLOSSARY.md` | 15 terms — used in every session |
 
-## Session map (official course titles from COURSE_MAP)
+## Session map
 
 | # | Session |
 |---|---|
-| 1 | What a factory is and why it fails |
-| 2 | Brief and acceptance criteria |
-| 3 | Orchestration and workers |
-| 4 | Context, memory, skills |
-| 5 | Cost and tokens |
-| 6 | QC and evals |
-| 7 | Security and permissions |
-| 8 | Human in the loop and operations |
-| 9 | Business and marketing strategy |
-| 10 | Marketing intelligence |
-| 11 | Performance and media buying |
-| 12 | Creative production |
-| 13 | Organic, social, personal brand |
-| 14 | SEO and AI search |
-| 15 | Growth: funnels, CRO, offers |
-| 16 | Retention: CRM, email, WhatsApp |
-| 17 | Analytics, measurement, reporting |
-| 18 | BD, sales, partnerships |
-| 19 | Customer service and community |
-| 20 | Operations, finance, HR, manager decisions |
-| 21 | Capstone: one factory for a whole business |
+| 1 | [What an AI-run factory means, and why most of them fail](sessions/01-what-is-a-factory/) |
+| 2 | [The brief and the acceptance criteria](sessions/02-brief-and-acceptance/) |
+| 3 | [Orchestration and workers](sessions/03-orchestration-and-workers/) |
+| 4 | [Context, memory, skills](sessions/04-context-memory-skills/) |
+| 5 | [Cost and tokens: what a run really bills you for](sessions/05-cost-and-tokens/) |
+| 6 | [QC and evals: who checks the checker](sessions/06-qc-and-evals/) |
+| 7 | [Security and permissions: a valid key is not a valid intent](sessions/07-security-and-permissions/) |
+| 8 | [Human in the loop and operations](sessions/08-human-in-the-loop/) |
+| 9 | [Models: how they work, open-weight, local, fine-tuning](sessions/09-models-local-finetuning/) |
+| 10 | [Creative AI: image, video, voice without slop](sessions/10-creative-ai/) |
+| 11 | [Interfaces: structured outputs, examples, tool design and MCP](sessions/11-interfaces-structured-outputs-mcp/) |
+| 12 | [Retrieval and memory: RAG, embeddings and compaction](sessions/12-retrieval-memory-rag-compaction/) |
+| 13 | [Agents in practice: SDKs, frameworks, computer use and long-running runs](sessions/13-agents-in-practice-sdks-computer-use/) |
+| 14 | [Reliability and operations: retries, batch, observability and the dark factory](sessions/14-reliability-operations-dark-factory/) |
+| 15 | [Security: injection, sandboxing, secrets and the supply chain](sessions/15-security-injection-sandbox-supply-chain/) |
+| 16 | [Creative production: images, video, audio and vision review](sessions/16-creative-production-image-video-audio/) |
+| 17 | [Research, writing and training data: anti-hallucination, anti-slop, synthetic data and LoRA](sessions/17-research-writing-training-data/) |
+| 18 | [App security: passwords, login, access control and paid access](sessions/18-app-security-auth-paywall/) |
+| 19 | [Uptime and data protection: attacks, load, caching, backups and leaks](sessions/19-uptime-data-protection-caching/) |
 
-(Sessions 1–8 explain the engine with business examples. Sessions 9–20 each build a production line: inputs, steps, an acceptance check, human approval, what stays manual, and a failure case. Session 21 = a full factory project for your business.)
+(Every session folder holds a lesson, an exercise, a saved solution and a check script: `python3 sessions/<folder>/check_sNN.py <your sNN folder>`.)
 
 ## Quick questions
 
