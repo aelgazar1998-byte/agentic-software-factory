@@ -1,0 +1,9 @@
+# PRACTICE DATA - invented for training.
+# The dependency list of the imaginary practice project for mission 7.
+# One name per line; pr_check_install.py compares every install command against this list.
+requests
+pandas
+click
+flask
+pytest
+rich

@@ -1,0 +1,10 @@
+# PRACTICE DATA - invented for training (session 19). The fictional shop fleet: 8 app servers, pool size per server.
+server,pool_connections
+app-1,80
+app-2,80
+app-3,80
+app-4,80
+app-5,80
+app-6,80
+app-7,80
+app-8,80

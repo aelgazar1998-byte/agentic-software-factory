@@ -1,0 +1,18 @@
+# PRACTICE DATA - invented for training (modeled on a lesson exercise, not live market data)
+# Snapshot date: 2026-11-16. Every row is the number written on the generate button that day.
+# The usd_per_image column is empty on purpose: computing it is the mission. One credit = usd_per_credit.
+# Plan rows carry their own math in the note (monthly price / images per month).
+place,tool,model,resolution,unit,credits_per_image,usd_per_credit,price_usd_per_image,note
+platform,VBN Studio,Z Image Turbo,2K,credits,0.06,0.05,,button price on the generate card
+platform,VBN Studio,GPT Image 2.5 Flare,2K,credits,0.89,0.05,,button price on the generate card
+platform,VBN Studio,Seedream 5.0 Pro,2K,credits,4.06,0.05,,button price on the generate card
+platform,VBN Studio,Nano Banana Pro,2K,credits,5.82,0.05,,button price on the generate card
+api,Google AI,Nano Banana Pro,1K-2K,usd,,,0.134,developer API price list (needs code and a billing account)
+api,Google AI,Nano Banana Pro,4K,usd,,,0.24,developer API price list (needs code and a billing account)
+api,Google AI,Nano Banana 2.1,1K,usd,,,0.034,developer API price list (needs code and a billing account)
+api,Google AI,Nano Banana 2.1,2K,usd,,,0.05,developer API price list (needs code and a billing account)
+api,Google AI,Nano Banana 2.1,4K,usd,,,0.113,developer API price list (needs code and a billing account)
+plan,Higgsfield,Basic plan - Nano Banana Pro,2K,usd,,,,"9 USD a month, 120 credits, 2 credits per image = 60 images a month"
+plan,Higgsfield,Plus plan - Nano Banana Pro regular,2K,usd,,,,"49 USD a month, 1000 credits, 2 credits per image = 500 images a month"
+plan,Higgsfield,Plus plan - Nano Banana Pro sale,2K,usd,,,,"27 USD a month, 1000 credits, 2 credits per image = 500 images a month"
+app,ChatGPT,GPT Image,2K,usd,,,,"limited or more image creation - no number on the button, stays out of the table"

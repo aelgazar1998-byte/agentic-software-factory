@@ -1,0 +1,17 @@
+# PRACTICE DATA - invented for training (scores invented; the method is the lesson's)
+# Fairness lock: every clip is generated at 720p, 8 seconds long (the longest one prompt can hold),
+# from the same five tests: talking_head, reaction, fight_scene, comedy, character_consistency.
+# Two snapshots of the same arena, six months apart. The total column is empty on purpose:
+# summing the five tests per model and finding the winner is the mission.
+# cost_usd_per_10s is the December snapshot price of one 10-second video on each platform.
+snapshot_date,model,talking_head,reaction,fight_scene,comedy,character_consistency,total,cost_usd_per_10s
+2026-06-09,Seedance 2.0,9,8,9,7,9,,0.55
+2026-06-09,Kling 2.5,7,7,6,8,7,,0.30
+2026-06-09,Wan 2.6,6,6,7,6,7,,0.70
+2026-06-09,Veo 3.0,8,7,6,7,7,,4.80
+2026-06-09,Gemini Omni Flash,7,6,5,6,6,,0.30
+2026-12-08,Seedance 2.5,9,9,9,8,9,,1.20
+2026-12-08,Kling 3.0,7,8,7,8,8,,0.35
+2026-12-08,Wan 3.0,8,7,8,7,8,,0.80
+2026-12-08,Veo 3.1,8,8,7,7,8,,5.40
+2026-12-08,Gemini Omni Flash,8,7,6,7,7,,0.30

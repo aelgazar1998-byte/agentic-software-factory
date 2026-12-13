@@ -1,0 +1,18 @@
+{"id": "e01", "status": 429, "body": {"type": "rate_limit_error", "code": "rate_limit"}, "retry_after_s": 1.2}
+{"id": "e02", "status": 429, "body": {"type": "rate_limit_error", "code": "rate_limit"}, "retry_after_s": 2.7}
+{"id": "e03", "status": 529, "body": {"type": "overloaded_error"}}
+{"id": "e04", "status": 598, "body": {"type": "timeout"}}
+{"id": "e05", "status": 400, "body": {"type": "invalid_request_error", "code": "malformed_body"}}
+{"id": "e06", "status": 401, "body": {"type": "authentication_error", "code": "revoked_key"}}
+{"id": "e07", "status": 429, "body": {"type": "insufficient_quota"}}
+{"id": "e08", "status": 400, "body": {"type": "billing_error", "code": "workspace_credit_limit"}}
+{"id": "e09", "status": 200, "body": null, "stream_event": "overloaded_error"}
+{"id": "e10", "status": 500, "body": {"type": "api_error"}}
+{"id": "e11", "status": 503, "body": {"type": "overloaded_error"}}
+{"id": "e12", "status": 429, "body": {"type": "rate_limit_error", "code": "rate_limit"}}
+{"id": "e13", "status": 598, "body": {"type": "timeout"}}
+{"id": "e14", "status": 400, "body": {"type": "invalid_request_error", "code": "bad_parameter"}}
+{"id": "e15", "status": 401, "body": {"type": "authentication_error", "code": "revoked_key"}}
+{"id": "e16", "status": 200, "body": null, "stream_event": "overloaded_error"}
+{"id": "e17", "status": 429, "body": {"type": "insufficient_quota"}}
+{"id": "e18", "status": 529, "body": {"type": "overloaded_error"}}

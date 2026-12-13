@@ -1,0 +1,1 @@
+notes for the backup drill: two files, hashes first, archive, then change only the working copy.

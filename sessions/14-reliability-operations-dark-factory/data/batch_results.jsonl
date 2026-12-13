@@ -1,0 +1,24 @@
+{"custom_id": "tck-3011", "state": "failed", "result": {"summary": "short summary of ticket 3011", "usage": {"input_tokens": 877, "output_tokens": 255}}, "error": "error: model refused the summary format"}
+{"custom_id": "tck-3005", "state": "succeeded", "result": {"summary": "short summary of ticket 3005", "usage": {"input_tokens": 835, "output_tokens": 225}}}
+{"custom_id": "tck-3019", "state": "expired", "result": {"summary": "short summary of ticket 3019", "usage": {"input_tokens": 933, "output_tokens": 295}}}
+{"custom_id": "tck-3002", "state": "succeeded", "result": {"summary": "short summary of ticket 3002", "usage": {"input_tokens": 814, "output_tokens": 210}}}
+{"custom_id": "tck-3021", "state": "succeeded", "result": {"summary": "short summary of ticket 3021", "usage": {"input_tokens": 947, "output_tokens": 305}}}
+{"custom_id": "tck-3008", "state": "succeeded", "result": {"summary": "short summary of ticket 3008", "usage": {"input_tokens": 856, "output_tokens": 240}}}
+{"custom_id": "tck-3014", "state": "succeeded", "result": {"summary": "short summary of ticket 3014", "usage": {"input_tokens": 898, "output_tokens": 270}}}
+{"custom_id": "tck-3001", "state": "succeeded", "result": {"summary": "short summary of ticket 3001", "usage": {"input_tokens": 807, "output_tokens": 205}}}
+{"custom_id": "tck-3023", "state": "succeeded", "result": {"summary": "short summary of ticket 3023", "usage": {"input_tokens": 961, "output_tokens": 315}}}
+{"custom_id": "tck-3006", "state": "succeeded", "result": {"summary": "short summary of ticket 3006", "usage": {"input_tokens": 842, "output_tokens": 230}}}
+{"custom_id": "tck-3017", "state": "succeeded", "result": {"summary": "short summary of ticket 3017", "usage": {"input_tokens": 919, "output_tokens": 285}}}
+{"custom_id": "tck-3010", "state": "succeeded", "result": {"summary": "short summary of ticket 3010", "usage": {"input_tokens": 870, "output_tokens": 250}}}
+{"custom_id": "tck-3024", "state": "succeeded", "result": {"summary": "short summary of ticket 3024", "usage": {"input_tokens": 968, "output_tokens": 320}}}
+{"custom_id": "tck-3013", "state": "succeeded", "result": {"summary": "short summary of ticket 3013", "usage": {"input_tokens": 891, "output_tokens": 265}}}
+{"custom_id": "tck-3004", "state": "succeeded", "result": {"summary": "short summary of ticket 3004", "usage": {"input_tokens": 828, "output_tokens": 220}}}
+{"custom_id": "tck-3016", "state": "succeeded", "result": {"summary": "short summary of ticket 3016", "usage": {"input_tokens": 912, "output_tokens": 280}}}
+{"custom_id": "tck-3009", "state": "succeeded", "result": {"summary": "short summary of ticket 3009", "usage": {"input_tokens": 863, "output_tokens": 245}}}
+{"custom_id": "tck-3022", "state": "succeeded", "result": {"summary": "short summary of ticket 3022", "usage": {"input_tokens": 954, "output_tokens": 310}}}
+{"custom_id": "tck-3012", "state": "succeeded", "result": {"summary": "short summary of ticket 3012", "usage": {"input_tokens": 884, "output_tokens": 260}}}
+{"custom_id": "tck-3018", "state": "succeeded", "result": {"summary": "short summary of ticket 3018", "usage": {"input_tokens": 926, "output_tokens": 290}}}
+{"custom_id": "tck-3003", "state": "expired", "result": {"summary": "short summary of ticket 3003", "usage": {"input_tokens": 821, "output_tokens": 215}}}
+{"custom_id": "tck-3015", "state": "succeeded", "result": {"summary": "short summary of ticket 3015", "usage": {"input_tokens": 905, "output_tokens": 275}}}
+{"custom_id": "tck-3007", "state": "canceled", "result": {"summary": "short summary of ticket 3007", "usage": {"input_tokens": 849, "output_tokens": 235}}}
+{"custom_id": "tck-3020", "state": "succeeded", "result": {"summary": "short summary of ticket 3020", "usage": {"input_tokens": 940, "output_tokens": 300}}}

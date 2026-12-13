@@ -1,0 +1,11 @@
+# PRACTICE DATA - invented for training (token counts modeled on a lesson exercise, not official numbers)
+# gpt-image-2 is priced by tokens, not per image: text input 5 USD per 1M tokens,
+# image input 8 USD per 1M, image output 30 USD per 1M.
+# The text prompt is short enough that its tokens are noise here (the lesson states this);
+# the whole cost is the image output tokens that draw the picture:
+#   cost_usd = image_output_tokens * 30 / 1000000
+# Same prompt at all three quality levels, measured on one run each.
+quality,image_output_tokens,seconds,note
+low,200,20,photorealistic pizza on a table with two dogs waiting to eat it
+medium,1767,50,same prompt as low, no other change
+high,7033,130,same prompt as low, no other change

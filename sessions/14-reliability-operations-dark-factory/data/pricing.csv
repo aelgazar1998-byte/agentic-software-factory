@@ -1,0 +1,4 @@
+resource,unit,usd
+input,per 1M tokens,3.00
+output,per 1M tokens,15.00
+batch_discount,multiplier on the full price,0.50

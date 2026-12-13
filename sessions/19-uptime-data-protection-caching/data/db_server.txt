@@ -1,0 +1,6 @@
+# PRACTICE DATA - invented for training (session 19). The single database server spec.
+cores: 104
+threads: 208
+disks: 1 SSD (effective spindles: 1)
+normal_day: 50 transactions per second, service time 100 ms per transaction
+black_friday: SLA 2000 ms, peak 100 transactions per second
