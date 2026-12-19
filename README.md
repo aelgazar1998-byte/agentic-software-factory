@@ -96,6 +96,7 @@ flowchart LR
 |---|---|
 | 1 | [What an AI-run factory means, and why most of them fail](sessions/01-what-is-a-factory/) |
 | 2 | [The brief and the acceptance criteria](sessions/02-brief-and-acceptance/) |
+| 2 live | [Six short labs to run during session 2](session-2-live/) |
 | 3 | [Orchestration and workers](sessions/03-orchestration-and-workers/) |
 | 4 | [Context, memory, skills](sessions/04-context-memory-skills/) |
 | 5 | [Cost and tokens: what a run really bills you for](sessions/05-cost-and-tokens/) |

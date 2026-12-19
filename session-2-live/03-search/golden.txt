@@ -1,0 +1,5 @@
+How long do I have to send an order back? | refunds.txt
+How much is delivery? | shipping.txt
+How much was invoice INV-2041? | invoice-2041.txt
+Does the knife warranty cover a broken handle? | warranty-knives.txt
+How do I season and clean a rusty pan? | cookware-care.txt

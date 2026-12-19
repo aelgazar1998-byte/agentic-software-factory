@@ -1,0 +1,3 @@
+TASK: landing page that sells the $49 knife set
+RESULT: offer.html
+ACCEPT: test -f offer.html && grep -F '$49' offer.html && grep -qi 'free returns' offer.html

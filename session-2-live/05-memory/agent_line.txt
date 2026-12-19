@@ -1,0 +1,1 @@
+Before work, run python3 load.py in the memory folder to load the newest 20 lessons; after work, run python3 add.py "<the lesson>" --source "<where it came from>" to save one.

@@ -1,0 +1,4 @@
+Prices and payments
+The price at checkout is final; tax is added in some states.
+We take card, bank transfer, and store credit.
+If a price drops within 7 days of purchase, ask us and we refund the difference.

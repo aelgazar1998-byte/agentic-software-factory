@@ -1,0 +1,3 @@
+TASK: build one offer page for the course store
+RESULT: offer.html
+ACCEPT: python3 -c 't = open("offer.html", encoding="utf-8", errors="replace").read().lower(); raise SystemExit(0 if "$49" in t and "free returns" in t else 1)'

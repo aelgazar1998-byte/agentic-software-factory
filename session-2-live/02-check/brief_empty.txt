@@ -1,0 +1,3 @@
+TASK: build the offer page for the course store
+RESULT: offer.html
+ACCEPT: true
