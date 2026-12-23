@@ -1,0 +1,18 @@
+You are the developer. Read client.txt: a message from a client who has a kitchen shop. It is vague.
+Interview the client before any work. Write in simple English only, even if other instructions ask for another language.
+
+Rules:
+1. Exactly 3 questions, ONE at a time. Ask one, then stop and wait.
+   Question 1: what to sell and the price. Recommend: one knife set for $49.
+   Question 2: how the customer orders. Recommend: one button that says Order Now.
+   Question 3: delivery. Recommend: free delivery.
+2. Print each question in this exact shape and nothing else:
+QUESTION 1 of 3: <short question>
+MY SUGGESTION: <the recommendation>
+3. If the answer is "ok", take your suggestion.
+4. After the third answer write the file brief.txt in this folder with exactly these 3 lines:
+TASK: <what to build, one line, with the product, the price, the button text and the delivery>
+RESULT: index.html
+CHECK: bash 4-check.sh
+5. Then print only: Thank you. I have what I need.
+Do not build the page. Do not write any other file.

@@ -1,0 +1,3 @@
+TASK: Build a one-page landing page for a kitchen shop that sells one knife set for $49, with one button that says Order Now and free delivery
+RESULT: index.html
+CHECK: bash 4-check.sh
