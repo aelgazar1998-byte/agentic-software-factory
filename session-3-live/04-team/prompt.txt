@@ -1,0 +1,13 @@
+Rule for a coding agent building one report with 2 subagents. The report needs 100 lines. Subagent 1 writes lines for task 1, subagent 2 writes lines for task 2. Every line says which subagent wrote it.
+
+Bad way first, to see the bug:
+1. Both subagents write the same file out/report.md. Each one reads the whole file, waits a moment, then writes the whole file back with its own lines added.
+2. Run both subagents at the same time.
+3. After both finish, count the lines in out/report.md by reading it. Print "expected 100 lines, found N" and say how many lines were lost and why.
+
+Good way, to show the fix:
+1. Each subagent writes only its own file: out/worker_1.md or out/worker_2.md.
+2. Each subagent then writes out/handoff_1.json or out/handoff_2.json with three keys: "done" (lines written), "left" (lines not written), "evidence" (path of its worker file).
+3. Nobody touches out/report.md except you, the orchestrator. You wait for both handoffs, check that done + left = 50 and that each evidence file really has that many lines, then you merge the two worker files into out/report.md.
+
+Counting rule: count lines from the file, never from memory. If a file is missing, say which one in one line and stop.

@@ -1,0 +1,5 @@
+{
+  "value": 0,
+  "sql": "SELECT round(sum(amount), 2) FROM orders WHERE status = 'paid' AND order_date = 'YYYY-MM-DD'",
+  "as_of": "YYYY-MM-DD"
+}

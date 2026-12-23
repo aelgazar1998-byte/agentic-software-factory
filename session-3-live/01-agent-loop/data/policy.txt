@@ -1,0 +1,4 @@
+Shop policy (fictional demo data, not a real shop).
+- Paid orders ship within 2 business days.
+- Refunds are accepted within 30 days of purchase.
+- Refunded orders must not be counted as revenue.

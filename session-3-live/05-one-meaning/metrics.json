@@ -1,0 +1,11 @@
+{
+  "revenue": {
+    "description": "Money the shop keeps: gross minus discount minus refund. Test orders are excluded.",
+    "sql": "SELECT sum(gross - discount - refund) AS revenue FROM orders",
+    "filter": "status <> 'test'",
+    "dimensions": {
+      "month": "to_char(ordered_at, 'YYYY-MM')",
+      "customer": "customer_id"
+    }
+  }
+}
