@@ -1,0 +1,3 @@
+Your account and password
+Reset a forgotten password from the sign-in page; the link expires in one hour.
+Change your email or address under Account, then save.

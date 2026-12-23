@@ -1,4 +1,16 @@
-# Live labs -- run all six in order
+# Session 2 live
+
+## Start here: two stories, one command each
+
+    bash go.sh     # Part 1: from a vague client message to a page that passes the check
+    bash go2.sh    # Part 2: RAG, the shop answers from its own files
+
+You only press Enter. To start again from step 5: bash go.sh 5 or bash go2.sh 5
+
+You need python3 and one coding agent CLI (claude works).
+
+## More practice: six small labs
+
 
 Each folder here is one lab. Start in this folder, then go top to bottom.
 
