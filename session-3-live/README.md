@@ -17,7 +17,17 @@ cd ~/session-3-live && bash doctor.sh
 
 You need Python 3 for labs 1, 3, 4 and 5, and Docker for labs 2 and 5.
 
-## The labs
+## Start here: one story, about 15 minutes
+
+A shop owner asks one question: what was our revenue in December? Python 3 and Claude Code are enough, no Docker.
+
+```bash
+cd ~/session-3-live/00-shop-report && bash 0-start.sh
+```
+
+Then run, in this order: `1-owner.sh`, `2-orders.sh`, `3-ask.sh`, `4-three.sh`, `5-rule.sh`, `6-check.sh`, `3-ask.sh`, `6-check.sh`, `7-break.sh`, `6-check.sh`, `8-delete.sh`.
+
+## The labs (extra practice)
 
 | Lab | What you watch | What catches the failure |
 | --- | --- | --- |
