@@ -19,7 +19,7 @@ think -p "$(cat ask_prompt.txt)"
 for turn in 1 2 3 4 5; do
   [ -s brief.txt ] && break
   echo
-  printf "YOUR TURN, type ok and press Enter: "; read -r answer
+  printf "YOUR TURN. Type ok, or only press Enter: "; read -r answer
   think -c -p "${answer:-ok}"
 done
 echo
