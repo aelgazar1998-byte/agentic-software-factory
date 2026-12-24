@@ -1,0 +1,9 @@
+{
+  "note": "example data, written by hand: monthly re-exam of the same prompt",
+  "limit": 16,
+  "rows": [
+    {"date": "2026-10-01", "score": 18},
+    {"date": "2026-11-01", "score": 17},
+    {"date": "2026-12-01", "score": 15}
+  ]
+}

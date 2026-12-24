@@ -1,0 +1,11 @@
+{
+  "note": "example trace, written by hand",
+  "case": 18,
+  "question": "Is shipping 2 days?",
+  "fact": "3 to 5",
+  "steps": [
+    {"name": "read the question", "sec": 0.1, "tok": 42},
+    {"name": "read faq.txt", "sec": 0.4, "tok": 310},
+    {"name": "write the answer", "sec": 2.9, "tok": 187}
+  ]
+}

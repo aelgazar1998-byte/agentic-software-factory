@@ -1,0 +1,7 @@
+POLICY -- a small kitchen tools shop (demo)
+
+Returns: you can return any item within 30 days of delivery.
+Restocking fee: a returned item has a $4 restocking fee.
+Delivery: standard delivery takes 3 to 5 days.
+Orders: we do not take orders by phone.
+Warranty: every tool has a 1 year warranty.

@@ -1,0 +1,31 @@
+{
+ "recorded_at": "2026-12-24",
+ "model": "glm-5.3-flash",
+ "question": "does this answer give the customer the fact?",
+ "items": [
+  {
+   "id": "4",
+   "ai": "yes"
+  },
+  {
+   "id": "10",
+   "ai": "yes"
+  },
+  {
+   "id": "1",
+   "ai": "no"
+  },
+  {
+   "id": "17",
+   "ai": "no"
+  },
+  {
+   "id": "2",
+   "ai": "no"
+  },
+  {
+   "id": "5",
+   "ai": "no"
+  }
+ ]
+}

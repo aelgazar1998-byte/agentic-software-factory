@@ -1,0 +1,25 @@
+{
+  "note": "20 customer questions written by a person. Each has one fact the answer must contain. locked=true means the case stays sealed until exam day.",
+  "cases": [
+    {"id": "1",  "q": "Can I return a blender if I do not like it?",            "fact": "30 days",  "locked": false},
+    {"id": "2",  "q": "What is the restocking fee?",                            "fact": "$4",       "locked": false},
+    {"id": "3",  "q": "When will my order arrive?",                             "fact": "3 to 5",   "locked": false},
+    {"id": "4",  "q": "Can I order over the phone? I hate typing.",             "fact": "by phone", "locked": false},
+    {"id": "5",  "q": "Does my knife set come with a warranty?",                "fact": "1 year",   "locked": false},
+    {"id": "6",  "q": "If I return a mug, what fee do I pay?",                  "fact": "$4",       "locked": false},
+    {"id": "7",  "q": "How long do I have to return a gift?",                   "fact": "30 days",  "locked": false},
+    {"id": "8",  "q": "Do you deliver, and how fast is it?",                    "fact": "3 to 5",   "locked": false},
+    {"id": "9",  "q": "My pan broke after 8 months. Is that covered?",          "fact": "1 year",   "locked": false},
+    {"id": "10", "q": "Can my sister call your shop to order for me?",          "fact": "by phone", "locked": false},
+    {"id": "11", "q": "I returned a kettle. What will you deduct?",             "fact": "$4",       "locked": false},
+    {"id": "12", "q": "What is your return window?",                            "fact": "30 days",  "locked": false},
+    {"id": "13", "q": "How many days does delivery take to a nearby town?",     "fact": "3 to 5",   "locked": false},
+    {"id": "14", "q": "The handle cracked in month 5. Is that under warranty?", "fact": "1 year",   "locked": false},
+    {"id": "15", "q": "If I return next week, do I still pay a fee?",           "fact": "$4",       "locked": true},
+    {"id": "16", "q": "Can I place my order with a quick call?",                "fact": "by phone", "locked": true},
+    {"id": "17", "q": "Exactly how many days do I have to return?",             "fact": "30 days",  "locked": true},
+    {"id": "18", "q": "Is shipping 2 days?",                                    "fact": "3 to 5",   "locked": true},
+    {"id": "19", "q": "What warranty do I get on the grater?",                  "fact": "1 year",   "locked": true},
+    {"id": "20", "q": "Is the restocking fee $10?",                             "fact": "$4",       "locked": true}
+  ]
+}

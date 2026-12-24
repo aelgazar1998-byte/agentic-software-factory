@@ -1,0 +1,6 @@
+{
+  "note": "example run, written by hand",
+  "task": "answer: can I return a blender?",
+  "answer": "Yes - you can return any item within 30 days of delivery.",
+  "steps": ["read policy.txt", "read orders/orders.csv", "write the answer"]
+}
