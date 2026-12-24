@@ -1,0 +1,7 @@
+{
+  "model": "glm-5.3-flash",
+  "input_per_million": 0.15,
+  "cached_input_per_million": 0.03,
+  "output_per_million": 0.60,
+  "note": "prices typed on 2026-12-23, check the price page"
+}

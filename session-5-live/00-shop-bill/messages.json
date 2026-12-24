@@ -1,0 +1,15 @@
+[
+  {"id": 1, "text": "I want my money back for the garlic press. It broke on day one.", "truth": "refund"},
+  {"id": 2, "text": "Please refund order 1042. I picked the wrong size.", "truth": "refund"},
+  {"id": 3, "text": "Where is my package? It says shipped five days ago.", "truth": "delivery"},
+  {"id": 4, "text": "The tracking number has not moved in three days.", "truth": "delivery"},
+  {"id": 5, "text": "Can I wash the steel bowls in the dishwasher?", "truth": "question"},
+  {"id": 6, "text": "What is the difference between the two peelers you sell?", "truth": "question"},
+  {"id": 7, "text": "The can opener arrived with a bent handle. I want a refund.", "truth": "refund"},
+  {"id": 8, "text": "Did my order ship yet? I need it before Friday.", "truth": "delivery"},
+  {"id": 9, "text": "The parcel sat in the rain all day. Everything inside is ruined.", "truth": "refund"},
+  {"id": 10, "text": "You sent two whisks but I only ordered one. What do I do with the extra one?", "truth": "delivery",
+   "why": "it never says delivery, but it is a wrong delivery: the shop sent two and must take one back"},
+  {"id": 11, "text": "My neighbor took the box in for me and now she cannot find it.", "truth": "delivery"},
+  {"id": 12, "text": "The nonstick pan makes pancakes stick even with oil. Should I send it back?", "truth": "refund"}
+]
