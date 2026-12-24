@@ -1,5 +1,5 @@
 #!/bin/bash
-# 7-bad-release.sh -- app_v2 goes live on the same port and /health fails
+# 7-bad-release.sh -- app_v2 goes live on the same port and every page fails
 cd "$(dirname "$0")" || exit 1
 . ./webup.sh
 web_stop
