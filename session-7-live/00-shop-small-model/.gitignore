@@ -1,0 +1,6 @@
+env.local
+.venv/
+adapter/
+out/
+__pycache__/
+data/bad.jsonl

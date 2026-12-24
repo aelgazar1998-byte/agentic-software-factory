@@ -1,0 +1,143 @@
+{
+  "note": "Sentence shapes for the shop messages. The 40 locked-test shapes are never used in the 320 practice messages. Words in braces are filled with invented shop words, the same way every run.",
+  "TRAIN": {
+    "RF-1": [
+      "I paid {amt} for a {prod} on December {day} and it never shipped. Refund me.",
+      "Still not sent after two weeks, and I paid {amt}. Give my money back.",
+      "Cancel order {ref} and refund the money. You have not even posted the {prod}.",
+      "{name} here. The {prod} was never dispatched. Please give me a refund.",
+      "No delivery and no tracking for order {ref}. Send my money back, not a parcel.",
+      "Money back, please: I have paid for the {prod} and nothing has left your shop.",
+      "If the {prod} has not been posted yet, cancel the order and return my {amt}.",
+      "Refund request: paid on December {day} for the {prod}, nothing has been sent."
+    ],
+    "RF-2": [
+      "The {prod} arrived but it is not what I ordered. I sent it back. Refund {amt}.",
+      "I returned the {prod} last week. Please put the {amt} back on my card.",
+      "Delivered on December {day}, returned the next morning. Where is my refund?",
+      "I still have the parcel, unopened, and I do not want it. Refund the {amt} I paid.",
+      "You have the {prod} back from {name}. Please send the {amt} refund now.",
+      "I handed the {prod} to the courier on December {day}. Refund me the {amt}.",
+      "Sent the {prod} back and it reached you on December {day}. Time for my {amt}.",
+      "I do not want the delivered {prod}. It is on its way back, so refund the {amt}."
+    ],
+    "DL-1": [
+      "My {prod} was due on December {day} and it still is not here. That is late.",
+      "Two weeks late now. Order {ref}, the {prod} for {name}.",
+      "The courier says my {prod} is delayed again. This is far too slow.",
+      "Promised in three days, took nineteen for the {prod}. Not happy about the wait.",
+      "Where is order {ref}? It is way past the day you promised {name}.",
+      "It has been {day} days since I ordered the {prod} and it has not come.",
+      "The {prod} is late. The delivery date has passed and nobody says anything.",
+      "Order {ref} is past its promised day. Where is my {prod}?"
+    ],
+    "DL-2": [
+      "You sent my {prod} to {town} but I live in {town2}. Wrong address on it.",
+      "The parcel with the {prod} went to an old address. Please resend it right.",
+      "{name} moved house this month. The {prod} is going to the wrong door.",
+      "Tracking shows delivery in {town}. I never lived there. Fix order {ref}.",
+      "My {prod} is sitting at a house that is not mine, in {town}. Wrong address.",
+      "The label has the wrong street, so the {prod} cannot reach me in {town2}.",
+      "I moved out of {town} last month and my order still points there, {name}.",
+      "Please update the shipping address for {name} before you send the {prod}."
+    ],
+    "DM-1": [
+      "The {prod} arrived smashed and the box was crushed. Broken on day one.",
+      "{name} opened the parcel and the {prod} was already cracked.",
+      "The glass {prod} came in pieces. It broke on the way, not after.",
+      "Dead on arrival: the {prod} will not switch on at all. Order {ref}.",
+      "Arrived broken. The {prod} has a huge dent and the lid does not close.",
+      "Out of the parcel, the {prod} was cracked from corner to corner.",
+      "Delivered on December {day}, broken before I ever touched it.",
+      "The box arrived crushed and inside it, the {prod} was split apart."
+    ],
+    "DM-2": [
+      "The {prod} worked fine for a month, then the handle snapped.",
+      "After six weeks the {prod} stopped heating. It broke after normal use.",
+      "{name} used the {prod} twice a week. Now the motor is dead.",
+      "The {prod} worked at first. On December {day} it just died. A later fault.",
+      "Two months in and the blade of the {prod} fell off. It was fine before.",
+      "Weeks after it arrived, the {prod} began to make a grinding noise.",
+      "A month of quiet use, then the {prod} started to smell burnt and gave up.",
+      "After many weeks, the lid of the {prod} will not close any more."
+    ],
+    "PR-1": [
+      "How much is the {prod} with the discount? Is it still {amt}?",
+      "Do you have a price for two {prod}s? Any deal from the {amt}?",
+      "Is the {amt} on the site the final price, or is tax added in {town}?",
+      "What does the {prod} cost now? The page said {amt} last week.",
+      "Can you confirm the price of the {prod} before I order? I saw {amt}.",
+      "Has the price of the {prod} gone up? It was {amt} in the shop.",
+      "Do students pay less than {amt} for the {prod}?",
+      "Give me a price for three {prod}s, please."
+    ],
+    "OT-1": [
+      "Do the parts of the {prod} work with the older model? Just asking.",
+      "Nice shop by the way. Do you deliver the {prod} to {town} on weekends?",
+      "Can I change the colour of the {prod} on order {ref}?",
+      "{name} wants a gift box around the {prod}. Can you do that?",
+      "Is the manual of the {prod} only online, or does a paper one come too?",
+      "Can the fabric cover of the {prod} go in the washing machine?",
+      "I am near {town} tomorrow. May I pick the {prod} up myself?",
+      "Wrap the {prod} as a gift for {name} if you can, please."
+    ]
+  },
+  "TEST": {
+    "RF-1": [
+      "Money back please: order {ref} never left your warehouse.",
+      "Nothing has shipped after I paid {amt}. I would like a full refund.",
+      "If the {prod} has not been posted, cancel the order and give my money back.",
+      "Refund request: paid on December {day}, nothing has been sent yet.",
+      "My order is still unshipped. Return my {amt}, thanks."
+    ],
+    "RF-2": [
+      "I returned the {prod} and the parcel was signed for. Time for my refund.",
+      "Did my refund go through? I sent the box back on December {day}.",
+      "Please refund the {amt}; the {prod} is already back with you.",
+      "The return was collected yesterday, so pay the {amt} back to my card.",
+      "Sent it back, want the {amt} refunded."
+    ],
+    "DL-1": [
+      "Nineteen days and no {prod}. Far too late.",
+      "Delivery is behind by two weeks on order {ref}.",
+      "Still waiting for the {prod}; the day you gave has passed.",
+      "Slow. Very slow. The {prod} should have come on December {day}.",
+      "The parcel with the {prod} is late again. Hurry, please."
+    ],
+    "DL-2": [
+      "Wrong street on the label. My {prod} is in another part of {town}.",
+      "You used my old flat for order {ref}. Nobody lives there now.",
+      "The courier cannot find me because the address of order {ref} is wrong.",
+      "My new address is not on the parcel, so the {prod} went elsewhere.",
+      "Delivered to the wrong house in {town}. Sort order {ref} out."
+    ],
+    "DM-1": [
+      "Opened the box: a broken {prod}, cracks everywhere on arrival.",
+      "The {prod} came broken; the foam was flat and pieces were loose.",
+      "Out of the box, the lid of the {prod} is shattered.",
+      "First switch-on and the {prod} is broken already. Damaged in the post.",
+      "Broken when it landed. The base of the {prod} is split."
+    ],
+    "DM-2": [
+      "Six weeks of light use and the handle of the {prod} cracked on its own.",
+      "It broke in month two, not on arrival. The button of the {prod} is stuck.",
+      "The {prod} was fine, then it began to smell burnt and stopped.",
+      "The fault came later: the {prod} leaks from the bottom after heating.",
+      "Half a year in, the lid of the {prod} no longer locks."
+    ],
+    "PR-1": [
+      "What is the price of the {prod} these days?",
+      "Is there a lower price than {amt} for students?",
+      "How much would three {prod}s cost together?",
+      "Price check, please: the {prod}, shipped to {town}.",
+      "Does the {amt} include the lid, or is that extra?"
+    ],
+    "OT-1": [
+      "Is the cover of the {prod} safe to wash in a machine?",
+      "Can I collect the {prod} from your shop in {town}?",
+      "Do you wrap things as a gift? It is a present for {name}.",
+      "Which languages does the manual of the {prod} come in?",
+      "Is there a paper catalogue for the {prod} range?"
+    ]
+  }
+}
