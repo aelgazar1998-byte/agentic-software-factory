@@ -1,0 +1,14 @@
+working on job 101: count the open orders
+working on job 102: write the morning note
+working on job 103: count the refunds
+working on job 104: check the stock list
+working on job 105: sum the day sales
+working on job 106: update the tags
+job 106 failed once (update the tags), the worker tries it again
+working on job 106: update the tags
+working on job 107: count the customers
+working on job 108: write the log line
+working on job 109: check the backups
+working on job 110: close the register
+working on job 111: approve the $320 refund for order 9
+job 111 needs a person, the worker stops here
