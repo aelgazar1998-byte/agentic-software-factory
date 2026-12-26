@@ -7,7 +7,7 @@ ai() {
   else
     cmd=(claude)
   fi
-  for try in 1 2 3; do
+  for try in $(seq 1 "${AI_TRIES:-3}"); do
     out=$(perl -e 'alarm shift; exec @ARGV' "${AI_SECONDS:-45}" "${cmd[@]}" --tools "" "$@" 2>/dev/null < /dev/null)
     [ -n "$out" ] && { printf '%s\n' "$out"; return 0; }
   done

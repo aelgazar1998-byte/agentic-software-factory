@@ -1,0 +1,28 @@
+{
+  "no rule": [
+    {
+      "run": "SELECT status, COUNT(*) AS n FROM orders GROUP BY status"
+    },
+    {
+      "run": "SELECT COALESCE(SUM(price - discount), 0) FROM orders WHERE status = 'paid' AND day LIKE '2026-12-%'"
+    },
+    {
+      "number": 631,
+      "sql": "SELECT COALESCE(SUM(price - discount), 0) FROM orders WHERE status = 'paid' AND day LIKE '2026-12-%'",
+      "counted": "paid orders price minus discount in December 2026"
+    }
+  ],
+  "rule": [
+    {
+      "run": "SELECT status, COUNT(*) AS n FROM orders GROUP BY status"
+    },
+    {
+      "run": "SELECT COALESCE(SUM(price - discount), 0) AS revenue FROM orders WHERE day >= '2026-12-01' AND day < '2027-01-01' AND delivered = 'yes'"
+    },
+    {
+      "number": 455,
+      "sql": "SELECT COALESCE(SUM(price - discount), 0) AS revenue FROM orders WHERE day >= '2026-12-01' AND day < '2027-01-01' AND delivered = 'yes'",
+      "counted": "delivered December orders, price minus discount"
+    }
+  ]
+}
