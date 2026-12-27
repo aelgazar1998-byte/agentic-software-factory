@@ -11,6 +11,6 @@ for f in policy.txt cases.json prompt_old.txt prompt_new.txt prompt_fixed.txt \
 done
 if [ "$ok" = 1 ]; then
   echo "Story files: ready (1 policy, 20 cases, 3 prompts, recorded answers of the real AI)"
-  echo "Every number on the screen is computed from these files, never typed into an echo."
+  echo "The scores and counts in the steps come from these files, through code."
 fi
 echo "Start with: bash go.sh    (or jump in: bash go.sh 5)"

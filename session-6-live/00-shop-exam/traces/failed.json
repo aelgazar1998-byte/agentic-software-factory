@@ -1,5 +1,5 @@
 {
-  "note": "example trace, written by hand",
+  "note": "example trace of an agent with file tools, written by hand; the demo shop assistant has no tools",
   "case": 18,
   "question": "Is shipping 2 days?",
   "fact": "3 to 5",

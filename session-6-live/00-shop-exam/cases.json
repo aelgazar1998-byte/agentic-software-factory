@@ -1,5 +1,5 @@
 {
-  "note": "20 customer questions written by a person. Each has one fact the answer must contain. locked=true means the case stays sealed until exam day.",
+  "note": "20 demo customer questions written by AI. Each has one fact the answer must contain. locked=true means: by rule, do not tune a prompt on this case.",
   "cases": [
     {"id": "1",  "q": "Can I return a blender if I do not like it?",            "fact": "30 days",  "locked": false},
     {"id": "2",  "q": "What is the restocking fee?",                            "fact": "$4",       "locked": false},

@@ -14,7 +14,7 @@ it looks better. The exam shows it is worse, and the gate refuses it.
     bash doctor.sh      # check what the story needs
 
 Works from any folder. Playing it twice gives the same story: every step
-replays recorded answers, nothing is changed during the show.
+reads saved files, nothing is changed during the show.
 
 ## What you need
 
@@ -38,26 +38,30 @@ record again.
 ## The files
 
 - `00-shop-exam/policy.txt` -- the shop policy (returns, fee, delivery, warranty).
-- `00-shop-exam/cases.json` -- 20 customer questions written by a person, each
-  with one fact the answer must contain: 14 open, 6 locked.
-- `00-shop-exam/prompt_old.txt` -- strict prompt, always states the fact.
-- `00-shop-exam/prompt_new.txt` -- the friendly rewrite that leaves facts out.
+- `00-shop-exam/cases.json` -- 20 demo customer questions written by AI, each
+  with one fact the answer must contain: 14 open, 6 locked. All 20 use the same
+  5 facts, and two prompts name them, so the locked 6 are not a clean holdout.
+- `00-shop-exam/prompt_old.txt` -- strict prompt, asks for the exact fact.
+- `00-shop-exam/prompt_new.txt` -- the friendly rewrite that says to leave numbers out.
 - `00-shop-exam/prompt_fixed.txt` -- warm AND with the fact.
 - `00-shop-exam/recorded/` -- recorded answers and judge verdicts, with dates.
 - `00-shop-exam/traces/`, `00-shop-exam/drift.json` -- example data, written
   by hand (steps 7, 9 and 10 say so on the screen).
-- `00-shop-exam/lib.py` -- computes every number and table on the screen.
-- `00-shop-exam/gate.sh` -- the go-live gate (used in step 8).
+- `00-shop-exam/lib.py` -- computes the scores, counts and tables of the steps.
+  Its grader only looks for the words of the fact (it cannot tell yes from no).
+- `00-shop-exam/gate.sh` -- the go-live gate (used in step 8): exit 0 = accepted,
+  exit 1 = refused.
 
 ## The steps
 
 1. It looks better -- 2 recorded pairs, old vs new.
-2. Read the failures -- 6 answers that miss the fact.
+2. Read the failures -- how many answers miss the fact, 4 shown whole.
 3. Name the causes -- count by cause, fix the biggest first.
 4. The golden set -- 14 open, 6 locked, 0 in both.
 5. Both prompts take the exam -- open and locked scores, computed by code.
-6. The AI judge -- the real AI's verdicts beside the person's, on 6 answers.
+6. The AI judge -- the real AI's verdicts beside the code check's, on 6 answers.
 7. Right answer, wrong path -- a run that deleted a file fails the path check.
 8. The gate -- REFUSED for the new prompt, ACCEPTED for the fixed one.
-9. The trace tells why -- time and tokens per step; the policy was never opened.
-10. Next month: drift -- the score falls on its own; the alarm rings.
+9. The trace tells why -- a written example (policy never opened), then the real
+   cause in our own prompt.
+10. Next month: drift -- example scores fall; the alarm prints below the line.

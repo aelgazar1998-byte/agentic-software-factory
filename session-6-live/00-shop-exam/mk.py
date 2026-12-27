@@ -3,11 +3,12 @@
 import glob, io, json, os, re, sys
 D = os.path.dirname(os.path.abspath(__file__))
 
+sys.dont_write_bytecode = True
+sys.path.insert(0, D)
+from lib import has  # one grader for record.sh and the story
+
 def cases():
     return json.load(open(f"{D}/cases.json"))["cases"]
-
-def has(ans, fact):
-    return fact.lower() in ans.lower()
 
 def load_rec(name):
     return json.load(open(f"{D}/recorded/{name}.json"))
@@ -35,7 +36,7 @@ def merge(name, workdir, model, date):
 def judge_pick():
     # 6 answers for the judge: 2 easy passes, 2 hard ones (the fact said in other
     # words, e.g. "a whole month" for 30 days), 2 plain misses.
-    sys.path.insert(0, D); import lib
+    import lib
     new = load_rec("new"); ok, hard, miss = [], [], []
     for c in cases():
         a = new["answers"][c["id"]]
