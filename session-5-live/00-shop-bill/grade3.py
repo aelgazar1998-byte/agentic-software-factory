@@ -1,6 +1,6 @@
 """grade3.py -- step 3: grade the 12 AI answers, print the real result and the real bill."""
 import json, lib
-tot = {"in": 0, "cached": 0, "out": 0}
+tot = {"in": 0, "cached": 0, "write": 0, "out": 0}
 right = 0
 price = 0.0
 calls = 0
@@ -19,8 +19,12 @@ for m in lib.messages():
     mark = "right" if ok else "wrong (right label: %s)" % m["truth"]
     print("m%02d the AI said: %s - %s" % (m["id"], got, mark))
 print("right: %d of 12" % right)
-print("tokens used: input %d, cached %d, output %d" % (tot["in"], tot["cached"], tot["out"]))
-handled = len(lib.messages())  # every message was sent to the AI, so it shares the bill
-print("bill for all 12 with the AI: %s (%s)" % (lib.money(price), lib.m10k(price, handled)))
+writes = ", cache write %d" % tot["write"] if tot["write"] else ""
+print("tokens used: input %d, cached %d%s, output %d" % (tot["in"], tot["cached"], writes, tot["out"]))
+if priced:
+    which = "all 12 with the AI" if priced == 12 else "only the %d calls that answered" % priced
+    print("bill for %s: %s (%s)" % (which, lib.money(price), lib.m10k(price, priced)))
+else:
+    print("no call got an answer, so there is no bill to show")
 json.dump({"right": right, "price": price, "tokens": tot, "calls": 12, "priced": priced},
           open("out/step3.json", "w"))

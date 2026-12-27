@@ -3,6 +3,7 @@
 ok=1
 if [ -x "$HOME/tools/claude-glm" ]; then
   echo "AI runner claude-glm: OK"
+  command -v claude >/dev/null 2>&1 && echo "backup AI for step 7: plain claude (needs its own sign-in)"
 elif command -v claude >/dev/null 2>&1; then
   echo "AI runner claude: OK"
 else

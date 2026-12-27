@@ -10,7 +10,7 @@ problems, questions. Ten steps show the same work two ways - paying the AI for a
 12, or running a free keyword rule first and paying the AI only for what is left -
 and then the things that go wrong in real life: the AI is down (retry and fallback),
 errors that deserve a retry and errors that do not, a refund paid twice because of a
-retry (idempotency), and a money limit that stops the bill before it is crossed.
+retry (idempotency), and a money limit that stops before a call that could cross it.
 
 ## How to run
 
@@ -23,12 +23,13 @@ retry (idempotency), and a money limit that stops the bill before it is crossed.
 - bash and python 3 (standard library only, nothing to install)
 - Claude Code on this machine: the story calls the AI only through 00-shop-bill/ai.sh.
   Without an AI runner the AI steps say "no answer" in plain words and the story goes on.
-- no API key: ai.sh uses the same runner as the course example
+- no API key in the folder: ai.sh uses the same runner as the course example
+- step 7's second model is the plain `claude` command with your own sign-in
 
 ## Files
 
 - 00-shop-bill/messages.json - 12 invented messages, 8 clear and 4 tricky, with the
   right label written by a person
-- 00-shop-bill/prices.json - price per million tokens (input, cached input, output),
-  with the day the prices were typed
+- 00-shop-bill/prices.json - list price per million tokens (input, cached input, cache write,
+  output) for GLM-5.3-Flash and Claude Haiku 5.5, with the day the prices were typed
 - 00-shop-bill/out (made while playing) - the raw AI answers and the step results

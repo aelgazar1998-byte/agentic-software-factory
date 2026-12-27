@@ -1,7 +1,7 @@
 """grade5.py -- step 5: the AI sorts only the not sure ones; the rule answers stay free."""
 import json, lib
 r4 = json.load(open("out/step4.json"))
-tot = {"in": 0, "cached": 0, "out": 0}
+tot = {"in": 0, "cached": 0, "write": 0, "out": 0}
 price = 0.0
 ai_right = 0
 priced = 0
@@ -23,6 +23,10 @@ total = r4["sure_right"] + ai_right
 print("right: %d of 12 (%d came free from the rule + %d from the AI)" % (total, r4["sure_right"], ai_right))
 print("AI calls: %d instead of 12" % len(r4["notsure_ids"]))
 handled = len(lib.messages())  # the rule sorted some for free, the AI the rest: all 12 count
-print("bill for this pass: %s (%s)" % (lib.money(price), lib.m10k(price, handled)))
+if priced == len(r4["notsure_ids"]):
+    print("bill for this pass: %s (%s)" % (lib.money(price), lib.m10k(price, handled)))
+else:
+    print("only %d of the %d AI calls got an answer, so the bill of this pass is not complete" %
+          (priced, len(r4["notsure_ids"])))
 json.dump({"right": total, "price": price, "tokens": tot, "calls": len(r4["notsure_ids"]),
            "priced": priced}, open("out/step5.json", "w"))

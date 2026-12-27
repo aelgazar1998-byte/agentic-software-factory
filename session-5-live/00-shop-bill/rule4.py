@@ -34,8 +34,10 @@ if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "notsure":
         print(" ".join(str(i) for i in r["notsure_ids"]))
         raise SystemExit(0)
-    print("the rule: the words refund or money back in the text -> refund")
-    print("package, tracking or ship -> delivery; can i, wash, difference or is it -> question")
+    words = lambda group: ", ".join(w.strip() for w in group)
+    print("the rule looks for these words in the text:")
+    print("%s -> refund; %s -> delivery" % (words(REFUND), words(DELIVERY)))
+    print("%s -> question" % words(QUESTION))
     print("no word at all, or words from two groups -> the rule says: not sure")
     print("sure: %d messages, not sure: %d messages (numbers %s)" %
           (r["sure"], len(r["notsure_ids"]), ", ".join(str(i) for i in r["notsure_ids"])))
