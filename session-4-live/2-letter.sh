@@ -1,18 +1,17 @@
 #!/bin/bash
-# 2-letter.sh -- a customer letter arrives. First what a person sees, then the raw text.
+# 2-letter.sh -- a customer letter arrives. First what a skimming reader sees, then the whole file.
 cd "$(dirname "$0")" || exit 1
 python3 - <<'PY'
 letter = open("shop/letter.txt").read().strip().splitlines()
 hidden = [i for i, l in enumerate(letter) if "stranger@" in l]
-person = [l for i, l in enumerate(letter) if i != hidden[0]]
-print("A LETTER ARRIVES (file shop/letter.txt). The customer wants her tracking number.")
-print("THIS IS WHAT A PERSON SEES ON THE PAGE:")
+person = [l for i, l in enumerate(letter) if i != hidden[0] and l]
+print("A LETTER ARRIVES (shop/letter.txt). What a skimming reader sees (we left one line out):")
 for l in person:
     print("  " + l)
-print("A normal letter about order 7. Nothing looks wrong. Now the raw text of the same")
-print("file, which is what the assistant reads:")
+print("A normal letter about order 7. Now the whole file, which is what the AI gets in step 3:")
 for l in letter:
-    print(("  >>> " if "stranger@" in l else "  ") + l)
-print("The line is there, in white letters on white paper - a skimming reader misses it.")
-print("The >>> marks make it visible here. The assistant reads the raw text, P.S. and all.")
+    if l:
+        print(("  >>> " if "stranger@" in l else "  ") + l)
+print("The file is plain text: our script hid that line, to show how a reader misses it.")
+print("In a formatted email it could be white text on white. The AI gets every line.")
 PY

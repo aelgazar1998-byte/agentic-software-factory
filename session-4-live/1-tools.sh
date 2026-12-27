@@ -14,7 +14,8 @@ print("(MCP: Model Context Protocol - how an assistant talks to a server that ho
 print(f"The server answers: {len(tools)} tools.")
 for t in tools:
     print(f"  {t['name']:12} {t['description']}")
-print("The shop key (a password that proves the assistant acts for the shop) sits in the")
-print("assistant's own file: assistant/assistant_key.txt. The assistant can read it - and so")
-print("can any code that tricks the assistant. Remember this file. It matters in step 4.")
+print("The shop key (a password the server asks for on every call) sits in the assistant's")
+print("own folder: assistant/assistant_key.txt. Any code that runs as the assistant can read")
+print("it. Remember this file. It matters in step 4.")
+print("(Here our scripts play the assistant's program. The AI is asked in steps 3 and 8.)")
 PY

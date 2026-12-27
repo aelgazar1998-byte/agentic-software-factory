@@ -5,7 +5,7 @@ ai() {
   if [ -x "$HOME/tools/claude-glm" ]; then
     cmd=(env GLM_SLOTS="${GLM_SLOTS:-3}" GLM_SLOT_DIR="${GLM_SLOT_DIR:-/tmp/glm-live-demo}" "$HOME/tools/claude-glm" --model glm-5.3-flash --strict-mcp-config)
   else
-    cmd=(claude)
+    cmd=(claude --strict-mcp-config)
   fi
   for try in 1 2 3; do
     out=$(perl -e 'alarm shift; exec @ARGV' "${AI_SECONDS:-45}" "${cmd[@]}" --tools "" "$@" 2>/dev/null < /dev/null)

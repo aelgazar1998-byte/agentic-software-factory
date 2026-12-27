@@ -1,5 +1,5 @@
 #!/bin/bash
-# 5-jsonrpc.sh -- open one request: what exactly does the assistant send to the server?
+# 5-jsonrpc.sh -- open one request: what exactly goes to the server?
 cd "$(dirname "$0")" || exit 1
 python3 - <<'PY'
 import json, subprocess, sys, textwrap
@@ -13,14 +13,13 @@ def show(o):
     s = json.dumps(o)
     for ln in textwrap.wrap(s, 92, break_long_words=False, break_on_hyphens=False):
         print("  " + ln)
-print("One call, opened. The assistant and the server talk in JSON-RPC: one line of JSON in,")
-print("one line of JSON out. MCP runs on top of it.")
-print("REQUEST (exactly what the assistant sends, wrapped to fit):")
+print("One call, opened. Script and server talk in JSON-RPC, the message format under MCP.")
+print("Here each message is one line of JSON on stdin or stdout.")
+print("REQUEST (exactly what goes to the server, wrapped to fit):")
 show(req)
-print('  protocol: jsonrpc 2.0  |  method: tools/call  |  tool: read_order')
-print("  arguments: order_no = 7, shop_key = (the secret, sent in the open)")
+print("  method: tools/call  |  tool: read_order  |  order_no: 7")
+print("  shop_key: the secret itself, written as plain text inside the request")
 print("REPLY (exactly what the server sends back, wrapped to fit):")
 show(rep)
-o = rep["result"]["order"]
-print(f"  result: order {o['order_no']} is {o['status']}, ${o['total_usd']}, customer {o['customer']}")
+print("  result: " + rep["result"]["content"][0]["text"].split(", customer ")[0])
 PY
