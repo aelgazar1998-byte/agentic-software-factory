@@ -25,5 +25,5 @@ else:
     print("The worker was stopped for real (kill -9).")
 print(f"done: {d}   half done: {h} (the job left running when the worker died)")
 print(f"still waiting: {w}")
-print("No work was lost: the list lives in the database, not in the worker.")
+print("No job was lost: the list lives in the database, not in the worker.")
 PY

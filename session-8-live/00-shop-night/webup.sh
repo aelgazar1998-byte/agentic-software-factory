@@ -4,6 +4,7 @@
 #   WEB_UP  1 when the app answers on its port, 0 when this machine refuses it
 web_stop() {
   if [ -f app.pid ]; then
+    cut -d' ' -f1 app.pid > app.port    # the next release takes this same port
     kill "$(cut -d' ' -f2 app.pid)" 2>/dev/null
     sleep 0.4
     rm -f app.pid
@@ -14,7 +15,7 @@ web_up() { [ -f app.pid ] && kill -0 "$(cut -d' ' -f2 app.pid)" 2>/dev/null; }
 web_start() {  # web_start APP LOG [VAR=value ...]
   WEB_UP=0; PORT=""
   local app="$1" log="$2" old="" code pid i; shift 2
-  [ -f app.pid ] && read -r old _ < app.pid
+  [ -f app.port ] && read -r old < app.port
   PORT=$(python3 web.py port "$old" 2>/dev/null)
   case "$PORT" in ""|0) PORT=""; return 0;; esac
   env "$@" python3 "$app" "$PORT" >> "$log" 2>&1 &

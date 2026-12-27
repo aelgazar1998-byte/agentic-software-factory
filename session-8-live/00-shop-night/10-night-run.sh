@@ -1,5 +1,5 @@
 #!/bin/bash
-# 10-night-run.sh -- 10 new jobs run alone at high speed, then the morning report
+# 10-night-run.sh -- 11 new jobs run alone at high speed, then the morning report
 cd "$(dirname "$0")" || exit 1
 python3 - <<'PY'
 import sqlite3
@@ -20,18 +20,28 @@ python3 - <<'PY'
 import sqlite3
 c = sqlite3.connect("file:factory.db?mode=ro", uri=True)
 q = lambda s: c.execute(s).fetchone()[0]
-done = q("select count(*) from jobs where state='done'")
-person = q("select count(*) from jobs where state='human'")
-retried = q("select count(*) from events where what like '%failed once%'")
-calls = q("select count(*) from results where output like '%(written by the real AI)%'")
+done = "select count(*) from jobs where state='done'"
+retried = "select count(*) from events where what like '%failed once%'"
+ai = "select count(*) from results where output like '%(written by the real AI)%'"
+# tonight's jobs are numbers 101 to 111
+night_done = q(done + " and id>100")
+night_person = q("select count(*) from jobs where state='human' and id>100")
+night_retried = q("select count(*) from events where what like 'job 1__ failed once%'")
+night_ai = q(ai + " and job_id>100")
+kept = q(ai)
 todo = c.execute("select title from jobs where state='human' limit 1").fetchone()
-print("MORNING REPORT -- the shop was closed, the factory worked alone.")
-print(f"jobs done: {done}")
-print(f"stopped for a person: {person}")
-print(f"failed and tried again: {retried}")
-print(f"AI calls: {calls} -- example price at one demo cent per call: ${calls * 0.01:.2f}")
+print("MORNING REPORT -- the shop was closed, the worker ran alone.")
+print("TONIGHT, the 11 new jobs:")
+print(f"  done: {night_done}   stopped for a person: {night_person}   "
+      f"failed and tried again: {night_retried}")
+print(f"  AI replies tonight: {night_ai}")
+print("THE WHOLE SHOW, since step 1:")
+print(f"  jobs done: {q(done)}   failed and tried again: {q(retried)}")
+print(f"  AI replies kept: {kept} -- demo price 1 cent each: ${kept * 0.01:.2f}, not a bill")
 if todo:
     print(f"The one thing a person must do today: decide -- {todo[0]}.")
+    item, price = c.execute("select item, price from orders where order_no=9").fetchone()
+    print(f"Order 9 on file: {item}, ${price}.")
 else:
-    print("The one thing a person must do today: check why order 3 was refunded twice.")
+    print("Nothing is waiting for a person.")
 PY

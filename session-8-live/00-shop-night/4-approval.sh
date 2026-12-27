@@ -14,7 +14,7 @@ print()
 PY
 printf 'Type yes to approve. An empty Enter means no: '
 read -r ans
-case "$ans" in yes|YES|Yes|y|Y) d=yes;; *) d=no;; esac
+case "$ans" in yes|YES|Yes) d=yes;; *) d=no;; esac
 python3 - "$d" <<'PY'
 import sqlite3, sys, time
 d, at = sys.argv[1], time.strftime("%Y-%m-%d %H:%M:%S")
@@ -30,5 +30,5 @@ c.commit()
 print()
 print(f"Said: {d}. Written to the approvals table at {at}.")
 if d == "no":
-    print('Order 3 is closed as "refused by a person" -- it will not wait for a person again.')
+    print('Job 10 is closed as "refused by a person" -- it will not wait for a person again.')
 PY

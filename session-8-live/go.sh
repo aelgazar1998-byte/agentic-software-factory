@@ -15,6 +15,7 @@ case "$first" in ''|*[!0-9]*) first=1;; esac
 [ -t 1 ] && clear
 if [ "$first" = 1 ]; then bash 0-start.sh | head -3
 else
+  echo "(running the earlier steps silently first, this can take a minute or two...)"
   bash 0-start.sh >/dev/null
   for i in 1 2 3 4 5 6 7 8 9 10; do
     [ "$i" -ge "$first" ] && break
@@ -27,7 +28,10 @@ for i in $(seq "$first" 10); do
   printf '%s' "$B>>> NEXT: STEP $i of 10: ${names[$((i-1))]}.  Press Enter $N"; read -r _
   echo
   [ -t 0 ] && stty -echo
-  case "${files[$((i-1))]}" in 3-continue) echo "(the AI is working, wait about a minute...)"; echo;; esac
+  case "${files[$((i-1))]}" in
+    2-worker-dies) echo "(job 2 asks the AI before job 4 starts, this can take a minute...)"; echo;;
+    3-continue) echo "(the AI is working, wait about a minute...)"; echo;;
+  esac
   bash "${files[$((i-1))]}.sh"
   [ -t 0 ] && stty echo
 done
