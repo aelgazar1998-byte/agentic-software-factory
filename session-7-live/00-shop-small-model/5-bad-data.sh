@@ -13,6 +13,6 @@ for i in range(5):
 with open("data/bad.jsonl", "w") as f:
     for r in rows:
         f.write(json.dumps(r) + "\n")
-print("A copy now holds 5 wrong labels and 5 repeated lines. Same check as always:")
+print("A copy now holds 5 wrong labels and 5 repeated lines. The same two checks as step 4:")
 PY
 "$PY" check_data.py audit data/bad.jsonl || true

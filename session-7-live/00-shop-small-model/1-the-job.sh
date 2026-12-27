@@ -13,6 +13,7 @@ def cut(m, n=64):
 
 
 print("A code is a short name for one kind of problem. A person writes it on each message.")
+print("The shop and its messages are made up for this lesson; a script writes them.")
 print()
 rows = [json.loads(l) for l in open("data/train.jsonl")]
 rows = rows[::40][:5]

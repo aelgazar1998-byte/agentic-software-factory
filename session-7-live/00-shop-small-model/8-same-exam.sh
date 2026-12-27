@@ -17,16 +17,19 @@ try:
     s = json.load(open("out/score8.json"))
 except OSError:
     print("The model gave no score here, so this step goes on without a number.")
-    print("It needs the GPU of a Mac with Apple silicon, and the model did not start here.")
-    print("On such a Mac the same exam as step 2 runs with the trained part on.")
-    print("Nothing changed except the small added part from step 6.")
+    print("A score needs a Mac with Apple silicon, mlx-lm and the model on its disk.")
+    print("There, this step runs the exam of step 2 again with the added part on.")
     raise SystemExit(0)
 line = f"After training: {s['score']} of {s['total']} right, with the short prompt of step 2."
 try:
     s2 = json.load(open("out/score2.json"))
     line += f"  Before: {s2['score']} of {s2['total']}."
     print(line)
-    print(f"The added part lifted it by {s['score'] - s2['score']} answers, same exam, same words.")
+    d = s["score"] - s2["score"]
+    if d > 0:
+        print(f"The added part lifted it by {d} answers, same exam, same words.")
+    else:
+        print("The added part did not lift the score, on the same exam and the same words.")
 except OSError:
     print(line)
 if s["weird"]:

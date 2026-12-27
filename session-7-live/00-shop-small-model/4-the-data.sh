@@ -18,6 +18,6 @@ for r in [rows[0], rows[120], rows[240]]:
     m = r["prompt"]
     m = cut(m[m.find("Message: ") + 9:])
     print(f'  "{m}" -> {r["completion"]}')
-print("Validation = messages that watch the training and change nothing.")
+print("Validation = messages the trainer scores itself on. It never learns from them.")
 print("The 40 locked-test messages use sentence shapes the practice set never saw.")
 PY

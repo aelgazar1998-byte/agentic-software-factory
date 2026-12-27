@@ -11,8 +11,8 @@ try:
     s = json.load(open("out/score3.json"))
 except OSError:
     print("The model gave no score here, so this step goes on without a number.")
-    print("It needs the GPU of a Mac with Apple silicon, and the model did not start here.")
-    print("On such a Mac it prints the right answers and the tokens in the prompt.")
+    print("A score needs a Mac with Apple silicon, mlx-lm and the model on its disk.")
+    print("There, this step prints the right answers and the tokens in the prompt.")
     print("No training here. This is the honest rival of training.")
     raise SystemExit(0)
 line = f"With the meanings in the prompt: {s['score']} of {s['total']} right."
@@ -27,6 +27,7 @@ try:
     print(f"That is {s['prompt_tokens'] - s2['prompt_tokens']} more tokens than the short prompt of step 2.")
 except (OSError, NameError, KeyError):
     pass
-print("A token is a small piece of a word. More tokens: slower and costlier, every message.")
+print("A token is a small piece of text. More tokens: more for the model to read each time.")
+print("On a paid API you also pay for every one of them.")
 print("No training here. This is the honest rival of training.")
 PY

@@ -20,7 +20,8 @@ print(textwrap.fill(ans, 78, initial_indent="  ", subsequent_indent="  ")[:480])
 words = len(ans.split())
 codes = any(c in ans for c in ("RF-", "DL-", "DM-", "PR-", "OT-"))
 if 5 <= words <= 60 and not codes:
-    print(f"still works: yes. A normal {words}-word sentence, no shop codes in it.")
+    print(f"still works: yes. {words} words and no shop code, which is all this check counts.")
+    print("One question is a quick look, not proof. Read the answer yourself.")
 else:
     extra = " Shop codes leaked into it." if codes else ""
     print(f"still works: unsure. The answer has {words} words.{extra} The story goes on.")
@@ -28,5 +29,5 @@ PY
 else
   echo "  (the model gave no answer)"
   echo "No answer means this check is not tested this time."
-  echo "This step needs the GPU that runs the model. The story goes on."
+  echo "It needs a Mac that can run the model, and the added part. The story goes on."
 fi

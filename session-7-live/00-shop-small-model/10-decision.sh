@@ -27,12 +27,12 @@ print(f"  {'way':<15}{'right of 40':>13}{'prompt tokens':>15}{'sec/msg':>9}")
 for n, sc, tk, sp in rows:
     print(f"  {n:<15}{sc:>13}{tk:>15}{sp:>9.1f}")
 for n in missing:
-    print(f"  {n:<15}- no number this time, the model did not answer")
+    print(f"  {n:<15}- no number this time")
 print()
 print("The rule, written out: the most right answers wins; a tie goes to the way")
 print("without training; if still tied, the shorter prompt wins.")
-if not rows:
-    print("No numbers to compare. The story goes on.")
+if missing:
+    print("No choice this time: the rule needs all three ways. The story goes on.")
     raise SystemExit(0)
 best = max(r[1] for r in rows)
 cand = [r for r in rows if r[1] == best]
@@ -42,7 +42,8 @@ print(f"THE CHOICE: {winner[0]} -- {winner[1]} of 40 right, {winner[2]} prompt t
 if winner[0] == "better prompt":
     print("The better prompt won. No training was needed for this job.")
 elif winner[0] == "trained":
-    print("Training won. A small added part does this job best.")
+    print("Training won: the most right answers of the three, on these 40 messages.")
+    print("A fresh locked test should confirm it before the shop relies on it.")
 else:
-    print("The plain model matched the others. No work needed for this job.")
+    print("The plain model did as well as any way here. The extra work added no right answers.")
 PY

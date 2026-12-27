@@ -17,7 +17,7 @@ fi
 merr=$("$PY" -c "import mlx_lm" 2>&1 >/dev/null)
 if [ -z "$merr" ]; then echo "Small-model tools (mlx-lm): ready"
 elif printf '%s' "$merr" | grep -qi metal; then
-  echo "Small-model tools (mlx-lm): installed, but this machine has no GPU for it."
+  echo "Small-model tools (mlx-lm): installed, but no GPU can be reached from here."
 else
   echo "Small-model tools (mlx-lm): MISSING -- uv pip install --python \"$PY\" mlx-lm"
 fi

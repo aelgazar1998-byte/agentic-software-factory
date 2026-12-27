@@ -11,9 +11,9 @@ try:
     s = json.load(open("out/score2.json"))
 except OSError:
     print("The model gave no score here, so this step goes on without a number.")
-    print("It needs the GPU of a Mac with Apple silicon, and the model did not start here.")
-    print("On such a Mac it runs the 40 locked messages and counts the right ones.")
-    print("Wherever it runs, it runs on that machine. Nothing is sent outside.")
+    print("A score needs a Mac with Apple silicon, mlx-lm and the model on its disk.")
+    print("There, this step runs the 40 locked messages and counts the right ones.")
+    print("The model runs on that Mac. No message is sent outside.")
     raise SystemExit(0)
 print(f"Right answers: {s['score']} of {s['total']}, with just the list of codes.")
 print(f"That took {s['seconds']} seconds for 40 messages.")

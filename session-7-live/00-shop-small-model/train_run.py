@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """train_run.py -- add a LoRA part to the small model and train, at most 3 minutes.
 Writes out/train.json and adapter/FACTS.txt (the facts steps 6 and 7 put on the screen)."""
-import glob, json, os, re, subprocess, sys, time
+import glob, json, os, re, shutil, subprocess, sys, time
 from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -9,6 +9,7 @@ from prompts import MODEL  # noqa: E402
 
 ITERS = 120          # steps of training
 LIMIT = 170          # seconds; the story promises at most 3 minutes
+NEW = "out/new_adapter"  # train here; adapter/ changes only when a run has a part to keep
 
 
 def sha(path):
@@ -35,23 +36,25 @@ def main():
     os.makedirs("out", exist_ok=True)
     wfile, model_mb = weights_file()
     hash_before = sha(wfile)
-    print(f"Loaded the model files ({model_mb:.0f} MB) from the local cache of this machine.")
+    print(f"Found the model files ({model_mb:.0f} MB) in the local cache of this machine.")
     print("LoRA = a small added part with few numbers. The big model file stays frozen.")
     cmd = [sys.executable, "-m", "mlx_lm", "lora", "--train", "--model", MODEL, "--data", "data",
            "--fine-tune-type", "lora", "--batch-size", "2", "--iters", str(ITERS),
-           "--learning-rate", "1e-4", "--adapter-path", "adapter", "--steps-per-eval", "200",
-           "--save-every", "100000", "--seed", "0"]
+           "--learning-rate", "1e-4", "--adapter-path", NEW, "--steps-per-eval", "200",
+           "--save-every", "10", "--seed", "0"]
+    shutil.rmtree(NEW, ignore_errors=True)
     t0 = time.time()
     cut = ""
     try:
-        p = subprocess.run(cmd, capture_output=True, text=True, timeout=LIMIT)
+        p = subprocess.run(cmd, capture_output=True, text=True, timeout=LIMIT,
+                           env=dict(os.environ, HF_HUB_OFFLINE="1"))
         log, rc = (p.stdout or "") + (p.stderr or ""), p.returncode
     except subprocess.TimeoutExpired as e:
         out = e.stdout or b""
         err = e.stderr or b""
         if isinstance(out, bytes):
             out, err = out.decode(errors="replace"), err.decode(errors="replace")
-        log, rc, cut = out + err, 0, "Stopped at the time limit and kept what it had."
+        log, rc, cut = out + err, 0, "Stopped at the time limit and kept the last save."
     with open("out/train_log.txt", "w") as f:
         f.write(re.sub(r"\x1b\[[0-9;?]*[A-Za-z]", "", log)[-8000:])
     vals = []
@@ -61,9 +64,15 @@ def main():
         m = re.match(r"\s*(\d+)\s+([\d.]+)\s", line + " ")
         if m:
             vals.append((int(m.group(1)), float(m.group(2))))
-    if not vals:
-        print("The trainer printed no loss lines. The log is in out/train_log.txt. The story goes on.")
+    if not vals or not os.path.exists(NEW + "/adapters.safetensors"):
+        print("Training saved no new part. An earlier saved part, if any, is unchanged.")
+        print("The log is in out/train_log.txt. The story goes on.")
         return
+    if rc != 0:
+        cut = "The trainer hit an error; last save kept."
+    os.makedirs("adapter", exist_ok=True)
+    for name in ("adapters.safetensors", "adapter_config.json"):
+        shutil.copy(os.path.join(NEW, name), os.path.join("adapter", name))
     done, secs = vals[-1][0], time.time() - t0
     mid = min(vals, key=lambda v: abs(v[0] - done / 2))
     adapter_mb = 0.0
@@ -83,7 +92,7 @@ def main():
                 f.write("\n".join(f"{k}={v}" for k, v in facts.items()) + "\n")
             else:
                 json.dump(facts, f)
-    print(f"loss at the start: {facts['loss_start']}  (step {facts['step_start']})")
+    print(f"loss near the start: {facts['loss_start']}  (step {facts['step_start']})")
     print(f"loss in the middle: {facts['loss_mid']}  (step {facts['step_mid']})")
     print(f"loss at the end: {facts['loss_end']}  (step {facts['step_end']})")
     print(f"Trained {done} steps in {int(secs) // 60}:{int(secs) % 60:02d} (limit 3 minutes). {cut}".rstrip())

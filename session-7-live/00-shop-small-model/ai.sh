@@ -1,5 +1,5 @@
 # ai.sh -- the small model answers here, on this machine. Nothing is sent outside.
-# A call that hangs is stopped after AI_SECONDS (60) and tried again, 3 times at most.
+# A call that hangs is stopped after AI_SECONDS (60). ai tries 3 times, ai_run (exams) once.
 # The GLM slot gate: a value the caller already set stays, so plays never fight over slots.
 GLM_SLOT_DIR=${GLM_SLOT_DIR:-/tmp/glm-live-demo}
 GLM_SLOTS=${GLM_SLOTS:-3}

@@ -7,6 +7,7 @@ if [ "$FAST" = 1 ]; then
 import os
 try:
     f = dict(l.strip().split("=", 1) for l in open("adapter/FACTS.txt") if "=" in l)
+    open("adapter/adapters.safetensors", "rb").close()
 except OSError:
     print("Fast mode needs a saved adapter, and there is none.")
     print("Training is step 6 without FAST, on the GPU of a Mac with Apple silicon.")
@@ -15,8 +16,9 @@ except OSError:
 d = f.get("saved_on", "?")
 print("Fast mode: training is skipped.")
 print(f"Using the adapter saved earlier, saved on {d}.")
-print(f"loss recorded then: start {f.get('loss_start','?')}, "
-      f"middle {f.get('loss_mid','?')}, end {f.get('loss_end','?')}.")
+v = lambda k: f.get(k, "?")
+print(f"Loss recorded then: {v('loss_start')} at step {v('step_start')}, "
+      f"{v('loss_mid')} at step {v('step_mid')}, {v('loss_end')} at step {v('step_end')}.")
 PY
 else
   "$PY" train_run.py || echo "Training hit a problem. The story goes on."

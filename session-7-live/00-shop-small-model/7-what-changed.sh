@@ -13,23 +13,28 @@ except OSError:
     raise SystemExit(0)
 snap = os.path.expanduser("~/.cache/huggingface/hub/models--mlx-community--Qwen2.5-1.5B-Instruct-4bit")
 files = glob.glob(snap + "/snapshots/*/**/*.safetensors", recursive=True)
-model_mb = sum(os.path.getsize(p) for p in files) / 1e6 if files else 0.0
+model_mb = sum(os.path.getsize(p) for p in files) / 1e6
 ada = glob.glob("adapter/*.safetensors")
-ada_mb = sum(os.path.getsize(p) for p in ada) / 1e6 if ada else 0.0
+if not files or not ada:
+    print("The model or the added part is not on this machine: nothing to weigh.")
+    print("The story goes on.")
+    raise SystemExit(0)
+ada_mb = sum(os.path.getsize(p) for p in ada) / 1e6
 print(f"The model:      {model_mb:.0f} MB, read from the model files just now.")
 print(f"The added part: {ada_mb:.1f} MB, read from the adapter file just now.")
-print("LoRA was explained in step 6: a small part; the big file stays as it is.")
-big = max(files, key=os.path.getsize) if files else ""
+print("LoRA adds a small part beside the model; the big file stays as it is.")
+big = max(files, key=os.path.getsize)
 h = hashlib.sha256()
 with open(big, "rb") as fh:
     for chunk in iter(lambda: fh.read(1 << 24), b""):
         h.update(chunk)
 now = h.hexdigest()[:8]
 same = "the same short hash" if now == f.get("hash_before") else "a different hash, the cache changed"
-print(f"The model file did not change during training:")
+kept = f.get("hash_before") == f.get("hash_after")
+print(f"The model file {'did not change' if kept else 'CHANGED'} during training:")
 print(f"  hash {f.get('hash_before','?')} before and {f.get('hash_after','?')} after "
       f"(facts saved on {f.get('saved_on','?')}).")
 print(f"  hash now: {now} -- {same}.")
-if f.get("hash_before") != f.get("hash_after"):
+if not kept:
     print("WARNING: the model file changed. That should not happen.")
 PY

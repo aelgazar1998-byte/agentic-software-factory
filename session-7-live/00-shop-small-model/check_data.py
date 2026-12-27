@@ -10,7 +10,8 @@ def load(path, text_key, label_key):
     rows = []
     for n, line in enumerate(open(path), 1):
         r = json.loads(line)
-        text = r.get(text_key, r.get("text", ""))
+        # practice rows carry the prompt header; compare the message itself
+        text = r.get(text_key, r.get("text", "")).split("Message: ")[-1]
         label = str(r.get(label_key, r.get("label", ""))).replace("<|im_end|>", "").strip()
         rows.append((n, text, label))
     return rows
@@ -45,8 +46,8 @@ def main():
         else:
             print("  repeated lines: 0 found")
         print(f"found {len(bl) + len(dp)} of 10 planted problems")
-        print("If a label exists but is wrong, no code can find it: "
-              "two people label the same 50 and compare.")
+        print("A real code on the wrong message passes this check.")
+        print("To catch that, two people label the same 50 messages and compare.")
         return
     tr = load("data/train.jsonl", "prompt", "completion")
     va = load("data/valid.jsonl", "prompt", "completion")

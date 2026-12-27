@@ -45,19 +45,22 @@ def do_eval(a):
     head = FULL if a.prompt == "full" else SHORT
     rows = [json.loads(l) for l in open(a.data)]
     model, tok = load_model(a.adapter)
-    right = weird = ptoks = 0
+    right = weird = ptoks = silent = 0
     t0 = time.time()
     for r in rows:
         text = r.get("text", "")
         ids = wrap(tok, head + text)
         ptoks += len(ids)
         out = generate_text(model, tok, ids, 6)
+        silent += not out
         m = CODE_RE.search(out)
         if m and m.group(0) in CODES and m.group(0) == r.get("label"):
             right += 1
         elif not m:
             weird += 1
     secs = time.time() - t0
+    if rows and silent == len(rows):
+        sys.exit(4)  # not one answer: that is "no score", never "0 right"
     res = {"score": right, "total": len(rows), "seconds": round(secs),
            "prompt_tokens": round(ptoks / max(len(rows), 1)), "weird": weird}
     with open(a.out, "w") as f:
